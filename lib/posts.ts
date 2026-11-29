@@ -966,7 +966,7 @@ export const posts: Post[] = [
   <li><a href="/blog/social-media-marketing-trends-dubai-2026">What are the social media marketing trends in Dubai for 2026?</a></li>
   <li><a href="/blog/product-photography-cost-dubai">How much does product photography cost in Dubai?</a></li>
   <li><a href="/blog/brand-identity-why-it-matters">Why does brand identity matter and when should you invest in it?</a></li>
-  <li><a href="/blog/white-friday-content-plan-dubai">What should Dubai brands shoot and post for White Friday 2026?</a></li>
+  <li><a href="/blog/white-friday-content-plan-dubai">What should Dubai brands shoot and post for White Friday 2027?</a></li>
 </ul>
     `.trim(),
   },
@@ -1946,38 +1946,45 @@ export const posts: Post[] = [
   },
   {
     slug: "white-friday-content-plan-dubai",
-    title: "What Should Dubai Brands Shoot and Post for White Friday 2026?",
-    excerpt: "White Friday content for Dubai brands: shoot stills, Reels and Stories by 15 November for Friday 27 November 2026, in Arabic and English. See dates and costs.",
+    title: "What Should Dubai Brands Shoot and Post for White Friday 2027?",
+    excerpt: "White Friday 2027 content for Dubai brands: shoot by 5 November for Friday 26 November 2027, in Arabic and English. See the dated plan, costs and rules.",
     date: "November 8, 2026",
+    updated: "November 29, 2026",
     category: "Digital Marketing",
     image: "https://images.unsplash.com/photo-1607083206968-13611e3d76db?w=800&q=85",
-    readTime: "10 min read",
+    readTime: "12 min read",
     content: `
-<p>Dubai brands should shoot one day of product stills, vertical Reels and Stories frames for White Friday 2026, which falls on Friday 27 November 2026, then post Arabic and English versions from 19 November to Cyber Monday on 30 November. In the UAE, a brand briefing on 9 November has 18 days.</p>
+<p>Dubai brands should finish one White Friday 2027 shoot day by 5 November 2027. White Friday falls on Friday 26 November 2027, so that shoot leaves time for approved Arabic and English stills, Reels and Stories frames to post from mid-November through Cyber Monday on 29 November 2027.</p>
 
-<h2>Why Does White Friday Matter So Much for UAE Brands?</h2>
-<p>White Friday matters for UAE brands because it is a late-November sales window that shoppers plan around, and 2025 showed demand still rising. AppsFlyer data reported by <a href="https://www.khaleejtimes.com/business/white-friday-2025-sees-uae-shopping-app-installs-jump-38" target="_blank" rel="noopener noreferrer">Khaleej Times</a> found UAE shopping app installs rose 38% year over year during White Friday 2025, with total conversions up 68%.</p>
-<p>White Friday is the Middle East name for Black Friday. Amazon.ae and many UAE retailers use it, while others run the same window under names such as Yellow Friday. In Arabic, the event is usually called الجمعة البيضاء, which means "White Friday". The 2025 edition ran from 20 to 30 November 2025, so the sale is closer to a ten-day season than a single day.</p>
-<p>Two independent datasets point the same way. Payments company <a href="https://www.checkout.com/blog/black-friday-cyber-monday-powers-record-growth" target="_blank" rel="noopener noreferrer">Checkout.com</a> reported a 39% rise in UAE online revenue on White Friday 2025 compared with the final Friday of October. That baseline is a month earlier, not a year earlier, but both sources show a sharp spike that brands with ready content can capture.</p>
-<p>UAE baskets are also larger than the regional norm. A <a href="https://www.khaleejtimes.com/uae/uae-shopping-trends-white-friday-2025-mena" target="_blank" rel="noopener noreferrer">Flowwow and Admitad study of more than 4.5 million November orders from 2023 and 2024</a> put the average UAE order at about USD 103, against a MENA average of about USD 38, or nearly three times more per order.</p>
+<p>White Friday is the Middle East name for Black Friday, the late-November sales event that Amazon.ae and many UAE retailers run across a week or more. This guide covers why the event matters, the 2027 dates, a dated content timeline, what to shoot, AI shopping assistants, bilingual content, offers, a fashion example, costs, creator rules, measurement and what to ask a studio.</p>
 
-<h2>What Is the White Friday 2026 Content Timeline From 9 November?</h2>
-<p>The White Friday 2026 content timeline from 9 November gives Dubai brands 18 days: lock the brief and shoot by 15 November, finish Arabic and English edits by 18 November, start teasers on 19 November, run the peak from 26 to 29 November and close with Cyber Monday on 30 November. Retailers have not yet announced 2026 sale dates.</p>
-<p>The table below turns the sprint into dated tasks, assuming retailers repeat the 2025 pattern of opening sales around 20 November:</p>
+<h2>Why Does White Friday Matter for UAE Brands Heading Into 2027?</h2>
+<p>White Friday matters for UAE brands because it is a sales season shoppers plan around, and the latest full-year data shows demand still climbing. AppsFlyer data on White Friday 2025, reported by <a href="https://www.khaleejtimes.com/business/white-friday-2025-sees-uae-shopping-app-installs-jump-38" target="_blank" rel="noopener noreferrer">Khaleej Times</a>, found UAE shopping app installs rose 38% year over year, with total conversions up 68%.</p>
+<p>A second, independent dataset points the same way. Payments company <a href="https://www.checkout.com/blog/black-friday-cyber-monday-powers-record-growth" target="_blank" rel="noopener noreferrer">Checkout.com</a> reported a 39% rise in UAE online revenue on White Friday 2025 compared with the final Friday of October. That baseline is a month earlier, not a year earlier. Both 2025 datasets were the most recent full results published when this guide was checked in November 2026, just after the 2026 sale.</p>
+<p>Shopping habits are also shifting towards fewer, larger orders. Research by Udora and Admitad, reported by <a href="https://campaignme.com/fewer-orders-bigger-baskets-what-uae-shoppers-new-habits-mean-for-black-friday/" target="_blank" rel="noopener noreferrer">Campaign Middle East</a>, found UAE online orders fell 9% in the first half of 2026 compared with a year earlier, while the average order value rose 14%, from USD 97 to USD 111. For content, that favours bundles, gift sets and clear product detail over cheap one-item deals.</p>
+
+<h2>When Is White Friday 2027 and When Will UAE Sales Start?</h2>
+<p>White Friday 2027 falls on Friday 26 November 2027, the day after US Thanksgiving, and Cyber Monday follows on 29 November 2027. UAE retailers had not announced 2027 sale dates when this guide was updated in November 2026, but recent editions point to a sale window of about 11 to 12 days ending on Cyber Monday.</p>
+<p>The recent pattern is consistent. <a href="https://gulfbusiness.com/en/2026/retail/amazon-uae-white-friday-sale-2026-begins-november-19-with-discounts-of-up-to-60/" target="_blank" rel="noopener noreferrer">Gulf Business reported</a> that Amazon.ae ran its White Friday 2026 sale from 19 to 30 November 2026, a 12-day event across more than 30 product categories. Campaign Middle East noted that the 2025 sale ran for 11 days. Planning for a 2027 window opening around 18 November 2027 is a reasonable working assumption, to be confirmed once Amazon.ae and other major retailers announce their 2027 dates.</p>
+<p>Three more dates shape the plan. Some retailers use other names for the same week, such as Yellow Friday. In Arabic the event is usually called الجمعة البيضاء, which means "White Friday". UAE National Day on 2 December 2027 follows four days after Cyber Monday, so one shoot can serve both campaigns.</p>
+
+<h2>What Is the White Friday 2027 Content Timeline?</h2>
+<p>The White Friday 2027 content timeline runs from a locked brief on 22 October 2027 to Cyber Monday on 29 November 2027. Dubai brands shoot between 1 and 5 November, approve Arabic and English edits by 12 November, start teasers on 15 November and post daily from the expected sale opening around 18 November.</p>
+<p>The table turns the plan into dated tasks, assuming retailers repeat the recent pattern of opening sales about a week before White Friday:</p>
 <table>
   <thead>
-    <tr><th>Dates (2026)</th><th>Task</th><th>Output</th></tr>
+    <tr><th>Dates (2027)</th><th>Task</th><th>Output</th></tr>
   </thead>
   <tbody>
-    <tr><td>9 to 12 November</td><td>Lock the offer, write the brief and shot list, book crew and location</td><td>Approved one-page brief</td></tr>
-    <tr><td>13 to 15 November</td><td>One shoot day, photo and video together</td><td>Raw footage and stills</td></tr>
-    <tr><td>16 to 18 November</td><td>Edit, write Arabic and English versions, approve</td><td>Finished posts in both languages</td></tr>
-    <tr><td>19 to 25 November</td><td>Teasers, early-access sign-ups, first sale posts</td><td>Waitlist and warm audiences</td></tr>
-    <tr><td>26 to 29 November</td><td>Peak posting, Stories countdowns, creator posts</td><td>Daily posts and Stories</td></tr>
-    <tr><td>30 November</td><td>Cyber Monday and last-chance posts</td><td>Final push and results log</td></tr>
+    <tr><td>11 to 22 October</td><td>Lock the offer, write the brief and shot list, book crew, talent and location</td><td>Approved one-page brief</td></tr>
+    <tr><td>1 to 5 November</td><td>One shoot day, photo and video together</td><td>Raw footage and stills</td></tr>
+    <tr><td>6 to 12 November</td><td>Edit, write Arabic and English versions, approve</td><td>Finished posts in both languages</td></tr>
+    <tr><td>15 to 17 November</td><td>Teasers and early-access sign-ups</td><td>Waitlist and warm audiences</td></tr>
+    <tr><td>18 to 25 November</td><td>First sale posts, creator posts, retargeting ads</td><td>Daily posts and Stories</td></tr>
+    <tr><td>26 to 29 November</td><td>White Friday peak, Stories countdowns, Cyber Monday last-chance posts</td><td>Final push and results log</td></tr>
   </tbody>
 </table>
-<p>A brand that misses the sprint should not rush a weak campaign. The same plan works for UAE National Day on 2 December and the Dubai Shopping Festival, covered in <a href="/blog/dsf-festive-season-content-plan-dubai">how Dubai brands should plan DSF and festive season content</a>.</p>
+<p>The middle week deserves as much effort as the Friday itself. Pattern, an e-commerce company that manages brands on online marketplaces, wrote in Campaign Middle East that order volumes for its brands peaked from Sunday to Tuesday of White Friday week in 2025. In 2027 that is 21 to 23 November, so the best assets should be live before the weekend. The same footage then carries into the Dubai Shopping Festival, covered in <a href="/blog/dsf-festive-season-content-plan-dubai">how Dubai brands should plan DSF and festive season content</a>.</p>
 
 <h2>What Should Dubai Brands Shoot for White Friday?</h2>
 <p>Dubai brands should shoot five White Friday formats in one day: hero product stills, vertical 9:16 Reels and TikToks that show the offer within two seconds, Stories countdown frames, creator-style cutdowns and carousel gift-guide posts. One locked shot list lets a single shoot day supply the whole campaign, from the first teaser to the Cyber Monday reminder.</p>
@@ -1985,12 +1992,16 @@ export const posts: Post[] = [
 <ul>
   <li><strong>Hero product stills:</strong> each sale product on a clean background, plus two or three lifestyle frames for ads and the website banner.</li>
   <li><strong>Offer-first Reels and TikToks:</strong> the product and the deal on screen before the viewer can scroll, with captions for sound-off viewing.</li>
-  <li><strong>Stories countdown frames:</strong> one frame per day from 19 to 30 November, built from the stills.</li>
+  <li><strong>Stories countdown frames:</strong> one frame per day of the sale window, built from the stills.</li>
   <li><strong>Creator-style cutdowns:</strong> handheld unboxing or try-on clips that feel native to the feed.</li>
   <li><strong>Gift-guide carousels:</strong> "under AED 200" or "for him, for her" slides that keep working into December.</li>
 </ul>
-<p>Hannah Finch, Head of Content at CoArt Studio, plans White Friday shoots so that no price is filmed into the footage. Discounts go on as text overlays in the edit, so the same clips can run again for National Day and the Dubai Shopping Festival. Her working rule is that one shoot day with a locked shot list yields about six short videos and 20 to 30 edited stills.</p>
+<p>In Hannah Finch's shoot plans as Head of Content at CoArt Studio, no price is ever filmed into the footage. Discounts go on as text overlays in the edit, so the same clips can run again for National Day and the Dubai Shopping Festival. Her working rule is that one shoot day with a locked shot list yields about six short videos and 20 to 30 edited stills.</p>
 <p>Shoot-day logistics, from locations to talent, are covered in <a href="/blog/plan-brand-photoshoot-dubai">how a Dubai brand should plan a photoshoot</a>. When to choose polished footage over creator-style clips is covered in <a href="/blog/ugc-vs-professional-content-dubai">UGC vs professional content for Dubai brands</a>.</p>
+
+<h2>How Are AI Shopping Assistants Changing White Friday Content?</h2>
+<p>AI shopping assistants are changing White Friday content by putting product facts, reviews and price history in front of shoppers before they reach a brand's own posts. Amazon.ae added Alexa for Shopping, a beta AI assistant that summarises reviews, compares products and shows up to a year of price history, to its White Friday 2026 sale, according to Gulf Business.</p>
+<p>An assistant can only repeat what a listing and its reviews say, so the content work starts with the product page. Every sale product needs clear stills from several angles, a short video, accurate sizes or specifications in Arabic and English, and a price that is genuinely lower than its recent history. Reviews matter more when an assistant summarises them: HarrisX research commissioned by Amazon, cited in the same report, found 75% of UAE shoppers spend more time reading reviews during sales. The wider shift is covered in <a href="/blog/agentic-commerce-dubai-online-store-ai-shopping-agents">whether a Dubai online store is ready for AI shopping agents</a>.</p>
 
 <h2>How Should White Friday Content Work in Arabic and English?</h2>
 <p>White Friday content in the UAE should be written natively in Arabic and English, with separate hooks, captions and on-screen text from fluent writers rather than a machine translation of one script. Arabic reads right to left, so Stories frames and text overlays also need a mirrored layout, which is easier to plan on the shot list than fix in the edit.</p>
@@ -1998,8 +2009,8 @@ export const posts: Post[] = [
 <p>A useful planning figure: each finished video needs two caption sets and two on-screen text passes, so bilingual delivery roughly doubles copywriting time while adding little shoot time.</p>
 
 <h2>What Should White Friday Posts Say Besides the Discount?</h2>
-<p>White Friday posts should sell value beyond the discount, such as bundles, gift sets, early access for followers and instalment payments where the brand offers them, because many UAE shoppers plan purchases rather than chase coupons. In the Flowwow and Admitad study, only 14% of buyers relied on coupons, while 21% chose cashback or loyalty offers.</p>
-<p>Message angles that hold up across the whole window:</p>
+<p>White Friday posts should sell value beyond the discount, such as bundles, gift sets, early access for followers and instalment payments where the brand offers them, because UAE shoppers now place fewer but larger orders. Udora and Admitad found the average UAE online order rose 14% to USD 111 in the first half of 2026, compared with a year earlier.</p>
+<p>Deep discounts are not always the strongest message. Pattern's account in Campaign Middle East says moderate discounts, in the mid-teens to mid-twenties percent, worked best for its brands in November 2025. That is one company's experience rather than a market benchmark, but it supports leading with value instead of the largest possible number. Message angles that hold up across the whole window:</p>
 <ul>
   <li><strong>Bundles:</strong> two or three products at one price, shown together in a single frame.</li>
   <li><strong>Gifting:</strong> gift-ready packaging and delivery cut-off dates before the December holidays.</li>
@@ -2009,7 +2020,7 @@ export const posts: Post[] = [
 <p>Each angle needs its own hook line in both languages, which is another reason to write the script before the shoot rather than after it.</p>
 
 <h2>How Should Dubai Fashion Retailers Adapt the White Friday Plan?</h2>
-<p>Dubai fashion retailers should adapt the White Friday plan around fit and sizing, because clothing saw one of the sharpest jumps in the 2025 sale window. Checkout.com reported that UAE spending at online clothing stores rose 103% on White Friday 2025 compared with the final Friday of October, so fashion brands compete hardest for attention that week.</p>
+<p>Dubai fashion retailers should adapt the White Friday plan around fit and sizing, because clothing saw one of the sharpest jumps in the sale window. Checkout.com reported that UAE spending at online clothing stores rose 103% on White Friday 2025 compared with the final Friday of October, the latest such figure published as of November 2026.</p>
 <p>For fashion, the shot list should include try-on clips on two or three body types, a size-range frame and close-ups of fabric. Modest fashion labels selling abayas and kaftans should show movement and drape in video, since stills rarely show how a piece falls. Returns and exchange terms belong in the caption, because size doubt is the main reason fashion buyers hesitate during a sale.</p>
 
 <h2>How Much Does White Friday Content Production Cost in Dubai?</h2>
@@ -2025,7 +2036,7 @@ export const posts: Post[] = [
     <tr><td>Campaign kit with creators</td><td>Campaign kit plus talent, creator cutdowns and posting through Cyber Monday</td><td>AED 25,000 to AED 60,000</td></tr>
   </tbody>
 </table>
-<p>These ranges reflect CoArt Studio's own 2026 project quotes and typical Dubai market rates checked in November 2026, excluding VAT, paid media, creator fees and location permits; the number of finished videos and paid talent move a project from the low end to the high end.</p>
+<p>The ranges come from CoArt Studio's 2026 project quotes and typical Dubai market rates checked in November 2026, before VAT, paid media, creator fees and location permits; brands budgeting for 2027 should confirm current rates when booking. The number of finished videos and any paid talent decide where a quote lands.</p>
 <p>A worked example shows how a mid-range One-day campaign kit adds up:</p>
 <ul>
   <li>Shoot day with photographer, videographer and basic styling: AED 9,000</li>
@@ -2034,7 +2045,7 @@ export const posts: Post[] = [
   <li>Retouching 20 stills at AED 80 each: AED 1,600</li>
   <li>Subtotal: AED 16,000, plus 5% <a href="https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat" target="_blank" rel="noopener noreferrer">UAE VAT</a> of AED 800, for a total of AED 16,800</li>
 </ul>
-<p>That budget delivers six Reels in two language versions, 20 stills and about 10 Stories frames, or 42 assets in total (6 x 2 + 20 + 10), which works out at AED 400 per asset. Wider benchmarks are in <a href="/blog/social-media-content-production-cost-dubai">what social media content production costs in Dubai</a> and <a href="/blog/product-photography-cost-dubai">what product photography costs in Dubai</a>.</p>
+<p>That budget delivers six Reels in two language versions, 20 stills and about 10 Stories frames, or 42 assets in total (6 x 2 + 20 + 10), which works out at AED 400 per asset. The AED 9,000 shoot day sits inside the AED 7,000 to AED 20,000 full shoot day band in <a href="/blog/social-media-content-production-cost-dubai">what social media content production costs in Dubai</a>, and per-image rates are in <a href="/blog/product-photography-cost-dubai">what product photography costs in Dubai</a>.</p>
 
 <h2>Which Rules Apply to White Friday Creator Posts in the UAE?</h2>
 <p>White Friday creator posts in the UAE need the creator to hold a UAE Media Council Advertiser Permit, which the National Media Authority (NMA) describes as covering advertising content on social media and digital platforms, whether paid or free. The permit sits under Federal Decree-Law No. 55 of 2023 on media regulation, and brands should check it before booking a creator.</p>
@@ -2042,18 +2053,18 @@ export const posts: Post[] = [
 <p>Retailers running reduced prices in Dubai should also confirm with the Dubai Department of Economy and Tourism (DET) whether the sale needs a promotion permit before it goes live. Footage of real people needs signed releases, and any AI-generated visuals should be checked against the same media standards, a topic covered in <a href="/blog/ai-generated-ads-vs-real-shoots-dubai">whether Dubai brands should use AI-generated ads or real shoots</a>.</p>
 
 <h2>How Should Brands Measure White Friday Content Results?</h2>
-<p>Brands should measure White Friday content results with a unique promo code and a tagged link for every creator and every format, then compare sales against an ordinary day such as the final Friday of October. Checkout.com uses that same baseline, which makes the brand's own uplift comparable with the 39% UAE market figure.</p>
-<p>A UTM link is a normal web address with tags added that tell analytics tools which post, creator or format sent the visit. Track these numbers from 19 to 30 November:</p>
+<p>Brands should measure White Friday content results with a unique promo code and a tagged link for every creator and every format, then compare sales against an ordinary day such as the final Friday of October. Checkout.com uses that same baseline, which makes a brand's own uplift comparable with the 39% UAE market figure for White Friday 2025.</p>
+<p>A UTM link is a normal web address with tags added that tell analytics tools which post, creator or format sent the visit. Track these numbers from the first teaser to Cyber Monday:</p>
 <ul>
   <li><strong>Sales per code:</strong> orders and revenue for each creator and each format.</li>
+  <li><strong>Average order value:</strong> revenue divided by orders, compared with October, since bundles aim to lift it.</li>
   <li><strong>Cost per sale:</strong> production and media cost divided by orders, per format.</li>
   <li><strong>Retargeting pool:</strong> people who watched at least half a video, saved in Meta Business Suite or TikTok Ads Manager.</li>
-  <li><strong>Early-access sign-ups:</strong> list growth from the teaser week.</li>
 </ul>
-<p>Retargeting is worth planning from day one. AppsFlyer's 2025 data showed UAE remarketing activity grew 75% during White Friday, so brands re-engaged earlier visitors heavily. A larger warm audience before 26 November means cheaper sales during the peak.</p>
+<p>Retargeting is worth planning from day one. AppsFlyer's 2025 data showed UAE remarketing activity grew 75% during White Friday, so brands re-engaged earlier visitors heavily. A larger warm audience before the Sunday-to-Tuesday peak means cheaper sales during it.</p>
 
 <h2>What Should a Brand Ask a Content Studio Before a White Friday Sprint?</h2>
-<p>A brand hiring a content studio for a White Friday sprint should ask for a confirmed shoot date before 15 November, the exact number of finished assets, who writes the Arabic copy and how fast revisions turn around. A studio that cannot shoot by 15 November cannot deliver approved bilingual edits by 18 November, and the teaser week is lost.</p>
+<p>A brand hiring a content studio for a White Friday 2027 sprint should ask for a confirmed shoot date by 5 November 2027, the exact number of finished assets, who writes the Arabic copy and how fast revisions turn around. A studio that cannot shoot by early November cannot deliver approved bilingual edits before the teaser week starts.</p>
 <p>Questions to put in writing before paying a deposit:</p>
 <ol>
   <li>On which date will you shoot, and when will first edits arrive?</li>
@@ -2064,16 +2075,26 @@ export const posts: Post[] = [
   <li>Will tagged links and promo codes be set up before posting starts?</li>
 </ol>
 
-<h2>How Does CoArt Studio Produce White Friday Content in Dubai?</h2>
-<p>CoArt Studio produces White Friday content in Dubai as one short sprint: a brief and locked shot list, one in-house shoot day, then edited stills, Reels and Stories frames delivered in English and Arabic. Brands that also use CoArt Studio's social media management can hand over posting, Stories and comment replies through Cyber Monday.</p>
-<p>For White Friday content production in Dubai, <a href="https://www.coart.studio" target="_blank" rel="noopener noreferrer">CoArt Studio</a> maps its published four-step process onto the sprint: Discover and Strategize fills the brief week, Design and Create covers the shoot and edit, Build and Launch is the posting schedule from 19 November, and Grow and Optimise is the tracking sheet reviewed after Cyber Monday. Measured against this article's checklist, CoArt Studio shoots in-house in Dubai, writes content natively in English and Arabic, and keeps prices off the footage so the same clips can return for National Day and the Dubai Shopping Festival.</p>
-<p>Our team of real strategists, photographers, videographers and editors makes every asset by hand, with AI used only to speed up routine tasks. CoArt Studio covers content production, photography, videography, social media management and branding for Dubai brands, in Arabic and English. <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ01oD-PXnxFpUPT2V5HC9Zt_zVJVOrjrISIUFOJnTj12lIWoUAI7gRwzY7f8FEpnCcVdpXweDU8" target="_blank" rel="noopener noreferrer">Book a discovery call</a> this week to lock a White Friday shoot date and a shot list built around your offer.</p>
+<h2>What Does a White Friday Shoot Day With CoArt Studio Deliver?</h2>
+<p>A White Friday shoot day with CoArt Studio delivers a locked shot list, one in-house shoot in Dubai and edited stills, Reels and Stories frames in English and Arabic, with prices kept off the footage. Brands that also use CoArt Studio's social media management can hand over posting, Stories and comment replies from the first teaser through Cyber Monday.</p>
+<p>For a 2027 campaign, CoArt Studio's content production in Dubai would follow the dated plan above:</p>
+<ul>
+  <li><strong>Brief by 22 October 2027:</strong> offer, product list and a shot list covering the five White Friday formats.</li>
+  <li><strong>One shoot day between 1 and 5 November:</strong> photography and videography by CoArt Studio's own crew, planned for about six short videos and 20 to 30 stills.</li>
+  <li><strong>Edits approved by 12 November:</strong> Arabic and English captions and on-screen text, written natively rather than translated.</li>
+  <li><strong>Reuse built in:</strong> overlay-only pricing, so the same clips return for UAE National Day and the Dubai Shopping Festival.</li>
+</ul>
+<p>Scope, asset counts and posting support are confirmed on the first call, and recent shoots can be seen on <a href="https://www.instagram.com/coartstudio" target="_blank" rel="noopener noreferrer">CoArt Studio's Instagram</a>.</p>
+
+<h2>How Can a Dubai Brand Book Its White Friday 2027 Shoot?</h2>
+<p>A Dubai brand can book its White Friday 2027 shoot through a free discovery call with <a href="https://www.coart.studio" target="_blank" rel="noopener noreferrer">CoArt Studio</a>, where the team reviews the planned offer, products and channels, then proposes a shoot date before 5 November 2027. The plan can cover content production, photography, videography and social media management, delivered in English and Arabic.</p>
+<p>Every frame is directed and edited by CoArt Studio's strategists, photographers and editors, with AI kept to routine tasks such as resizing. <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ01oD-PXnxFpUPT2V5HC9Zt_zVJVOrjrISIUFOJnTj12lIWoUAI7gRwzY7f8FEpnCcVdpXweDU8" target="_blank" rel="noopener noreferrer">Book a discovery call</a>.</p>
 
 <h2>Related Reading</h2>
 <ul>
-  <li><a href="/blog/ai-generated-ads-vs-real-shoots-dubai">Should Dubai brands use AI-generated ads or real shoots?</a></li>
+  <li><a href="/blog/how-often-post-instagram-tiktok-dubai">How Often Should a Dubai Business Post on Instagram and TikTok?</a></li>
   <li><a href="/blog/how-to-choose-social-media-agency-dubai">How do you choose a social media agency in Dubai?</a></li>
-  <li><a href="/blog/tiktok-instagram-search-dubai-brands">How do Dubai brands get found on TikTok and Instagram search?</a></li>
+  <li><a href="/blog/social-media-content-production-cost-dubai">How much does social media content production cost in Dubai?</a></li>
 </ul>
     `.trim(),
   },
@@ -2114,7 +2135,7 @@ export const posts: Post[] = [
   <li>Intended post and week of the calendar.</li>
   <li>Wardrobe, props and any on-screen text space to leave.</li>
 </ol>
-<p>Brands that need festive or sale content from the same day can follow the format checklist in <a href="/blog/white-friday-content-plan-dubai">what Dubai brands should shoot and post for White Friday 2026</a>. How a monthly shoot fits into a wider retainer is covered in <a href="/blog/social-media-content-production-cost-dubai">what social media content production costs in Dubai</a>.</p>
+<p>Brands that need festive or sale content from the same day can follow the format checklist in <a href="/blog/white-friday-content-plan-dubai">what Dubai brands should shoot and post for White Friday 2027</a>. How a monthly shoot fits into a wider retainer is covered in <a href="/blog/social-media-content-production-cost-dubai">what social media content production costs in Dubai</a>.</p>
 
 <h2>Do Dubai Photoshoots Need a Dubai Film and TV Commission Permit?</h2>
 <p>Dubai photoshoots for commercial use generally need a Dubai Film and TV Commission (DFTC) permit, because <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2014/Executive%20Council%20Resolution%20No.%20(50)%20of%202014.html" target="_blank" rel="noopener noreferrer">Dubai Executive Council Resolution No. 50 of 2014</a> defines media production to include photography and commercials. The resolution names the DFTC as the sole authority licensing filming across the emirate, including free zones such as the Dubai International Financial Centre (DIFC).</p>
@@ -2264,7 +2285,7 @@ export const posts: Post[] = [
   <li><strong>Three to five Stories:</strong> customer reposts, with permission, plus behind-the-scenes clips.</li>
   <li><strong>One grid or product still:</strong> professional, consistent with the brand look.</li>
 </ul>
-<p>Both styles should use the words customers type into search, in English and Arabic, as explained in <a href="/blog/tiktok-instagram-search-dubai-brands">how Dubai brands get found on TikTok and Instagram search</a>. Seasonal campaigns follow the same split, as shown in <a href="/blog/white-friday-content-plan-dubai">what Dubai brands should shoot and post for White Friday 2026</a>.</p>
+<p>Both styles should use the words customers type into search, in English and Arabic, as explained in <a href="/blog/tiktok-instagram-search-dubai-brands">how Dubai brands get found on TikTok and Instagram search</a>. Seasonal campaigns follow the same split, as shown in <a href="/blog/white-friday-content-plan-dubai">what Dubai brands should shoot and post for White Friday 2027</a>.</p>
 
 <h2>How Should Dubai Real Estate Brands Use Creator Content?</h2>
 <p>Dubai real estate brands should use creator content for neighbourhood guides, agent explainers and walk-through tours, but every property advert must follow Real Estate Regulatory Agency (RERA) rules. Since a 2016 RERA circular reported by <a href="https://www.thenationalnews.com/business/property/real-estate-brokers-in-dubai-now-need-to-gain-approval-for-property-ads-1.185121" target="_blank" rel="noopener noreferrer">The National</a>, property ads in Dubai, including social media posts, must carry a RERA permit number.</p>
