@@ -402,6 +402,7 @@ export const posts: Post[] = [
   <li><a href="/blog/how-to-choose-a-digital-agency-for-your-startup">How to choose the right digital agency for your startup</a></li>
   <li><a href="/blog/website-redesign-dubai">When Does a Dubai Business Need a Website Redesign?</a></li>
 <li><a href="/blog/seo-vs-google-ads-dubai">SEO vs Google Ads in Dubai: Where Should You Spend Your Budget?</a></li>
+<li><a href="/blog/ecommerce-development-guide-dubai">How Does E-commerce Development Work in Dubai?</a></li>
 </ul>
     `.trim(),
   },
@@ -631,6 +632,7 @@ export const posts: Post[] = [
   <li><a href="/blog/geo-generative-engine-optimization-dubai">What is GEO and why your Dubai business needs it</a></li>
   <li><a href="/blog/ai-agents-dubai-businesses-2026">What are AI agents and how are Dubai businesses using them in 2026?</a></li>
   <li><a href="/blog/website-cost-dubai">How much does a website cost in Dubai?</a></li>
+<li><a href="/blog/best-ecommerce-platform-uae">What Is the Best E-commerce Platform for UAE Businesses?</a></li>
 </ul>
     `.trim(),
   },
@@ -745,6 +747,7 @@ export const posts: Post[] = [
   <li><a href="/blog/product-photography-cost-dubai">How much does product photography cost in Dubai?</a></li>
   <li><a href="/blog/social-media-marketing-trends-dubai-2026">What are the social media marketing trends in Dubai for 2026?</a></li>
   <li><a href="/blog/ai-generated-ads-vs-real-shoots-dubai">Should Dubai Brands Use AI-Generated Ads or Real Shoots?</a></li>
+<li><a href="/blog/social-media-content-budget-2027-dubai">How Much Should a Dubai Business Budget for Social Media and Content in 2027?</a></li>
 </ul>
     `.trim(),
   },
@@ -863,6 +866,7 @@ export const posts: Post[] = [
   <li><a href="/blog/social-media-marketing-trends-dubai-2026">What are the social media marketing trends in Dubai for 2026?</a></li>
   <li><a href="/blog/how-to-choose-social-media-agency-dubai">How Do You Choose a Social Media Agency in Dubai?</a></li>
   <li><a href="/blog/how-often-post-instagram-tiktok-dubai">How Often Should a Dubai Business Post on Instagram and TikTok?</a></li>
+<li><a href="/blog/social-media-content-budget-2027-dubai">How Much Should a Dubai Business Budget for Social Media and Content in 2027?</a></li>
 </ul>
     `.trim(),
   },
@@ -967,6 +971,7 @@ export const posts: Post[] = [
   <li><a href="/blog/product-photography-cost-dubai">How much does product photography cost in Dubai?</a></li>
   <li><a href="/blog/brand-identity-why-it-matters">Why does brand identity matter and when should you invest in it?</a></li>
   <li><a href="/blog/white-friday-content-plan-dubai">What should Dubai brands shoot and post for White Friday 2027?</a></li>
+<li><a href="/blog/social-media-content-budget-2027-dubai">How Much Should a Dubai Business Budget for Social Media and Content in 2027?</a></li>
 </ul>
     `.trim(),
   },
@@ -1075,6 +1080,7 @@ export const posts: Post[] = [
   <li><a href="/blog/agentic-commerce-dubai-online-store-ai-shopping-agents">What is agentic commerce and is your Dubai online store ready?</a></li>
   <li><a href="/blog/social-media-content-production-cost-dubai">How much does social media content production cost in Dubai?</a></li>
   <li><a href="/blog/brand-video-production-cost-dubai">How Much Does a Corporate or Brand Video Cost in Dubai?</a></li>
+<li><a href="/blog/ecommerce-development-guide-dubai">How Does E-commerce Development Work in Dubai?</a></li>
 </ul>
     `.trim(),
   },
@@ -2488,6 +2494,7 @@ export const posts: Post[] = [
 <li><a href="/blog/ugc-vs-professional-content-dubai">UGC vs Professional Content: What Should Dubai Brands Post?</a></li>
 <li><a href="/blog/social-media-marketing-trends-dubai-2026">Social Media Marketing Trends in Dubai for 2026</a></li>
 <li><a href="/blog/plan-brand-photoshoot-dubai">How Should a Dubai Brand Plan a Photoshoot?</a></li>
+<li><a href="/blog/social-media-content-budget-2027-dubai">How Much Should a Dubai Business Budget for Social Media and Content in 2027?</a></li>
 </ul>
     `.trim(),
   },
@@ -2618,6 +2625,7 @@ export const posts: Post[] = [
 <li><a href="/blog/agentic-commerce-dubai-online-store-ai-shopping-agents">What Is Agentic Commerce and Is Your Dubai Online Store Ready for AI Shopping Agents?</a></li>
 <li><a href="/blog/mobile-app-development-cost-dubai">How Much Does It Cost to Build a Mobile App in Dubai?</a></li>
 <li><a href="/blog/local-seo-dubai">Local SEO in Dubai: How Do Businesses Rank in Their Area?</a></li>
+<li><a href="/blog/best-ecommerce-platform-uae">What Is the Best E-commerce Platform for UAE Businesses?</a></li>
 </ul>
     `.trim(),
   },
@@ -3106,6 +3114,394 @@ export const posts: Post[] = [
 <li><a href="/blog/ai-agents-dubai-businesses-2026">What Are AI Agents and How Are Dubai Businesses Using Them in 2026?</a></li>
 <li><a href="/blog/agentic-commerce-dubai-online-store-ai-shopping-agents">What Is Agentic Commerce and Is Your Dubai Online Store Ready for AI Shopping Agents?</a></li>
 <li><a href="/blog/ai-consulting-cost-dubai">How Much Does AI Consulting Cost in Dubai?</a></li>
+</ul>
+    `.trim(),
+  },
+  {
+    slug: "social-media-content-budget-2027-dubai",
+    title: "How Much Should a Dubai Business Budget for Social Media and Content in 2027?",
+    excerpt: "Social media and content budgets in Dubai for 2027: about AED 143,000 for a startup and AED 402,000 for an SME, with VAT. See line items and a quarterly plan.",
+    date: "November 30, 2026",
+    category: "Digital Marketing",
+    image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=85",
+    readTime: "11 min read",
+    content: `
+<p>A Dubai business should budget about AED 143,000 for social media and content in 2027 as a startup, or about AED 402,000 as a small or medium-sized enterprise (SME). CoArt Studio's illustrative totals use published Dubai retainer and shoot-day rates, plus paid social ad spend, 5% UAE value added tax (VAT) on fees and a 10% reserve.</p>
+
+<p>A social media and content budget is the yearly sum a business sets aside to run its channels, produce photos and videos, pay for social ads, hire creators and license tools. This guide covers when to set the 2027 budget, the line items, totals for three business sizes, a worked SME budget, where extra money should go, a quarterly plan, a restaurant example, measurement and what to ask a provider.</p>
+
+<h2>Why should a Dubai business set its 2027 social media budget in December?</h2>
+<p>A Dubai business should set its 2027 social media budget in December because Ramadan 2027 is expected to begin on Monday 8 February 2027, according to an Emirates Astronomical Society forecast reported by Gulf News in October 2026. Ramadan campaigns typically take eight to ten weeks from concept to posting, so concepts must be agreed by mid-December 2026 and shoots finished by mid-January 2027.</p>
+<p>The <a href="https://gulfnews.com/uae/when-will-ramadan-2027-begin-uae-astronomers-share-latest-moon-sighting-forecasts-1.500705567" target="_blank" rel="noopener noreferrer">Gulf News report</a> quotes Ibrahim Al Jarwan, chairman of the Emirates Astronomical Society, and places Eid Al Fitr on Tuesday 9 March or Wednesday 10 March 2027. Both dates remain subject to official moon sighting.</p>
+<p>Budget pressure makes early planning more important, not less. Adobe's 2027 marketing trends survey of 502 marketing professionals and 1,011 consumers in the United States found that only 46 percent of marketers expect their overall budget to rise in 2027, according to <a href="https://www.marketingtechnews.net/news/ai-marketing-trends-2027/" target="_blank" rel="noopener noreferrer">Marketing Tech News</a>. Budget constraints were the most cited 2027 challenge, at 36 percent, a figure also reported by <a href="https://smallbiztrends.com/marketers-embrace-ai-as-consumer-trust-gap-widens-for-2027/" target="_blank" rel="noopener noreferrer">Small Business Trends</a>. No UAE equivalent of that budget survey existed as of November 2026, when this guide was checked.</p>
+<p>The common habit is to copy last year's figure and add a little. A better method starts from goals, as <a href="/blog/social-media-marketing-trends-dubai-2026">the social media marketing trends shaping Dubai in 2026</a> also suggest. <a href="https://sproutsocial.com/insights/?p=94079" target="_blank" rel="noopener noreferrer">Sprout Social's 2027 budget guide</a> suggests a 70/20/10 split: 70 percent on proven tactics, 20 percent on growth bets and 10 percent on experiments. The illustrative budgets below keep that 10 percent as a trend reserve.</p>
+
+<h2>What line items belong in a 2027 social media and content budget?</h2>
+<p>A 2027 social media and content budget in Dubai has six core line items: social media management, content production, paid social ad spend, creator campaigns, tools, and a reserve for trends. Sprout Social's guide to building a 2027 social media budget, published 30 October 2026, lists content creation, paid ads, tools, agencies or contractors, influencer marketing, team salaries and social intelligence as the standard categories.</p>
+<p>The Sprout Social guide is written for a global audience. Dubai budgets carry extra costs that the generic templates often miss:</p>
+<ul>
+<li><strong>Arabic versions:</strong> separate Arabic captions, voiceovers or on-screen text, not machine translation of the English post.</li>
+<li><strong>Creator usage rights:</strong> a fee for running a creator's video as a paid ad, agreed in writing before filming.</li>
+<li><strong>Creator permits:</strong> UAE creators who promote brands need a valid Advertiser Permit, covered in <a href="/blog/ugc-vs-professional-content-dubai">UGC vs professional content for Dubai brands</a>.</li>
+<li><strong>Community management:</strong> replies to comments and direct messages, often in two languages and seven days a week in peak seasons.</li>
+<li><strong>Paid social management:</strong> a separate fee from the ad spend itself, unless a full-service retainer includes it.</li>
+<li><strong>Measurement:</strong> time for a monthly report that links posts to enquiries, bookings or sales.</li>
+<li><strong>VAT:</strong> the Federal Tax Authority's <a href="https://tax.gov.ae/en/taxes/vat.aspx" target="_blank" rel="noopener noreferrer">VAT page</a> applies a 5 percent rate, so agency and studio fees need 5 percent added in the budget.</li>
+</ul>
+<p>Sprout Social lists plans from USD 79 per seat per month on annual billing, roughly AED 290 a month, which is why the budgets below allow about AED 300 per seat each month.</p>
+
+<h2>How much should a Dubai startup, SME or established brand spend on social media in 2027?</h2>
+<p>A Dubai startup should plan about AED 143,000 for social media and content in 2027. A Dubai SME should plan about AED 402,000. A Dubai established brand should plan about AED 1.03 million. Each CoArt Studio illustrative total includes social media management, shoots, paid social ad spend, 5% UAE VAT on fees and a 10% reserve.</p>
+<p>The table shows that management takes the largest share at every size, between 42 and 47 percent of the total:</p>
+<table>
+<thead><tr><th>Business size</th><th>Monthly management</th><th>Production and creators per year</th><th>Paid social ad spend per year</th><th>Illustrative 2027 total</th></tr></thead>
+<tbody>
+<tr><td>Startup</td><td>AED 5,000 (one or two platforms)</td><td>AED 32,000 (four shoot days at AED 8,000)</td><td>AED 30,000</td><td>About AED 143,000</td></tr>
+<tr><td>SME</td><td>AED 12,000 (multi-platform growth) plus AED 2,500 paid social management</td><td>AED 80,000 (four shoot days at AED 15,000, two creator campaigns at AED 10,000)</td><td>AED 96,000</td><td>About AED 402,000</td></tr>
+<tr><td>Established brand</td><td>AED 40,000 (full service with content production)</td><td>AED 120,000 (one brand film at AED 60,000, four creator campaigns at AED 15,000)</td><td>AED 300,000</td><td>About AED 1.03 million</td></tr>
+</tbody>
+</table>
+<p>CoArt Studio built these totals in November 2026 by choosing one point inside each band published in its own Dubai cost guides; creator fees and ad spend are planning assumptions, and the totals add 5% VAT on fees plus a 10% reserve. Adding platforms, Arabic editions or a monthly shoot day pushes a business toward the next row.</p>
+<p><a href="/blog/social-media-management-cost-dubai">Social media management in Dubai costs</a> AED 4,000 to AED 9,000 a month for one or two platforms, AED 9,000 to AED 20,000 for multi-platform growth packages and AED 30,000 to AED 60,000 for full service with content production. <a href="/blog/social-media-content-production-cost-dubai">Social media content production in Dubai costs</a> AED 1,500 to AED 6,000 per finished Reel and AED 7,000 to AED 20,000 per full shoot day. A directed brand film starts at AED 50,000, as the <a href="/blog/brand-video-production-cost-dubai">Dubai brand video cost guide</a> explains.</p>
+
+<h2>What does a worked 2027 social media budget look like for a Dubai SME?</h2>
+<p>A worked 2027 social media budget for a Dubai SME totals AED 401,840, or about AED 402,000 for the year and AED 33,500 a month. The SME pays AED 257,600 in services, AED 12,880 in 5% VAT, AED 96,000 in paid social ad spend and a AED 35,360 trend reserve. Social media management, at AED 174,000 including paid social management, is 43 percent of the year.</p>
+<p>The arithmetic below uses the SME row from the previous table:</p>
+<table>
+<thead><tr><th>Line item</th><th>Calculation</th><th>Annual AED</th></tr></thead>
+<tbody>
+<tr><td>Social media management (multi-platform growth)</td><td>12 months x AED 12,000</td><td>144,000</td></tr>
+<tr><td>Paid social management</td><td>12 months x AED 2,500</td><td>30,000</td></tr>
+<tr><td>Content production</td><td>4 shoot days x AED 15,000</td><td>60,000</td></tr>
+<tr><td>Creator campaigns, usage rights included</td><td>2 campaigns x AED 10,000</td><td>20,000</td></tr>
+<tr><td>Tools</td><td>12 months x AED 300</td><td>3,600</td></tr>
+<tr><td>VAT on services</td><td>5% x AED 257,600</td><td>12,880</td></tr>
+<tr><td>Paid social ad spend</td><td>12 months x AED 8,000</td><td>96,000</td></tr>
+<tr><td>Trend reserve</td><td>10% x AED 353,600</td><td>35,360</td></tr>
+<tr><td><strong>Total</strong></td><td>Sum of all lines</td><td><strong>401,840</strong></td></tr>
+</tbody>
+</table>
+<p>The prices are illustrative points within CoArt Studio's published Dubai bands as of November 2026. Ad spend is paid to Meta or TikTok directly, and any tax appears on the platform's own invoice, so it sits outside the VAT line.</p>
+<p>The reserve is the line most often cut and most often missed. It pays for a fast trend Reel, an extra creator post that is working, or a boost behind an organic post that is already spreading.</p>
+
+<h2>Where should Dubai brands put extra social media money in 2027?</h2>
+<p>Dubai brands should put extra social media money in 2027 into short-form social video, native Arabic content and paid support for organic posts. The Interactive Advertising Bureau (IAB) MENA 2025 Digital Adspend study, published in June 2026, found that social advertising in the Middle East and North Africa grew 19.3 percent in 2025 and social video grew 23.6 percent.</p>
+<p>The <a href="https://iabmena.com/2026-2025-mena-digital-adspend/" target="_blank" rel="noopener noreferrer">IAB MENA study</a> puts total regional digital ad spend at USD 8.185 billion in 2025, up 17.8 percent year on year. The public summary does not give a UAE-only split, so the regional figure is the closest available benchmark.</p>
+<p>Marketer intent points the same way. <a href="https://www.marketingtechnews.net/news/ai-marketing-trends-2027/" target="_blank" rel="noopener noreferrer">Adobe's 2027 survey</a> of United States marketers ranks AI tools and automation first at 74 percent planning more spend, then content creation and production at 58 percent, data and analytics at 55 percent, and social media and influencer marketing at 49 percent. The 74 percent figure appears in both the Marketing Tech News and Small Business Trends reports. The sample is US only, so the ranking is directional for Dubai.</p>
+<p>AI content needs a careful line in the budget. Sprout Social's Q1 2026 Pulse Survey, cited in <a href="https://sproutsocial.com/insights/?p=94079" target="_blank" rel="noopener noreferrer">its 2027 budget guide</a>, found that 28 percent of consumers want brands to stop posting unlabelled AI-generated content. Dubai brands weighing AI visuals against a shoot can compare the trade-offs in <a href="/blog/ai-generated-ads-vs-real-shoots-dubai">AI-generated ads vs real shoots for Dubai brands</a>, and the wider shift is covered in <a href="/blog/ai-changing-digital-marketing-uae">how AI is changing digital marketing in the UAE</a>.</p>
+
+<h2>How should a Dubai brand split its 2027 content budget by quarter?</h2>
+<p>A Dubai brand should split its 2027 content budget into four quarterly shoot blocks, putting about 30 percent each into the first and fourth quarters. The first quarter covers Ramadan, expected from Monday 8 February 2027, and the fourth covers White Friday on Friday 26 November 2027 and UAE National Day on Thursday 2 December 2027.</p>
+<p>Each quarterly shoot block feeds a month-by-month calendar, split as follows:</p>
+<table>
+<thead><tr><th>Quarter</th><th>Key 2027 moments</th><th>Shoot block</th><th>Share of production budget</th></tr></thead>
+<tbody>
+<tr><td>Q1 (January to March)</td><td>Ramadan from 8 February (expected); Eid Al Fitr on 9 or 10 March (expected)</td><td>Ramadan and Eid shoot finished by mid-January</td><td>30%</td></tr>
+<tr><td>Q2 (April to June)</td><td>Eid Al Adha (date set by moon sighting); start of summer</td><td>Summer offers and Eid Al Adha shoot in April</td><td>20%</td></tr>
+<tr><td>Q3 (July to September)</td><td>Summer season; back to school</td><td>Back-to-school and autumn launch shoot in July</td><td>20%</td></tr>
+<tr><td>Q4 (October to December)</td><td>White Friday 26 November; National Day 2 December; Dubai Shopping Festival (DSF), 2027 to 2028 dates not yet announced</td><td>White Friday and festive shoot finished by 5 November</td><td>30%</td></tr>
+</tbody>
+</table>
+<p>The fourth-quarter dates match the timelines in <a href="/blog/white-friday-content-plan-dubai">what Dubai brands should shoot and post for White Friday 2027</a> and <a href="/blog/dsf-festive-season-content-plan-dubai">how Dubai brands should plan DSF and festive season content</a>. Dubai Shopping Festival dates for the 2027 to 2028 season had not been announced as of November 2026.</p>
+
+<h3>What does a 2027 content budget look like for a Dubai restaurant or cafe?</h3>
+<p>A 2027 content budget for a Dubai restaurant or cafe has to front-load Ramadan, because iftar and suhoor menus must be shot and approved before Monday 8 February 2027. Most food and beverage (F&amp;B) brands also need a menu library. Forty dish photos at AED 300 each cost AED 12,000, inside the AED 150 to AED 600 per e-commerce image band in the <a href="/blog/product-photography-cost-dubai">product photography cost guide for Dubai</a>. A second menu shoot in September covers autumn launches and the festive season.</p>
+
+<h2>Which three numbers should a Dubai brand track each month in 2027?</h2>
+<p>A Dubai brand should track three numbers each month in 2027: cost per finished asset, the share of reach coming from non-followers, and enquiries per AED 1,000 spent. Together these three numbers show whether the social media budget is buying efficient content, reaching new audiences and producing calls, bookings or sales.</p>
+<ol>
+<li><strong>Cost per finished asset:</strong> divide production spend by the photos and videos delivered. An SME shoot day at AED 15,000 that yields 14 vertical videos costs about AED 1,070 per video, below the AED 1,500 to AED 6,000 single-Reel band.</li>
+<li><strong>Non-follower reach share:</strong> Instagram Insights splits accounts reached into followers and non-followers for each post. A rising share means content is being discovered, not only seen by existing fans.</li>
+<li><strong>Enquiries per AED 1,000:</strong> divide direct messages, calls, bookings or sales from social by total monthly spend, comparing quarters rather than single months.</li>
+</ol>
+<p>Hannah Finch, Head of Content at CoArt Studio, books the four shoot days into an annual plan before setting any weekly posting target. Her planning sheet gives each shoot day 4 set-ups of 3 to 4 short videos, so one day supplies 12 to 16 vertical videos plus stills. The most common budgeting mistake she sees in Dubai is the reverse: a brand commits to daily posting in January, then finds no money left for a Ramadan shoot.</p>
+
+<h2>What should a Dubai business ask before signing a 2027 social media retainer?</h2>
+<p>A Dubai business should ask five questions before signing a 2027 social media retainer: what the monthly fee includes, how many shoot days a year it covers, whether Arabic versions cost extra, who owns the ad accounts, and how results are reported.</p>
+<ul>
+<li>Is paid social management inside the retainer, or billed on top of ad spend?</li>
+<li>Are shoot days, editing and Arabic captions itemised in AED?</li>
+<li>Does the business keep ownership of its Meta Business Suite and TikTok ad accounts, with the provider given partner access?</li>
+<li>Who negotiates creator usage rights, and for how long can ads run?</li>
+<li>What does the monthly report show, and does it include the three numbers above?</li>
+</ul>
+<p>The full selection process, including red flags, is in <a href="/blog/how-to-choose-social-media-agency-dubai">how to choose a social media agency in Dubai</a>. A freelancer can suit a startup with one platform and a small shoot budget. A studio fits better when the plan needs shoots, Arabic content and paid social under one schedule.</p>
+
+<h2>What does CoArt Studio deliver in the first month of a 2027 content plan?</h2>
+<p>CoArt Studio delivers a 2027 content plan in Dubai in its first month as three outputs: an itemised AED budget across the line items above, a 12-month calendar with four shoot blocks, and the first-quarter Ramadan shoot. Content is produced in English and Arabic, and the plan follows the studio's published process, starting with Discover and Strategize.</p>
+<p>A typical first month for a 2027 plan runs in three parts:</p>
+<ul>
+<li><strong>Week 1:</strong> a budget session that fixes the business size row, the platforms and the monthly management tier.</li>
+<li><strong>Week 2:</strong> the 12-month calendar, with Ramadan, Eid, summer, back to school, White Friday and National Day mapped to four shoot blocks.</li>
+<li><strong>Weeks 3 and 4:</strong> the Ramadan shoot day, planned at 4 set-ups for 12 to 16 vertical videos plus stills, with English and Arabic captions.</li>
+</ul>
+<p>CoArt Studio handles 2027 social media management in Dubai together with the content production that feeds it, with every shoot planned and directed in house. Paid advertising runs on Meta and Google. Creator sourcing and usage-rights terms are scoped on the discovery call. The studio's latest Dubai shoots can be seen on <a href="https://www.instagram.com/coartstudio" target="_blank" rel="noopener noreferrer">CoArt Studio's Instagram</a>.</p>
+
+<h2>How can a Dubai business turn its 2027 budget into a content plan?</h2>
+<p>A Dubai business can turn its 2027 social media budget into a content plan by booking a discovery call before mid-December 2026, so the Ramadan shoot is scheduled before Monday 8 February 2027. <a href="https://www.coart.studio" target="_blank" rel="noopener noreferrer">CoArt Studio</a> pairs human strategists, directors and editors with AI as a working tool to plan, shoot and run a year of bilingual social content.</p>
+<p><a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ01oD-PXnxFpUPT2V5HC9Zt_zVJVOrjrISIUFOJnTj12lIWoUAI7gRwzY7f8FEpnCcVdpXweDU8" target="_blank" rel="noopener noreferrer">Book a discovery call</a> to get an itemised 2027 plan covering social media management, content production, photography and videography.</p>
+
+<h2>Related Reading</h2>
+<ul>
+<li><a href="/blog/how-often-post-instagram-tiktok-dubai">How Often Should a Dubai Business Post on Instagram and TikTok?</a></li>
+<li><a href="/blog/ugc-vs-professional-content-dubai">UGC vs Professional Content: What Should Dubai Brands Post?</a></li>
+<li><a href="/blog/white-friday-content-plan-dubai">What Should Dubai Brands Shoot and Post for White Friday 2027?</a></li>
+</ul>
+    `.trim(),
+  },
+  {
+    slug: "ecommerce-development-guide-dubai",
+    title: "How Does E-commerce Development Work in Dubai?",
+    excerpt: "E-commerce development in Dubai: a standard store costs AED 20,000 to AED 40,000 and launches in 8 to 16 weeks. See build stages, payments, laws and content.",
+    date: "November 30, 2026",
+    category: "Web & Mobile Apps",
+    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=85",
+    readTime: "11 min read",
+    content: `
+<p>E-commerce development in Dubai runs in five stages, from scoping to launch, and a typical online store goes live in 8 to 16 weeks. A standard Shopify or WooCommerce store with under 100 products costs AED 20,000 to AED 40,000 in Dubai, and a custom e-commerce build costs AED 55,000 to AED 110,000, before VAT and product photography.</p>
+
+<p>E-commerce development is the work of planning, designing, building and launching an online store, including its payments, shipping, catalogue and content. This guide covers the build stages and timeline, the UAE laws and licences that apply, checkout and delivery expectations, bilingual storefronts, the product content a store needs to sell, and what to ask a developer.</p>
+
+<h2>What does an e-commerce build in Dubai include?</h2>
+<p>An e-commerce build in Dubai includes six parts: a scoped catalogue and site map, a bilingual storefront design, the platform build, payment and shipping integrations, product photography and copy, and launch testing. A Dubai store also needs VAT-correct pricing and digital invoices, because the UAE government's eCommerce guidance requires sellers to issue a digital invoice for every transaction.</p>
+<p>The storefront is the visible part, but conversion depends on the parts behind it: checkout speed on a phone, delivery options shown before payment, and enough images per product to answer sizing questions.</p>
+<ul>
+<li><strong>Scope:</strong> product count, variants (size, colour), categories, and which channels the store feeds, such as Instagram Shopping or Google Merchant Center.</li>
+<li><strong>Design:</strong> mobile-first product, cart and checkout pages in English and Arabic.</li>
+<li><strong>Build:</strong> theme or custom front end, apps, user accounts, discount rules and analytics.</li>
+<li><strong>Integrations:</strong> payment gateway, buy-now-pay-later (BNPL), courier and inventory.</li>
+<li><strong>Content:</strong> product photography, lifestyle images, short videos, product descriptions and size guides.</li>
+<li><strong>Launch:</strong> test orders, VAT and invoice checks, speed checks and tracking set-up.</li>
+</ul>
+
+<h2>How long does it take to build an online store in Dubai?</h2>
+<p>An online store in Dubai typically takes 8 to 16 weeks to build from first workshop to launch, depending on product count, custom features and how quickly product content is ready. A standard Shopify or WooCommerce store with a ready catalogue sits near 8 weeks, while custom e-commerce builds with integrations or bilingual content written from scratch sit near 16 weeks.</p>
+<p>The table below shows where the weeks go; photography and copy usually run in parallel with the build, which is why they rarely add time when booked early.</p>
+<table>
+<thead><tr><th>Stage</th><th>What happens</th><th>Typical duration</th></tr></thead>
+<tbody>
+<tr><td>Scoping and catalogue planning</td><td>Product list, variants, site map, platform choice, integrations list</td><td>1 to 2 weeks</td></tr>
+<tr><td>Storefront design</td><td>Mobile-first page designs in English and Arabic, checkout flow</td><td>2 to 3 weeks</td></tr>
+<tr><td>Build and integrations</td><td>Theme or custom build, payment gateway, BNPL, courier, apps</td><td>3 to 6 weeks</td></tr>
+<tr><td>Product photography and copy (parallel)</td><td>Packshots, lifestyle images, descriptions, size guides</td><td>2 to 4 weeks</td></tr>
+<tr><td>Testing and launch</td><td>Test orders, VAT invoices, speed and tracking checks</td><td>1 to 2 weeks</td></tr>
+</tbody>
+</table>
+<p>These durations reflect CoArt Studio's own scoping of Dubai store projects, reviewed in November 2026; the main things that stretch a timeline are late product data, a payment gateway account still awaiting approval, and Arabic copy that has not been briefed.</p>
+<p>Gerald Tony, Founder of CoArt Studio, treats the payment gateway application as the first task of week one rather than a build task. Merchant approval from a UAE gateway needs the trade licence, a live returns policy and a store URL, so a store whose gateway is applied for in week six often finishes the build and then waits.</p>
+
+<h2>How much does e-commerce development cost in Dubai?</h2>
+<p>E-commerce development in Dubai costs AED 20,000 to AED 40,000 for a standard Shopify or WooCommerce store with under 100 products. A custom e-commerce build with product configurators, subscriptions or marketplace features costs AED 55,000 to AED 110,000. These bands come from CoArt Studio's Dubai website cost guide and exclude VAT, product photography and platform subscriptions.</p>
+<p>The full breakdown of website and store pricing sits in the guide to <a href="/blog/website-cost-dubai">how much a website costs in Dubai</a>, so this section focuses on what a launch budget looks like once content is added. The worked example below prices an 80-product fashion boutique on a standard store, with product images priced inside the AED 150 to AED 600 per e-commerce image band from the guide to <a href="/blog/product-photography-cost-dubai">how much product photography costs in Dubai</a>.</p>
+<table>
+<thead><tr><th>Line item</th><th>Calculation</th><th>AED</th></tr></thead>
+<tbody>
+<tr><td>Standard store build (under 100 products)</td><td>Mid-band quote</td><td>30,000</td></tr>
+<tr><td>E-commerce product images</td><td>80 products x 2 images x AED 200</td><td>32,000</td></tr>
+<tr><td>Half-day lifestyle shoot</td><td>One shoot for homepage and social</td><td>8,000</td></tr>
+<tr><td>Subtotal</td><td>30,000 + 32,000 + 8,000</td><td>70,000</td></tr>
+<tr><td>VAT at 5%</td><td>70,000 x 0.05</td><td>3,500</td></tr>
+<tr><td>Total launch budget</td><td>70,000 + 3,500</td><td>73,500</td></tr>
+</tbody>
+</table>
+<p>This worked example uses typical Dubai market rates checked in November 2026 and the 5% standard rate published by the <a href="https://tax.gov.ae/en/taxes/vat.aspx" target="_blank" rel="noopener noreferrer">UAE Federal Tax Authority</a>; it excludes gateway transaction fees, monthly platform and app subscriptions, and ad spend. Product content can match or exceed the build cost, which is the line most first budgets leave out.</p>
+
+<h2>What licence and laws apply to an online store in the UAE?</h2>
+<p>An online store in the UAE is governed by Federal Decree-Law No. 14 of 2023 on Modern Technology-Based Trade, the main federal e-commerce law, according to the UAE government portal u.ae. A mainland seller needs a commercial licence with an e-commerce activity from the emirate's Department of Economic Development, and the u.ae portal states that all eCommerce licences also need approval from the Telecommunications and Digital Government Regulatory Authority (TDRA).</p>
+<p>The <a href="https://u.ae/en/information-and-services/business/managing-and-growing-your-business/ecommerce" target="_blank" rel="noopener noreferrer">u.ae eCommerce page</a>, updated in September 2026, also lists Federal Decree-Law No. 46 of 2021 on Electronic Transactions and Trust Services and sets out seller duties: accurate product information, no misleading practices, data privacy rules and a digital invoice for every transaction. In Dubai, the licensing body is the Department of Economy and Tourism (DET), and free zone companies apply through their own free zone authority.</p>
+<p>Two consequences shape the build: variant photos and descriptions must match stock, and order emails must produce a VAT-correct invoice, tested with a real order before launch. Licence activity codes are a question for a licensing consultant, not the developer.</p>
+
+<h2>Which payment and checkout options do UAE shoppers expect?</h2>
+<p>UAE shoppers expect card payments, Apple Pay and Google Pay, and buy-now-pay-later (BNPL) options such as Tabby and Tamara at checkout. Baymard Institute's October 2026 cart abandonment research, based on US shoppers, lists extra costs at checkout (40%), slow delivery (20%) and not trusting the site with card details (19%) as the top reasons shoppers leave without buying.</p>
+<p>Baymard Institute puts the average documented cart abandonment rate at 70.22%, an unweighted average of 50 studies published between 2006 and 2025, on its <a href="https://baymard.com/blog/cart-abandonment-rate" target="_blank" rel="noopener noreferrer">cart abandonment statistics page</a>. No UAE equivalent of that rate had been published as of November 2026, so Dubai stores should treat it as a global benchmark. The same Baymard list puts forced account creation at 18% and too few payment methods at 9%, which is why guest checkout and local payment options matter.</p>
+<p>A payment gateway is the service that authorises card payments and moves the money to the merchant's bank. UAE stores commonly connect gateways such as Checkout.com, Telr or PayTabs alongside Tabby or Tamara. Which gateways a platform supports in the UAE, and at what fee, changes often, so it is a question for the platform choice covered in <a href="/blog/best-ecommerce-platform-uae">what the best e-commerce platform is for UAE businesses</a>.</p>
+
+<h2>How should shipping and returns work for a Dubai online store?</h2>
+<p>Shipping and returns for a Dubai online store should show delivery options, costs and the returns policy before payment, because DHL's E-Commerce Trends Report 2025 found that 84% of UAE online shoppers would abandon a purchase if their preferred delivery option is not available. The same DHL report found that 85% of UAE shoppers will leave if the returns process does not match their expectations.</p>
+<p>The <a href="https://www.zawya.com/en/press-release/research-and-studies/new-report-by-dhl-spotlights-top-ai-and-social-media-trends-shaping-online-shopping-in-the-uae-yc29migo" target="_blank" rel="noopener noreferrer">DHL report</a> surveyed 24,000 online shoppers across 24 markets including the UAE; the UAE sample size is not published separately. Most Dubai stores state one delivery window for Dubai and another for the other emirates.</p>
+<ul>
+<li>Show the delivery fee and estimated date on the product page, not only at checkout.</li>
+<li>Publish a returns policy page with the number of days and who pays return shipping.</li>
+<li>Connect the courier so tracking links go out automatically in the order email.</li>
+<li>Set a free-delivery threshold that sits just above the average order value.</li>
+<li>Test a real order to Dubai and one to another emirate before launch.</li>
+</ul>
+
+<h2>Does a Dubai online store need Arabic and English?</h2>
+<p>A Dubai online store needs Arabic and English when it sells to Emirati and Arab shoppers or plans to expand to Saudi Arabia, and English alone can work for an expat-only niche. A bilingual store needs right-to-left (RTL) layouts, which mirror the page so Arabic reads from right to left, plus translated product copy, checkout labels and order emails.</p>
+<p>Arabic support is more than a translated theme. Buttons, prices, size tables and icons must mirror correctly, and product names often need adapting rather than translating. Simple, standard phrases work best on checkout, for example "Add to cart" as "أضف إلى السلة" and "Free delivery in Dubai" as "توصيل مجاني في دبي". The brand side of bilingual design, including matched Arabic logotypes, is covered in <a href="/blog/arabic-english-branding-dubai">whether a Dubai business needs Arabic and English branding</a>.</p>
+
+<h2>What product photography and content does an online store need to sell?</h2>
+<p>An online store needs product photography, lifestyle images, short vertical videos and clear descriptions, because UAE shoppers increasingly buy from social feeds before they reach the store. Deloitte's Digital Consumer Trends 2025 found that 73% of 2,000 consumers aged 18 to 50 in the UAE and Saudi Arabia bought through social media in the past year.</p>
+<p>The DHL E-Commerce Trends Report 2025 found that 86% of UAE online shoppers say they have already bought via social media. The samples differ, but both show that store images travel well beyond the store. The <a href="https://www.deloitte.com/middle-east/en/about/press-room/deloitte-digital-consumer-trends-2025-report-reveals-ai-adoption-surge-social-commerce-boom-and-changing-digital-behaviors-in-the-uaeand-ksa" target="_blank" rel="noopener noreferrer">Deloitte release</a>, published in September 2025, was the latest edition found when checked in November 2026.</p>
+<p>A workable content set per product is two or three clean packshots on a plain background, one in-context or on-model image, and a short video for top sellers. The same files feed Instagram Shopping, Google Merchant Center and paid ads. Product data that AI shopping assistants can read is the next layer, explained in <a href="/blog/agentic-commerce-dubai-online-store-ai-shopping-agents">what agentic commerce means for Dubai online stores</a>.</p>
+
+<h2>How should a Dubai fashion retailer approach e-commerce?</h2>
+<p>A Dubai fashion retailer should build its online store around sizing, on-model photography and an easy returns flow, because apparel and footwear was the UAE's largest e-commerce category in 2025 at AED 11.4 billion, according to EZDubai and Euromonitor International.</p>
+<p>The <a href="https://www.zawya.com/en/press-release/research-studies/ezdubai-logistics-hub-uae-e-commerce-market-size-reaches-aed-422bln-in-2025-1286875" target="_blank" rel="noopener noreferrer">EZDubai report</a> puts the whole UAE e-commerce market at AED 42.2 billion in 2025, about 15.7% of retail sales. For a fashion store, that means competing with marketplaces on detail: a size guide in centimetres on every product, the model's height and size in the caption, fabric close-ups, and modest-fit notes where relevant. Returns drive fashion margins, so the returns policy and the photography have to work together to set accurate expectations.</p>
+
+<h2>Which e-commerce platform should a Dubai business choose?</h2>
+<p>A Dubai business should choose Shopify for speed and low maintenance, WooCommerce for control on an existing WordPress site, regional platforms such as Salla or Zid for a Saudi-first plan, and a custom build only for features the others cannot handle. The right choice depends on catalogue size, payment gateways supported in the UAE and who maintains the store after launch.</p>
+<p>Plan prices, gateway support and Arabic RTL handling are compared side by side in <a href="/blog/best-ecommerce-platform-uae">what the best e-commerce platform is for UAE businesses</a>. The rule of thumb: pick the platform after the catalogue and integrations list are written, because those two documents usually make the choice obvious.</p>
+
+<h2>What should you ask an e-commerce developer in Dubai?</h2>
+<p>An e-commerce developer in Dubai should be able to answer who owns the store account, which payment gateways and couriers they have connected before, how the Arabic version is produced, and what is included after launch. A clear answer to each, in writing, separates a scoped quote from an estimate that grows during the build.</p>
+<ul>
+<li>Will the store, domain and gateway accounts be registered in the business's name?</li>
+<li>Which UAE gateways, BNPL providers and couriers have they integrated, and on which platform?</li>
+<li>Who writes and reviews the Arabic copy, and is it native-reviewed?</li>
+<li>Is product photography included, quoted separately or left to the client?</li>
+<li>How are VAT invoices configured and tested?</li>
+<li>What support, updates and training come after launch, and for how long?</li>
+<li>Is the quote itemised in AED, with platform and app subscriptions listed separately?</li>
+</ul>
+<p>After launch, the store needs to be found. Search visibility for a Dubai store starts with Google Merchant Center listings and local search, covered in <a href="/blog/local-seo-dubai">how local SEO works for Dubai businesses</a>.</p>
+
+<h2>How does CoArt Studio approach an e-commerce build for a Dubai fashion brand?</h2>
+<p>CoArt Studio approaches an e-commerce build for a Dubai fashion brand by planning the catalogue, the bilingual storefront and the product shoot as one project, so the images are ready when the build is. CoArt Studio provides e-commerce development in Dubai alongside product photography, content production and branding, with English and Arabic delivery.</p>
+<p>For a fashion label launching around 80 products, the work follows CoArt Studio's published four steps. Discover and Strategize produces the catalogue sheet, variant list, integrations list and platform recommendation. Design and Create covers the mobile-first English and Arabic page designs, the size-guide template and the shoot plan. Build and Launch covers the store build, payment, BNPL and courier connections, and test orders with VAT invoices. Grow and Optimise covers the first month of tracking and fixes.</p>
+<p>The shoot is what most store projects leave too late. For this kind of brand, one product shoot day is typically planned as a white-background packshot set plus an on-model set, delivering two packshots per product and a smaller on-model selection for hero products, with short vertical clips for Instagram Reels and the homepage. CoArt Studio reports that, in its own client work, online conversions rise 2.4 times on average after a new site or store goes live. Published web, app and content projects are on the <a href="https://www.coart.studio/#portfolio" target="_blank" rel="noopener noreferrer">CoArt Studio portfolio</a>.</p>
+
+<h2>How can a Dubai business start its e-commerce build?</h2>
+<p>A Dubai business can start its e-commerce build by listing its products, variants and delivery areas, then booking a discovery call to turn that list into an itemised AED quote and timeline. <a href="https://www.coart.studio" target="_blank" rel="noopener noreferrer">CoArt Studio</a> brings human designers, developers and photographers to the store and its launch content, using AI as a tool rather than a substitute.</p>
+<p><a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ01oD-PXnxFpUPT2V5HC9Zt_zVJVOrjrISIUFOJnTj12lIWoUAI7gRwzY7f8FEpnCcVdpXweDU8" target="_blank" rel="noopener noreferrer">Book a discovery call</a> to scope the store build, product photography and bilingual content in one plan.</p>
+
+<h2>Related Reading</h2>
+<ul>
+<li><a href="/blog/best-ecommerce-platform-uae">What Is the Best E-commerce Platform for UAE Businesses?</a></li>
+<li><a href="/blog/agentic-commerce-dubai-online-store-ai-shopping-agents">What Is Agentic Commerce and Is Your Dubai Online Store Ready for AI Shopping Agents?</a></li>
+<li><a href="/blog/plan-brand-photoshoot-dubai">How Should a Dubai Brand Plan a Photoshoot?</a></li>
+</ul>
+    `.trim(),
+  },
+  {
+    slug: "best-ecommerce-platform-uae",
+    title: "What Is the Best E-commerce Platform for UAE Businesses?",
+    excerpt: "The best e-commerce platform for UAE businesses is usually Shopify, from USD 24 a month billed yearly. Compare WooCommerce, Salla, fees and Arabic support.",
+    date: "November 30, 2026",
+    category: "Web & Mobile Apps",
+    image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&q=85",
+    readTime: "11 min read",
+    content: `
+<p>The best e-commerce platform for most UAE businesses is Shopify, which supports Shopify Payments in the UAE and starts at USD 24 a month billed yearly. WooCommerce suits Dubai businesses already running WordPress, Salla suits Saudi-first Gulf sellers from AED 990 a year, and a custom build suits stores needing features no platform offers.</p>
+
+<p>An e-commerce platform is the software that runs an online store's catalogue, cart, checkout, payments and orders. This guide compares Shopify, WooCommerce, Salla, Zid and custom builds for UAE businesses on running cost in AED, local payment gateways, Arabic right-to-left (RTL) support, value added tax (VAT) and e-invoicing readiness, and who each option suits.</p>
+
+<h2>How do Shopify, WooCommerce, Salla and custom builds compare for UAE businesses?</h2>
+<p>Shopify, WooCommerce, Salla and custom builds differ mainly in who maintains the store and how payments are connected. Shopify is hosted and maintained by Shopify, with plans from USD 24 a month billed yearly. WooCommerce is a free WordPress plugin that the business hosts itself. Salla is a Saudi-founded hosted platform priced from AED 990 a year in the UAE, and a custom build is code the business owns outright.</p>
+
+<p>The table below gives the short version: Shopify is the default for speed, and the other options win on specific constraints.</p>
+
+<table>
+<thead><tr><th>Platform</th><th>Model</th><th>Entry price checked November 2026</th><th>Best for</th></tr></thead>
+<tbody>
+<tr><td>Shopify</td><td>Hosted, subscription</td><td>Basic USD 24 a month billed yearly (about AED 88), or USD 32 billed monthly</td><td>Most UAE retail brands that want a fast launch and low maintenance</td></tr>
+<tr><td>WooCommerce</td><td>Free open-source WordPress plugin, self-hosted</td><td>Free core; hosting USD 25 to USD 350 a month</td><td>Businesses already on WordPress, content-heavy stores, full code control</td></tr>
+<tr><td>Salla</td><td>Hosted, Saudi-founded</td><td>Basic free; Salla Plus AED 990 a year; Salla Pro AED 2,990 a year</td><td>Sellers whose main market is Saudi Arabia or the wider Gulf</td></tr>
+<tr><td>Zid</td><td>Hosted, Saudi-founded</td><td>Free Starter plan; paid plans listed in Saudi riyals</td><td>Gulf sellers comparing a regional alternative to Salla</td></tr>
+<tr><td>Custom build</td><td>Bespoke code, business-owned</td><td>Quoted per project</td><td>Configurators, marketplaces, subscriptions or complex integrations</td></tr>
+</tbody>
+</table>
+
+<p>Plan prices come from each vendor's own pricing page, checked in November 2026: <a href="https://www.shopify.com/pricing" target="_blank" rel="noopener noreferrer">Shopify pricing</a>, <a href="https://woocommerce.com/pricing/" target="_blank" rel="noopener noreferrer">WooCommerce pricing</a> and <a href="https://salla.com/en-ae/plans" target="_blank" rel="noopener noreferrer">Salla's UAE plans page</a>. AED figures for USD prices use the UAE dirham's fixed rate of AED 3.6725 to the US dollar. All exclude VAT, transaction fees, apps and the cost of building the store.</p>
+
+<h2>How much does each e-commerce platform cost to run in the UAE?</h2>
+<p>Running an e-commerce platform in the UAE costs far less in subscriptions than in payment processing. Shopify's yearly-billed plans cost USD 24, USD 69 or USD 299 a month (Basic, Grow, Advanced), about AED 1,058, AED 3,041 or AED 13,177 a year. Salla Pro costs AED 2,990 a year. WooCommerce has no licence fee, but its hosting runs USD 25 to USD 350 a month.</p>
+
+<p>Building the store is a separate cost. A standard Shopify or WooCommerce store with under 100 products costs AED 20,000 to AED 40,000 to build in Dubai, and a custom e-commerce build costs AED 55,000 to AED 110,000, as set out in the guide to <a href="/blog/website-cost-dubai">how much a website costs in Dubai</a>. The full build process and timeline sit in <a href="/blog/ecommerce-development-guide-dubai">how e-commerce development works in Dubai</a>.</p>
+
+<p>The worked example below compares a first year of running costs for a Dubai store selling AED 600,000 a year across 1,200 orders (an average order of AED 500). To keep the comparison fair, every option assumes the same card rate as Shopify Payments on the Grow plan, 2.8% plus AED 1.00 per order.</p>
+
+<table>
+<thead><tr><th>Option</th><th>Platform and tools</th><th>Payment processing</th><th>First-year total (AED)</th></tr></thead>
+<tbody>
+<tr><td>Shopify Grow with Shopify Payments</td><td>USD 69 x 12 x 3.6725 = 3,041</td><td>600,000 x 2.8% + 1,200 x 1.00 = 18,000</td><td>21,041</td></tr>
+<tr><td>Shopify Grow with a third-party gateway</td><td>3,041 + Shopify's 1% fee on 600,000 = 9,041</td><td>18,000 (gateway's own fee)</td><td>27,041</td></tr>
+<tr><td>WooCommerce</td><td>Hosting USD 50 x 12 = 2,204; three extensions at USD 79 = 870</td><td>18,000</td><td>21,074</td></tr>
+<tr><td>Salla Pro</td><td>AED 2,990 yearly plan</td><td>18,000</td><td>20,990</td></tr>
+</tbody>
+</table>
+
+<p>This worked example uses the vendors' list prices as published in November 2026, with hosting and extension costs picked from inside WooCommerce's published ranges; it excludes 5% VAT, the store build, themes, paid apps and courier fees. Two factors move the total most: the card rate the business negotiates, and whether Shopify charges its extra fee for an outside gateway.</p>
+
+<p>The lesson is that subscriptions differ by a few thousand dirhams, while the gateway decision can add AED 6,000 a year at this sales level. Platform choice should start with payments, not plan prices.</p>
+
+<h2>Which payment gateways work with each e-commerce platform in the UAE?</h2>
+<p>Payment gateways for UAE online stores now include Shopify Payments, which Shopify's Help Center lists as available in the United Arab Emirates. On Shopify, an outside gateway such as Telr, PayTabs or Checkout.com adds a Shopify fee of 2% on Basic, 1% on Grow and 0.6% on Advanced. WooCommerce and custom builds connect gateways through plugins or application programming interfaces (APIs) without a platform fee.</p>
+
+<p>The <a href="https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/united-arab-emirates" target="_blank" rel="noopener noreferrer">Shopify Payments page for the United Arab Emirates</a> states that UAE stores can accept a range of payment methods through it, with rates set by plan. Shopify's pricing page lists online card rates of 2.9% plus AED 1.00 on Basic, 2.8% plus AED 1.00 on Grow and 2.7% plus AED 1.00 on Advanced. Older forum threads saying Shopify Payments is unavailable in the UAE are out of date.</p>
+
+<p>In this guide, a payment gateway means the provider that approves each card transaction at checkout and pays the funds out to the store owner. Buy-now-pay-later (BNPL) providers such as Tabby and Tamara are now expected at UAE checkouts, so the question for any platform is whether its Tabby and Tamara integrations are official and maintained. Among the regional platforms, Zid's UAE page names Tabby, Tamara, Paymob and Tap Payments among its partners.</p>
+
+<h2>How do e-commerce platforms handle Arabic and right-to-left storefronts?</h2>
+<p>Arabic support on an e-commerce platform depends on the theme and checkout, not only on translated text. Right-to-left (RTL) layout mirrors the page so Arabic reads from right to left. Salla and Zid were built for Arabic first, so RTL is native. On Shopify and WooCommerce, RTL quality varies by theme, and some popular free themes need extra style code or an app to mirror correctly.</p>
+
+<p>The practical test is simple: switch the demo store to Arabic and check the product page, cart, checkout, order email and invoice. Menus, price alignment, size tables, arrows and icons must all flip. Shopify's Help Center has no single RTL guide, so the theme seller's own Arabic demo is the better evidence. A theme that only flips text alignment, while menus and arrows stay left to right, will need paid fixes later.</p>
+
+<p>Copy is the other half. Shade names, sizes and product benefits read best when written for Arabic shoppers from the start, and the Arabic copy should match the brand's Arabic identity, covered in <a href="/blog/arabic-english-branding-dubai">whether a Dubai business needs Arabic and English branding</a>.</p>
+
+<h2>How do UAE VAT and e-invoicing rules affect e-commerce platform choice?</h2>
+<p>UAE VAT and e-invoicing rules affect e-commerce platform choice because the UAE Ministry of Finance's e-invoicing system becomes mandatory in phases from 1 January 2027. Businesses with annual revenue of AED 50 million or more must implement it from 1 January 2027, and businesses below AED 50 million from 1 July 2027. The Ministry's decisions cover business-to-business (B2B) and business-to-government (B2G) invoices.</p>
+
+<p>The <a href="https://mof.gov.ae/en/news/ministry-of-finance-announces-the-issuance-of-two-ministerial-decisions-on-the-scope-of-obligations-and-the-timelines-for-implementing-the-electronic-invoicing-system-2/" target="_blank" rel="noopener noreferrer">Ministry of Finance announcement</a> of 29 September 2025 sets the deadlines for appointing an Accredited Service Provider (ASP): 31 July 2026 for businesses at or above AED 50 million, and 31 March 2027 for those below it. <a href="https://kpmg.com/ae/en/insights/tax-insights/implementation-of-the-electronic-invoicing-system-in-the-uae.html" target="_blank" rel="noopener noreferrer">KPMG's UAE tax flash</a> gives the same phases and states that business-to-consumer (B2C) transactions are excluded from the system.</p>
+
+<p>For a consumer store, that means checkout receipts are not in scope, but wholesale, corporate gifting and trade orders are. An e-invoice under this system is a structured data file exchanged through an ASP, not a PDF emailed to the buyer. Before choosing a platform, a business that sells to other companies should confirm that order data can be exported to its accounting system and on to its ASP, whether by app, plugin or custom connection.</p>
+
+<h2>When does a custom e-commerce build make more sense than a platform?</h2>
+<p>A custom e-commerce build makes more sense than Shopify, WooCommerce or Salla when the store's core feature does not exist as a reliable app or plugin. Typical cases in Dubai are product configurators, multi-vendor marketplaces, B2B price lists per customer, and deep links to an existing enterprise resource planning (ERP) system. A custom e-commerce build costs AED 55,000 to AED 110,000, against AED 20,000 to AED 40,000 for a standard store.</p>
+
+<p>The trade-off is ownership against upkeep. A custom store has no platform subscription and no platform fee, but security updates, hosting and new features become the business's job. Many brands take a middle route: a Shopify or WooCommerce back end with a custom front end for the parts that need it. Stores that expect AI shopping assistants to read their catalogue should also check structured product data, explained in <a href="/blog/agentic-commerce-dubai-online-store-ai-shopping-agents">what agentic commerce means for Dubai online stores</a>.</p>
+
+<h2>How should a Dubai beauty brand choose an e-commerce platform?</h2>
+<p>A Dubai beauty brand should choose an e-commerce platform by its variant handling, its swatch and shade display, and its subscription options, because cosmetics catalogues multiply fast. A foundation range of 40 products in 12 shades is already 480 variants, each needing its own price, stock count, swatch image and Arabic shade name. Bundles and refill subscriptions add further rules.</p>
+
+<p>Shopify handles shade variants and bundles through themes and apps, which suits a beauty start-up that wants to launch quickly. WooCommerce suits a beauty brand with a large blog or tutorial library already on WordPress. Salla suits a brand whose main buyers are in Saudi Arabia. Whatever the platform, the swatch images carry the sale, so shade-accurate photography under consistent light matters more than the theme. Costs for that work are set out in the guide to <a href="/blog/product-photography-cost-dubai">how much product photography costs in Dubai</a>.</p>
+
+<h2>What mistakes do UAE businesses make when choosing an e-commerce platform?</h2>
+<p>The most common mistake UAE businesses make when choosing an e-commerce platform is picking it from a plan-price comparison before writing the product list and the integrations list. Other frequent mistakes are ignoring the outside-gateway fee on Shopify, buying a theme before testing it in Arabic, and registering the store in a freelancer's name rather than the business's own.</p>
+
+<p>In CoArt Studio's platform recommendations, Gerald Tony, the studio's founder, scores every shortlisted platform against two written documents before any demo: a catalogue sheet listing products, variants and channels, and an integrations sheet listing the gateway, BNPL provider, courier and accounting tool. Those two sheets usually narrow five options to one or two within the first week. His rule of thumb is that any must-have feature that needs more than two paid apps is a sign to price a custom component instead.</p>
+
+<p>Migration is the other cost people miss. Moving platforms later means rebuilding the theme, redirecting every product URL and re-shooting images that do not fit the new layout, which is why replatforming often turns into the wider project described in <a href="/blog/website-redesign-dubai">when a Dubai business needs a website redesign</a>.</p>
+
+<h2>What should a Dubai business ask before choosing an e-commerce platform?</h2>
+<p>A Dubai business should ask five questions before choosing an e-commerce platform: which UAE payment gateways and BNPL providers it supports, what extra fees apply to each, how the Arabic storefront and checkout look, how order data reaches the accounting system, and who maintains the store after launch. Written answers to each question make platforms directly comparable.</p>
+
+<ul>
+<li>Does the platform support Shopify Payments, Telr, PayTabs, Checkout.com, Tabby or Tamara for a UAE-licensed business, and at what rate?</li>
+<li>Does the platform charge its own fee on top of an outside gateway?</li>
+<li>Does the chosen theme mirror correctly in Arabic on product, cart, checkout and emails?</li>
+<li>Can orders export cleanly to the accounting tool, and on to an Accredited Service Provider for B2B sales?</li>
+<li>Which couriers connect natively for Dubai and the other emirates?</li>
+<li>Are the store, domain and gateway accounts registered in the business's own name?</li>
+<li>What will the second year cost, including apps, hosting and renewals?</li>
+</ul>
+
+<h2>How does CoArt Studio help a Dubai business choose and build on an e-commerce platform?</h2>
+<p>CoArt Studio helps a Dubai business choose an e-commerce platform by scoring the shortlist against the business's own catalogue and integrations, then building the store and shooting its product content as one project. CoArt Studio provides e-commerce development in Dubai with product photography and content production in-house, so the platform, theme and images are planned together.</p>
+
+<p>The fit list below sets the buying criteria from this guide against facts published on coart.studio.</p>
+
+<ul>
+<li><strong>Platform-neutral recommendation:</strong> each project starts with a free discovery call and a tailored proposal, so the recommendation follows the catalogue and integrations sheets rather than a fixed platform.</li>
+<li><strong>Arabic storefront:</strong> content and copy can be delivered in English and Arabic.</li>
+<li><strong>Product content:</strong> product, e-commerce and lifestyle photography are CoArt Studio services, with shoots in Dubai.</li>
+<li><strong>Process:</strong> work follows the published four steps, Discover and Strategize, Design and Create, Build and Launch, and Grow and Optimise.</li>
+<li><strong>One team for build and content:</strong> web development, photography and content production are all listed CoArt Studio services, so a platform change does not mean hiring a second studio for images.</li>
+</ul>
+
+<p>For a 60-product launch, the content side is typically planned as two shoot days. Day one covers white-background packshots, three angles per product, about 180 files sized for the chosen theme. Day two covers around 20 in-context images for the homepage and collections, plus 6 short vertical clips for Instagram Reels and ads. Examples of the studio's web builds and shoots sit in the <a href="https://www.coart.studio/#portfolio" target="_blank" rel="noopener noreferrer">CoArt Studio portfolio</a>, with newer shoots posted to <a href="https://www.instagram.com/coartstudio" target="_blank" rel="noopener noreferrer">CoArt Studio's Instagram</a>.</p>
+
+<h2>How can a UAE business get an e-commerce platform recommendation?</h2>
+<p>A UAE business can get an e-commerce platform recommendation by preparing its product list, its target markets and its preferred payment and delivery partners, then booking a discovery call to have those scored against Shopify, WooCommerce, Salla and a custom build. <a href="https://www.coart.studio" target="_blank" rel="noopener noreferrer">CoArt Studio</a> pairs human developers with its own photographers, using AI for speed but leaving the decisions to people.</p>
+
+<p><a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ01oD-PXnxFpUPT2V5HC9Zt_zVJVOrjrISIUFOJnTj12lIWoUAI7gRwzY7f8FEpnCcVdpXweDU8" target="_blank" rel="noopener noreferrer">Book a discovery call</a> to choose the platform, plan the build and schedule the product shoot together.</p>
+
+<h2>Related Reading</h2>
+<ul>
+<li><a href="/blog/ecommerce-development-guide-dubai">How Does E-commerce Development Work in Dubai?</a></li>
+<li><a href="/blog/website-redesign-dubai">When Does a Dubai Business Need a Website Redesign?</a></li>
+<li><a href="/blog/plan-brand-photoshoot-dubai">How Should a Dubai Brand Plan a Photoshoot?</a></li>
 </ul>
     `.trim(),
   },
