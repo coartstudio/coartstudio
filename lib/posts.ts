@@ -888,6 +888,7 @@ export const posts: Post[] = [
     title: "How Should Dubai Brands Plan DSF and Festive Season Content?",
     excerpt: "Dubai brands should plan DSF and festive season content 10 weeks ahead: concept in October, shoots in November, bilingual edits ready by early December.",
     date: "October 5, 2026",
+    updated: "December 3, 2026",
     category: "Digital Marketing",
     image: "https://images.unsplash.com/photo-1513885535751-8b9238bd345a?w=800&q=85",
     readTime: "10 min read",
@@ -896,7 +897,7 @@ export const posts: Post[] = [
 
 <h2>When Does the Dubai Festive Season Start for Marketers?</h2>
 <p>The Dubai festive season starts for marketers in late November, when brands begin teasing UAE National Day offers ahead of 2 December. It peaks during the Dubai Shopping Festival and New Year, and ends in mid-January when DSF closes. Content therefore needs to be live from the last week of November and refreshed for roughly seven weeks.</p>
-<p>The 31st edition of DSF ran for 38 days, from 5 December 2025 to 11 January 2026. Two independent reports confirm those dates: <a href="https://gulfnews.com/uae/dubai-shopping-festival-2025-to-kick-off-on-december-5-everything-you-need-to-know-1.500356278" target="_blank" rel="noopener noreferrer">Gulf News' DSF 2025 guide</a> and <a href="https://www.khaleejtimes.com/uae/dubai-shopping-festival-to-begin-on-december-5-prizes-up-to-dh400000" target="_blank" rel="noopener noreferrer">Khaleej Times' DSF announcement</a>. Gulf News also reported discounts of up to 75 percent across more than 1,000 brands and 3,500 stores, plus 12-hour flash sales. The 2026-27 dates had not been officially announced in early October 2026, so brands should plan for an early-December opening and adjust once Dubai's Department of Economy and Tourism (DET) confirms the calendar.</p>
+<p>The 31st edition of DSF ran for 38 days, from 5 December 2025 to 11 January 2026. Two independent reports confirm those dates: <a href="https://gulfnews.com/uae/dubai-shopping-festival-2025-to-kick-off-on-december-5-everything-you-need-to-know-1.500356278" target="_blank" rel="noopener noreferrer">Gulf News' DSF 2025 guide</a> and <a href="https://www.khaleejtimes.com/uae/dubai-shopping-festival-to-begin-on-december-5-prizes-up-to-dh400000" target="_blank" rel="noopener noreferrer">Khaleej Times' DSF announcement</a>. Gulf News also reported discounts of up to 75 percent across more than 1,000 brands and 3,500 stores, plus 12-hour flash sales. The 2026-27 dates had not been officially announced in early October 2026, so brands should plan for an early-December opening and adjust once Dubai's Department of Economy and Tourism (DET) confirms the calendar. DET has since confirmed the 32nd edition: it runs for 45 days, from 4 December 2026 to 17 January 2027, according to <a href="https://www.wam.ae/en/article/c36ot7t-dubai-shopping-festival-launch-32nd-edition-4th" target="_blank" rel="noopener noreferrer">WAM, the UAE's official news agency</a>.</p>
 <p>The key dates to build a content calendar around are:</p>
 <ul>
   <li><strong>Late November:</strong> National Day teasers and pre-DSF awareness content.</li>
