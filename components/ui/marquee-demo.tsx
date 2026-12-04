@@ -32,6 +32,9 @@ const Logos = {
   sagra: () => (
     <Image src="/companies/sagra.svg" alt="Sagra Italian Pastificio" fill className="h-full object-contain" />
   ),
+  bowld: () => (
+    <Image src="/companies/bowld.png" alt="BOWL'D" fill className="h-full object-contain" />
+  ),
 };
 
 
@@ -47,6 +50,7 @@ export function MarqueeDemo() {
     Logos.boki,
     Logos.daughterDad,
     Logos.sagra,
+    Logos.bowld,
   ];
 
   return (
