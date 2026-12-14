@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-06",
   "target_geo": "Dubai/UAE primary, MENA secondary, global tertiary",
   "domain": "www.coart.studio",
   "services": [
@@ -413,18 +413,18 @@
     },
     {
       "rank": 27,
-      "title": "Mobile App Development Trends in UAE for 2026",
-      "slug": "mobile-app-development-trends-uae-2026",
+      "title": "Mobile App Development Trends in UAE for 2027",
+      "slug": "mobile-app-development-trends-uae-2027",
       "category": "Web & Mobile Apps",
       "intent": "informational",
       "priority": "low",
-      "status": "queued",
+      "status": "published",
       "keywords": [
-        "app development trends UAE 2026",
+        "app development trends UAE 2027",
         "Flutter React Native Dubai",
         "super apps MENA"
       ],
-      "notes": "MENA SaaS market growing at 13.7% CAGR."
+      "notes": "MENA SaaS market growing at 13.7% CAGR. Retitled from 2026 to 2027 on Dec 6, 2026 because it publishes Dec 7, 2026."
     },
     {
       "rank": 28,
@@ -433,7 +433,7 @@
       "category": "AI & Technology",
       "intent": "commercial",
       "priority": "low",
-      "status": "queued",
+      "status": "published",
       "keywords": [
         "WhatsApp bot Dubai",
         "AI chatbot UAE",
@@ -448,7 +448,7 @@
       "category": "Digital Marketing",
       "intent": "informational",
       "priority": "high",
-      "status": "queued",
+      "status": "published",
       "keywords": [
         "Instagram algorithm 2026",
         "Instagram Reels ranking factors",
@@ -650,6 +650,36 @@
         "long-form video strategy Dubai"
       ],
       "notes": "Instagram announced Features on October 26, 2026: horizontal long-form video (reported up to 90 minutes), each one linked to up to eight Reels. It is a limited test (Brazil, then selected US creators), so check UAE availability before drafting and frame it as 'prepare now'. Cover what Features is, the Reels-to-long-form funnel, which Dubai brands have long-form material (podcasts, interviews, property tours, events), shooting horizontal and vertical in one session, and sponsoring creators' Features. Distinct from #29 instagram-algorithm-2026-dubai-brands (Reels ranking signals) and #32 episodic-brand-video-series-dubai (series format on any platform): this is the Instagram long-form format itself; link to #32 if published. Verify at Instagram's newsroom. CTA to video production + social media management."
+    },
+    {
+      "rank": 43,
+      "title": "How Much Do Corporate Headshots and Team Photos Cost in Dubai?",
+      "slug": "corporate-headshots-cost-dubai",
+      "category": "Branding",
+      "intent": "transactional",
+      "priority": "high",
+      "status": "queued",
+      "keywords": [
+        "corporate headshots Dubai cost",
+        "professional headshot photographer Dubai",
+        "team photoshoot Dubai"
+      ],
+      "notes": "Dubai photographers report rising demand for professional headshots as personal branding and founder-led content grow (a 2025 press release cites a 40% surge at The Photography Co.; verify). Cover AED price ranges by format (individual, on-site team day, LinkedIn/website set, environmental portraits) framed as market rates, what drives cost (locations, retouching, hair/makeup, usage), consistency across a team, refresh cadence and pairing headshots with a short founder video. Distinct from product-photography-cost-dubai (products), plan-brand-photoshoot-dubai (shoot logistics), #41 stock-vs-custom-photography-dubai (stock decision) and #37 founder-led-content-dubai (on-camera content strategy). CTA to brand photography."
+    },
+    {
+      "rank": 44,
+      "title": "Should Dubai Brands Make Longer TikToks Now That 1-3 Minute Videos Get Pushed?",
+      "slug": "longer-tiktok-videos-dubai-brands",
+      "category": "Digital Marketing",
+      "intent": "informational",
+      "priority": "medium",
+      "status": "queued",
+      "keywords": [
+        "TikTok longer videos brands",
+        "TikTok video length 2027",
+        "TikTok strategy Dubai brands"
+      ],
+      "notes": "2026 algorithm round-ups report TikTok favouring 1-3 minute videos that hold attention, and TikTok Next 2026 framed the year around relatable creators and curiosity-driven viewing (verify at TikTok newsroom and check for TikTok Next 2027, expected January). Cover when mid-length beats 15-second clips, structures that hold watch time (hook, chapters, payoff), formats Dubai brands can sustain (how-tos, tours, founder explainers), shooting one session for 15s, 60s and 3-minute cuts, and measuring completion. Distinct from #29 instagram-algorithm-2026-dubai-brands (Instagram ranking), #42 instagram-long-form-video-features-dubai (Instagram horizontal long-form) and how-often-post-instagram-tiktok-dubai (frequency). CTA to video production + social media management."
     }
   ],
   "seo_rules": {
