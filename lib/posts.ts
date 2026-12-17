@@ -2383,6 +2383,7 @@ export const posts: Post[] = [
   <li><a href="/blog/social-media-management-cost-dubai">How much does social media management cost in Dubai?</a></li>
   <li><a href="/blog/ai-generated-ads-vs-real-shoots-dubai">Should Dubai brands use AI-generated ads or real shoots?</a></li>
   <li><a href="/blog/tiktok-instagram-search-dubai-brands">How do Dubai brands get found on TikTok and Instagram search?</a></li>
+  <li><a href="/blog/instagram-algorithm-2026-dubai-brands">What Does the Instagram Algorithm Reward for Dubai Brands?</a></li>
 </ul>
     `.trim(),
   },
@@ -3542,7 +3543,7 @@ export const posts: Post[] = [
 <ul>
 <li>The UAE had 24.9 million cellular mobile connections in October 2026, equal to 215 percent of the population, according to <a href="https://datareportal.com/reports/digital-2027-united-arab-emirates" target="_blank" rel="noopener noreferrer">DataReportal's Digital 2027 report for the UAE</a>.</li>
 <li>Google Play requires new apps and app updates to target Android 16 (application programming interface, or API, level 36) from 31 August 2026, with extensions available to 1 November 2026, according to <a href="https://support.google.com/googleplay/android-developer/answer/11926878?hl=en" target="_blank" rel="noopener noreferrer">Google Play Console Help</a>.</li>
-<li>Apple announced on 8 June 2026 that its Foundation Models framework supports server models and third-party models such as Claude and Gemini, according to <a href="https://www.apple.com/eg/newsroom/2026/06/apple-aids-app-development-with-new-intelligence-frameworks-and-advanced-tools/" target="_blank" rel="noopener noreferrer">Apple Newsroom</a>.</li>
+<li>Apple announced on 8 June 2026 that its Foundation Models framework supports server models and third-party models such as Claude and Gemini, according to <a href="https://www.apple.com/newsroom/2026/06/apple-aids-app-development-with-new-intelligence-frameworks-and-advanced-tools/" target="_blank" rel="noopener noreferrer">Apple Newsroom</a>.</li>
 <li>Aani, the UAE instant payments platform run by Al Etihad Payments, passed 12.5 million users and about 774,000 merchants in April 2026, according to <a href="https://gulfbusiness.com/en/2026/finance/uae-payments-platform-aani-tops-12-5-million/" target="_blank" rel="noopener noreferrer">Gulf Business</a>.</li>
 <li>The Apple Developer Program costs US$99 a year, according to <a href="https://developer.apple.com/programs/" target="_blank" rel="noopener noreferrer">Apple's developer programme page</a>.</li>
 </ul>
@@ -3573,7 +3574,7 @@ export const posts: Post[] = [
 
 <h2>How will AI features inside apps change in 2027?</h2>
 <p>AI features inside apps will shift toward models that run on the phone or on platform-provided servers in 2027, which cuts per-request cloud bills. Apple announced on 8 June 2026 that its Foundation Models framework supports server models and third-party models such as Claude and Gemini, and that eligible small developers can use Apple's Private Cloud Compute models at no cloud API cost.</p>
-<p>Apple's eligibility line is specific: developers enrolled in the App Store Small Business Program with fewer than 2 million total first-time App Store downloads, according to the same <a href="https://www.apple.com/eg/newsroom/2026/06/apple-aids-app-development-with-new-intelligence-frameworks-and-advanced-tools/" target="_blank" rel="noopener noreferrer">June 2026 Apple Newsroom release</a>. Apple also introduced Core AI, a framework for running large language models (LLMs), the AI systems behind chat assistants, directly on Apple devices.</p>
+<p>Apple's eligibility line is specific: developers enrolled in the App Store Small Business Program with fewer than 2 million total first-time App Store downloads, according to the same <a href="https://www.apple.com/newsroom/2026/06/apple-aids-app-development-with-new-intelligence-frameworks-and-advanced-tools/" target="_blank" rel="noopener noreferrer">June 2026 Apple Newsroom release</a>. Apple also introduced Core AI, a framework for running large language models (LLMs), the AI systems behind chat assistants, directly on Apple devices.</p>
 <p>Practical 2027 AI features include bilingual search, document scanning and personalised recommendations. Broader AI agents that act across business systems are covered in <a href="/blog/ai-agents-dubai-businesses-2026">how AI agents work for Dubai businesses</a>, and chat-based customer service on WhatsApp is covered in <a href="/blog/whatsapp-ai-chatbot-dubai">the guide to WhatsApp AI chatbots for Dubai businesses</a>.</p>
 
 <h2>What do Arabic and bilingual app users expect in 2027?</h2>
@@ -3816,10 +3817,10 @@ export const posts: Post[] = [
 <p><strong>Key facts</strong></p>
 <ul>
 <li>Instagram had 8.90 million users in the UAE in late 2026, and its ad reach equalled 76.6% of the total population, according to <a href="https://datareportal.com/reports/digital-2027-united-arab-emirates" target="_blank" rel="noopener noreferrer">DataReportal's Digital 2027 UAE report</a>.</li>
-<li>Instagram's ranking guide, published by Adam Mosseri on 31 May 2023, names resharing, watching to the end, liking and visiting the audio page as the most important Reels predictions.</li>
-<li>Instagram's "Your Algorithm" control, launched on 10 December 2025, became available across Feed, Reels and Explore on 10 June 2026, globally in English, according to Instagram.</li>
-<li>Instagram announced a cap of five hashtags per post or Reel in December 2025, as reported by Social Media Today on 18 December 2025.</li>
-<li>From 30 April 2026, Instagram stopped recommending accounts that mainly repost other people's photos and carousels, according to TechCrunch.</li>
+<li><a href="https://about.instagram.com/blog/announcements/instagram-ranking-explained" target="_blank" rel="noopener noreferrer">Instagram's ranking guide</a>, published by Adam Mosseri on 31 May 2023, names resharing, watching to the end, liking and visiting the audio page as the most important Reels predictions.</li>
+<li>Instagram's "Your Algorithm" control, launched on 10 December 2025, became available across Feed, Reels and Explore on 10 June 2026, globally in English, according to <a href="https://about.instagram.com/blog/announcements/reels-algorithm-control" target="_blank" rel="noopener noreferrer">Instagram</a>.</li>
+<li>Instagram announced a cap of five hashtags per post or Reel in December 2025, as reported by <a href="https://www.socialmediatoday.com/news/instagrams-implementing-new-limits-on-hashtag-use/808309/" target="_blank" rel="noopener noreferrer">Social Media Today</a> on 18 December 2025.</li>
+<li>From 30 April 2026, Instagram stopped recommending accounts that mainly repost other people's photos and carousels, according to <a href="https://techcrunch.com/2026/04/30/instagram-restricts-reach-of-content-aggregators-in-new-crackdown/" target="_blank" rel="noopener noreferrer">TechCrunch</a>.</li>
 </ul>
 
 <h2>Which signals does Instagram use to rank Reels and posts in 2026?</h2>
