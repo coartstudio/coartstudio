@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-20",
   "target_geo": "Dubai/UAE primary, MENA secondary, global tertiary",
   "domain": "www.coart.studio",
   "services": [
@@ -463,7 +463,7 @@
       "category": "Digital Marketing",
       "intent": "commercial",
       "priority": "high",
-      "status": "queued",
+      "status": "published",
       "keywords": [
         "Ramadan campaign Dubai",
         "Ramadan content ideas brands UAE",
@@ -478,7 +478,7 @@
       "category": "Digital Marketing",
       "intent": "transactional",
       "priority": "high",
-      "status": "queued",
+      "status": "published",
       "keywords": [
         "influencer marketing cost Dubai",
         "UAE influencer rates",
@@ -680,6 +680,36 @@
         "TikTok strategy Dubai brands"
       ],
       "notes": "2026 algorithm round-ups report TikTok favouring 1-3 minute videos that hold attention, and TikTok Next 2026 framed the year around relatable creators and curiosity-driven viewing (verify at TikTok newsroom and check for TikTok Next 2027, expected January). Cover when mid-length beats 15-second clips, structures that hold watch time (hook, chapters, payoff), formats Dubai brands can sustain (how-tos, tours, founder explainers), shooting one session for 15s, 60s and 3-minute cuts, and measuring completion. Distinct from #29 instagram-algorithm-2026-dubai-brands (Instagram ranking), #42 instagram-long-form-video-features-dubai (Instagram horizontal long-form) and how-often-post-instagram-tiktok-dubai (frequency). CTA to video production + social media management."
+    },
+    {
+      "rank": 45,
+      "title": "How Much Does Video Podcast Production Cost in Dubai?",
+      "slug": "video-podcast-production-cost-dubai",
+      "category": "Digital Marketing",
+      "intent": "transactional",
+      "priority": "high",
+      "status": "queued",
+      "keywords": [
+        "video podcast production cost Dubai",
+        "podcast production Dubai",
+        "branded podcast UAE"
+      ],
+      "notes": "Dubai has a growing field of podcast studios, but public pricing is mostly hourly studio hire (Bayut lists starting prices around AED 140-150; AGBI in January 2024 quoted AED 400-1,500 including cameras and post; re-verify both) rather than the full cost of a branded show. Cover studio hire vs full production, what drives cost (cameras, set, host, editing, bilingual captions), batching a season in one or two days, the Reels/Shorts/LinkedIn clips each episode yields, and when a podcast is the wrong format. Check current media permit rules at the official source; general information only. Distinct from brand-video-production-cost-dubai (published: brand film pricing), #32 episodic-brand-video-series-dubai (series strategy) and #37 founder-led-content-dubai (founder as talent): this prices a recurring talk format. CTA to video production + social media management."
+    },
+    {
+      "rank": 46,
+      "title": "One-Off Influencer Campaigns or Year-Round Creator Partnerships: Which Works for Dubai Brands?",
+      "slug": "one-off-vs-year-round-creator-partnerships-dubai",
+      "category": "Digital Marketing",
+      "intent": "commercial",
+      "priority": "medium",
+      "status": "queued",
+      "keywords": [
+        "long-term creator partnerships UAE",
+        "always-on influencer marketing Dubai",
+        "brand ambassador program Dubai"
+      ],
+      "notes": "Starfish Agency's Creator Pulse 2026 (54 UAE and Saudi marketing leaders, Aug-Oct 2026, via Gulf News; small opt-in sample, say so and verify at source): 67% expect influencer budgets to grow, yet 47% fund only short campaign bursts. Cover when a burst is right (launches, DSF, Ramadan), when a retained creator group is better, how to structure a quarter, content usage rights, producing creator and brand footage in the same shoot, and measuring over time. Distinct from #31 influencer-marketing-cost-dubai (pricing; link to it), #36 instagram-collab-posts-creators-dubai (post format) and ugc-vs-professional-content-dubai (content type): this is the campaign-structure decision. CTA to creator campaign production + social media management."
     }
   ],
   "seo_rules": {

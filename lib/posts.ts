@@ -884,6 +884,7 @@ export const posts: Post[] = [
   <li><a href="/blog/how-to-choose-social-media-agency-dubai">How Do You Choose a Social Media Agency in Dubai?</a></li>
   <li><a href="/blog/how-often-post-instagram-tiktok-dubai">How Often Should a Dubai Business Post on Instagram and TikTok?</a></li>
 <li><a href="/blog/social-media-content-budget-2027-dubai">How Much Should a Dubai Business Budget for Social Media and Content in 2027?</a></li>
+<li><a href="/blog/influencer-marketing-cost-dubai">How Much Does Influencer Marketing Cost in Dubai?</a></li>
 </ul>
     `.trim(),
   },
@@ -990,6 +991,7 @@ export const posts: Post[] = [
   <li><a href="/blog/brand-identity-why-it-matters">Why does brand identity matter and when should you invest in it?</a></li>
   <li><a href="/blog/white-friday-content-plan-dubai">What should Dubai brands shoot and post for White Friday 2027?</a></li>
 <li><a href="/blog/social-media-content-budget-2027-dubai">How Much Should a Dubai Business Budget for Social Media and Content in 2027?</a></li>
+<li><a href="/blog/ramadan-2027-content-planning-dubai">When Should Dubai Brands Start Planning Ramadan 2027 Content?</a></li>
 </ul>
     `.trim(),
   },
@@ -1300,6 +1302,7 @@ export const posts: Post[] = [
   <li><a href="/blog/social-media-content-production-cost-dubai">How much does social media content production cost in Dubai?</a></li>
   <li><a href="/blog/ugc-vs-professional-content-dubai">UGC vs professional content: what should Dubai brands post?</a></li>
 <li><a href="/blog/ai-changing-digital-marketing-uae">How Is AI Changing Digital Marketing in the UAE?</a></li>
+<li><a href="/blog/instagram-ai-content-label-dubai-brands">Do Dubai Brands Need to Label AI Content on Instagram?</a></li>
 </ul>
     `.trim(),
   },
@@ -2120,6 +2123,7 @@ export const posts: Post[] = [
   <li><a href="/blog/how-often-post-instagram-tiktok-dubai">How Often Should a Dubai Business Post on Instagram and TikTok?</a></li>
   <li><a href="/blog/how-to-choose-social-media-agency-dubai">How do you choose a social media agency in Dubai?</a></li>
   <li><a href="/blog/social-media-content-production-cost-dubai">How much does social media content production cost in Dubai?</a></li>
+<li><a href="/blog/ramadan-2027-content-planning-dubai">When Should Dubai Brands Start Planning Ramadan 2027 Content?</a></li>
 </ul>
     `.trim(),
   },
@@ -2384,6 +2388,7 @@ export const posts: Post[] = [
   <li><a href="/blog/ai-generated-ads-vs-real-shoots-dubai">Should Dubai brands use AI-generated ads or real shoots?</a></li>
   <li><a href="/blog/tiktok-instagram-search-dubai-brands">How do Dubai brands get found on TikTok and Instagram search?</a></li>
   <li><a href="/blog/instagram-algorithm-2026-dubai-brands">What Does the Instagram Algorithm Reward for Dubai Brands?</a></li>
+<li><a href="/blog/influencer-marketing-cost-dubai">How Much Does Influencer Marketing Cost in Dubai?</a></li>
 </ul>
     `.trim(),
   },
@@ -3267,6 +3272,7 @@ export const posts: Post[] = [
 <li><a href="/blog/how-often-post-instagram-tiktok-dubai">How Often Should a Dubai Business Post on Instagram and TikTok?</a></li>
 <li><a href="/blog/ugc-vs-professional-content-dubai">UGC vs Professional Content: What Should Dubai Brands Post?</a></li>
 <li><a href="/blog/white-friday-content-plan-dubai">What Should Dubai Brands Shoot and Post for White Friday 2027?</a></li>
+<li><a href="/blog/ramadan-2027-content-planning-dubai">When Should Dubai Brands Start Planning Ramadan 2027 Content?</a></li>
 </ul>
     `.trim(),
   },
@@ -3921,6 +3927,418 @@ export const posts: Post[] = [
 <li><a href="/blog/how-often-post-instagram-tiktok-dubai">How Often Should a Dubai Business Post on Instagram and TikTok?</a></li>
 <li><a href="/blog/social-media-content-budget-2027-dubai">How Much Should a Dubai Business Budget for Social Media and Content in 2027?</a></li>
 <li><a href="/blog/ugc-vs-professional-content-dubai">UGC vs Professional Content: What Should Dubai Brands Post?</a></li>
+<li><a href="/blog/instagram-ai-content-label-dubai-brands">Do Dubai Brands Need to Label AI Content on Instagram?</a></li>
+</ul>
+    `.trim(),
+  },
+  {
+    slug: "instagram-ai-content-label-dubai-brands",
+    title: "Do Dubai Brands Need to Label AI Content on Instagram?",
+    excerpt: "Instagram AI label rules for Dubai brands: realistic AI photos, video and audio need a label, or they lose recommendations under Meta's December 2026 policy.",
+    date: "December 21, 2026",
+    category: "Digital Marketing",
+    image: "https://images.unsplash.com/photo-1554048612-b6a482bc67e5?w=800&q=85",
+    readTime: "11 min read",
+    content: `
+<p>Dubai brands need to label AI (artificial intelligence) content on Instagram when it is a photorealistic image or video, or realistic-sounding audio, made or materially edited with AI. Under Meta's policy updated on 2 December 2026, UAE posts detected without that label lose eligibility for recommendations, so followers still see them but new audiences do not.</p>
+<p>An Instagram AI label is a visible "AI content" notice telling viewers that a post was created with AI. This guide covers which brand posts need one, how to add it, what it does to reach, and how to build labelling into a content approval process.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>Meta's policy, updated on 2 December 2026, requires disclosure of photorealistic images, photorealistic video and realistic-sounding audio created or materially edited with AI, according to the <a href="https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media" target="_blank" rel="noopener noreferrer">Meta Transparency Center</a>.</li>
+<li>AI-generated photos or videos featuring a real person, event, object or place require a label, according to the <a href="https://help.instagram.com/761121959519495" target="_blank" rel="noopener noreferrer">Instagram Help Center</a>, checked in December 2026.</li>
+<li>AI labels do not affect how Instagram distributes a post, as reported by <a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/" target="_blank" rel="noopener noreferrer">TechCrunch</a> on 2 December 2026.</li>
+<li>Scheduling tools have been able to send an AI disclosure to Instagram at publish time since 22 June 2026, according to <a href="https://developers.facebook.com/documentation/instagram-platform/changelog" target="_blank" rel="noopener noreferrer">Meta's Instagram Platform changelog</a>.</li>
+<li>76% of UAE residents said disclosing generative AI use in content is important, in a <a href="https://commercial.yougov.com/rs/464-VHH-988/images/YouGov-MENA-AI-In-Media-Report-May-2025.pdf" target="_blank" rel="noopener noreferrer">YouGov survey</a> of more than 1,000 UAE respondents run from 16 December 2024 to 2 January 2025.</li>
+</ul>
+
+<h2>What happens if a brand posts realistic AI content without a label?</h2>
+<p>Unlabelled realistic AI content becomes ineligible for recommendations on Instagram once Meta's systems detect it. The post stays visible to existing followers but stops appearing in Explore, Reels suggestions and Feed recommendations, under Meta's policy updated on 2 December 2026. Repeated failures can make content across the whole account ineligible, not only the posts that were missing a label.</p>
+<p>Both the <a href="https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media" target="_blank" rel="noopener noreferrer">Meta Transparency Center</a> and <a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/" target="_blank" rel="noopener noreferrer">TechCrunch</a> describe the same two levels: a limit on the post, then a limit on the profile for repeat cases. Recommendations are the posts Instagram shows to people who do not follow an account. Losing them matters most to brands that rely on Reels for discovery, as explained in <a href="/blog/instagram-algorithm-2026-dubai-brands">what the Instagram algorithm rewards for Dubai brands</a>.</p>
+<p>The limit can be reversed. Meta says adding the required disclosure resolves both post and account restrictions, and a successful appeal lifts them too. Meta does not say how many missed labels count as repeated failure, so a brand should not plan around a safe number.</p>
+
+<h2>Which Instagram posts from a brand need an AI label?</h2>
+<p>Brand posts on Instagram need an AI label when a viewer could take an AI-made image, video or voice for a real recording. AI product scenes, AI models, realistic AI interiors and lifelike AI voiceovers all qualify. Cartoons, illustrations, obvious visual effects and minor edits such as colour correction or background blur do not, according to Meta's December 2026 policy.</p>
+<p>The table applies Meta's published rules to common brand posts.</p>
+<table>
+<thead><tr><th>Brand post</th><th>Label it?</th><th>Reason</th></tr></thead>
+<tbody>
+<tr><td>AI product scene that looks like a photo</td><td>Yes</td><td>Photorealistic image created with AI</td></tr>
+<tr><td>AI-generated model wearing or holding a product</td><td>Yes</td><td>Realistic person who does not exist</td></tr>
+<tr><td>Realistic AI view of a real venue or tower</td><td>Yes</td><td>Instagram lists AI photos of real places</td></tr>
+<tr><td>Lifelike AI voiceover on a Reel</td><td>Yes</td><td>Realistic-sounding audio created with AI</td></tr>
+<tr><td>Real product photo placed on an AI-made background</td><td>Judgement call: label it</td><td>Likely a material edit if it looks real</td></tr>
+<tr><td>Real photo with colour correction or blur</td><td>No</td><td>Minor edit, named as exempt by Meta</td></tr>
+<tr><td>AI cartoon, painting or animation</td><td>No</td><td>Not photorealistic</td></tr>
+<tr><td>Caption or script drafted with AI</td><td>No</td><td>The rule covers images, video and audio</td></tr>
+</tbody>
+</table>
+<p>Two points are easy to miss. First, Meta does not set separate rules for brand accounts, so the judgement call above is an editorial reading rather than a Meta ruling. Second, some guides published before December 2026 still say that still images are exempt. Meta's current policy includes photorealistic images.</p>
+<p>Labelling also does not make every AI image acceptable in the UAE. AI depictions of national symbols and public figures need prior official approval, a rule covered in the guide to <a href="/blog/ai-generated-ads-vs-real-shoots-dubai">AI-generated ads and real shoots in Dubai</a>.</p>
+
+<h2>How do you add an AI label to an Instagram post, Reel or Story?</h2>
+<p>An Instagram AI label is added in the mobile app before sharing, using the "Add AI label" toggle on the post or Reel screen. Stories use the same toggle inside the options menu. The Instagram Help Center says the feature is not available on computers, so a team publishing from a desktop browser needs a phone step or a scheduling tool that supports disclosure.</p>
+<ol>
+<li><strong>Post or Reel:</strong> create it, then switch on "Add AI label" before sharing.</li>
+<li><strong>Story:</strong> add the photo or video, tap Options, tap "Label AI", then switch on "Add AI label".</li>
+<li><strong>Account built around an AI-generated person:</strong> tap "Edit profile" and switch on "AI-generated profile".</li>
+</ol>
+<p>Scheduling tools depend on Meta's application programming interface (API), the connection that lets other software publish to Instagram. <a href="https://developers.facebook.com/documentation/instagram-platform/changelog" target="_blank" rel="noopener noreferrer">Meta's changelog</a> shows that a disclosure setting was added to it on 22 June 2026. The setting is applied when the post is created, and for a carousel it belongs to the whole carousel, not to single slides. A brand should ask its scheduling tool whether that setting appears in the composer, then test it on one post.</p>
+
+<h2>Does an AI label reduce reach on Instagram?</h2>
+<p>An AI label does not reduce distribution on Instagram, according to TechCrunch's report of 2 December 2026, which describes the labels as informational. The reach penalty applies to realistic AI content posted without the label. Audience reaction is a separate matter, because people may still choose to skip, question or comment on a post they can see was made with AI.</p>
+<p>Meta's policy page supports the first half of that answer: it ties lost recommendations only to missing disclosure. It does not state in so many words that labelled posts rank equally, so the claim rests on press reporting.</p>
+<p>In the <a href="https://commercial.yougov.com/rs/464-VHH-988/images/YouGov-MENA-AI-In-Media-Report-May-2025.pdf" target="_blank" rel="noopener noreferrer">YouGov survey</a> of more than 1,000 UAE respondents, 76% said disclosure is important, against 81% across all markets surveyed. The survey asked about content in general, not brand posts. No newer YouGov edition for the UAE appeared in a December 2026 search.</p>
+<p>A brand can check the effect on its own account. Compare the share of views from non-followers on five labelled posts with five similar unlabelled posts made without AI, over the same 30 days.</p>
+
+<h2>What if Instagram marks a real photo as AI by mistake?</h2>
+<p>Instagram can mark a real photo as AI content because Meta reads metadata, hidden technical information that editing tools store inside a file. Meta's December 2026 policy accepts that a tool may flag a file as AI-generated after only minor edits. A brand can request a review of a recommendation limit, and should keep the original camera file as evidence.</p>
+<p>Meta reads signals based on two industry standards: the Coalition for Content Provenance and Authenticity (C2PA) and the International Press Telecommunications Council (IPTC). A file marked as created with AI gets a visible label on the post. A file marked only as edited with AI shows the information in the post's menu instead.</p>
+<p>Detection also misses content. Meta says some AI tools add no detectable signal, so the absence of an automatic label does not prove a post is compliant. Removing metadata to avoid a label leaves the duty to disclose in place.</p>
+
+<h2>Do Instagram's AI label rules cover paid ads and AI influencers?</h2>
+<p>Instagram's organic AI label rule does not cover paid ads, which follow a separate Meta disclosure system. AI influencers are covered: an account that regularly features an AI-generated person must carry an "AI-generated profile" label, or it becomes ineligible for recommendations. Accounts mixing real and AI posts without an AI persona need labels only on individual posts.</p>
+<p>The practical risk for brands sits between the two systems. An organic Reel that is later boosted starts life under the organic rule, so it should be labelled before any budget is added.</p>
+<p>Human creators also fall under the organic rule when they use realistic AI in a brand collaboration. That makes AI use a briefing question as well as a price question, alongside the fees covered in <a href="/blog/influencer-marketing-cost-dubai">influencer marketing costs in Dubai</a> and the format choices in <a href="/blog/ugc-vs-professional-content-dubai">user-generated content versus professional content</a>.</p>
+
+<h2>How should Dubai real estate brands label AI interiors and renders?</h2>
+<p>Dubai real estate brands should label any realistic AI interior, staged room or tower view before posting it on Instagram, and say in the caption that it is computer-generated. Property buyers treat images as evidence of size, finish and view. A label covers Meta's rule, while the caption explains exactly which part of the scene does not exist yet.</p>
+<p>Property advertising in Dubai already faces close checks. The Dubai Land Department's AI-powered governance platform had monitored more than 279,000 real estate advertisements on Property Finder, Dubizzle and Bayut by April 2025, <a href="https://www.wam.ae/en/article/bjc8nld-dubai-land-department-strengthens-transparency" target="_blank" rel="noopener noreferrer">according to WAM</a>. That figure covers property portals, not Instagram, but the same images often appear in both places.</p>
+<p>A workable rule for a listing carousel is to place three real photos of the building, unit or neighbourhood before any render. The render then gets a caption line such as "Slide 4 is a computer-generated image". A conventional 3D render is a judgement call if no AI tool was used, and the same caption line keeps it honest.</p>
+
+<h2>Who should add the AI label: the brand, the agency or the creator?</h2>
+<p>Whoever publishes the post should add the AI label, but the brand should own the rule because the recommendation limit lands on the account that posted. The person who made the asset knows which tools were used. A simple handover, where every file arrives with its AI use stated, closes the gap between the maker and the publisher.</p>
+<p>Hannah Finch, Head of Content at CoArt Studio, recommends a single required question on the content approval sheet: was any realistic part of this image, video or audio made with AI? A "yes" or "not sure" means the label goes on. An empty answer means the post does not get scheduled.</p>
+<p>Brands that outsource their feed can put these questions to an agency or creator:</p>
+<ul>
+<li>Which AI tools are used on images, video and voice, and at which stage?</li>
+<li>Who switches on the label, and does the scheduling tool support it?</li>
+<li>Are original camera files kept, and for how long?</li>
+<li>Who receives Instagram's notice if a post is limited, and how fast do they respond?</li>
+</ul>
+<p>A clear answer to all four is a useful test when <a href="/blog/how-to-choose-social-media-agency-dubai">choosing a social media agency in Dubai</a>. A brand posting twice a week from one phone may not need outside help.</p>
+
+<h2>How can a brand audit its Instagram feed for unlabelled AI content?</h2>
+<p>An Instagram AI audit reviews every post from the last 90 days, marks the ones with realistic AI images, video or audio, and then labels, replaces or removes each one. Pinned posts and the best-performing Reels come first, because they still attract new viewers. A feed of 90 posts takes about three hours at two minutes a post.</p>
+<ol>
+<li>List every post, Reel and Story highlight from the last 90 days in one sheet.</li>
+<li>Mark each item: no AI, minor AI edit, realistic AI, or unknown.</li>
+<li>Ask the maker about every "unknown", and label it if nobody can confirm.</li>
+<li>Disclose the realistic AI items, starting with pinned posts and top Reels.</li>
+<li>Choose which subjects should be photographed for real next time.</li>
+<li>Repeat the check monthly, and record any notices or appeals.</li>
+</ol>
+<p>An illustrative example shows the workload. Of 90 posts, 24 used AI and 15 were realistic and unlabelled. The review takes 180 minutes (90 × 2). Fixing 15 posts at three minutes each adds 45 minutes, so the full audit takes 3 hours 45 minutes.</p>
+
+<h2>When is a real shoot a better choice than a labelled AI image?</h2>
+<p>A real shoot is the better choice when the image is meant to prove something: what the food looks like, who the staff are, how a product fits or what a room offers. A full shoot day in Dubai costs AED 7,000 to AED 20,000 at CoArt Studio's published rates, while a labelled AI image suits concepts, moods and imagined scenes.</p>
+<p>A shoot day quoted at AED 18,000 comes to AED 18,900 with 5% VAT (18,000 × 1.05). If it delivers 30 edited photos and 6 Reels, each of the 36 assets costs AED 525 (18,900 ÷ 36). None of them needs an AI label if editing stays within minor corrections.</p>
+<p>The AED 7,000 to AED 20,000 band is taken from the guide to <a href="/blog/social-media-content-production-cost-dubai">social media content production costs in Dubai</a>, was re-checked in December 2026, and leaves out VAT, talent and location fees. No independent Dubai rate survey for shoot days had been published as of December 2026. Extra locations and on-camera talent push a day towards the top of the band.</p>
+<p>AI can still be cheaper for a brand that needs abstract backgrounds or early concepts. The label then costs nothing but a tap.</p>
+
+<h2>What would a first month of labelled, human-made content look like with CoArt Studio?</h2>
+<p>CoArt Studio would begin a first month with a 90-day feed review, then plan one shoot day around the AI images most worth replacing. A typical day covers 4 set-ups and delivers 30 edited photos and 6 Reels, with first edits within 5 working days. CoArt Studio provides social media management and content production in Dubai, in English and Arabic.</p>
+<p>Week one sorts the feed into label, replace and keep. Week two is the shoot. Weeks three and four cover editing, captions in both languages and scheduling, with AI use recorded for each file. Ongoing account management is priced separately, as set out in the guide to <a href="/blog/social-media-management-cost-dubai">social media management costs in Dubai</a>.</p>
+<p>One published project shows the human-made end of the scale. A client wanted an ad that felt nothing like AI-generated content, so CoArt Studio organised a full-scale desert shoot with speeding cars, helicopters and aerial cameras. It appears among the <a href="https://www.coart.studio/#portfolio" target="_blank" rel="noopener noreferrer">CoArt Studio case studies</a>. Most brands need something far smaller: a venue, a product table and a well-planned day.</p>
+
+<h2>How can a Dubai brand get its Instagram feed checked for AI labels?</h2>
+<p>A Dubai brand can get its Instagram feed checked by booking a free discovery call with <a href="https://www.coart.studio" target="_blank" rel="noopener noreferrer">CoArt Studio</a>, where strategists, photographers and editors make the creative decisions and AI stays a supporting tool. The call looks at recent posts, who approves them, and which visuals deserve a real shoot. It covers content and workflow, not legal advice.</p>
+<p><a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ01oD-PXnxFpUPT2V5HC9Zt_zVJVOrjrISIUFOJnTj12lIWoUAI7gRwzY7f8FEpnCcVdpXweDU8" target="_blank" rel="noopener noreferrer">Book a discovery call</a> and bring the five posts that raise the most doubt.</p>
+
+<h2>Related Reading</h2>
+<ul>
+<li><a href="/blog/plan-brand-photoshoot-dubai">How Should a Dubai Brand Plan a Photoshoot?</a></li>
+<li><a href="/blog/instagram-algorithm-2026-dubai-brands">What Does the Instagram Algorithm Reward for Dubai Brands?</a></li>
+<li><a href="/blog/ai-generated-ads-vs-real-shoots-dubai">Should Dubai Brands Use AI-Generated Ads or Real Shoots?</a></li>
+</ul>
+    `.trim(),
+  },
+  {
+    slug: "ramadan-2027-content-planning-dubai",
+    title: "When Should Dubai Brands Start Planning Ramadan 2027 Content?",
+    excerpt: "Ramadan 2027 content planning for Dubai brands: start by 21 December 2026 for an expected 8 February 2027 start. See weekly dates, shoot costs and Eid tips.",
+    date: "December 21, 2026",
+    category: "Digital Marketing",
+    image: "https://images.unsplash.com/photo-1612176894219-8493bf9b9b1c?w=800&q=85",
+    readTime: "12 min read",
+    content: `
+<p>Dubai brands should start planning Ramadan 2027 content by the week of 21 December 2026, seven weeks before the holy month's expected start on Monday 8 February 2027. In the UAE, that schedule leaves time to finish shooting by 15 January, approve Arabic and English edits by 29 January, and prepare Eid Al Fitr content in the same production block.</p>
+<p>Ramadan content planning is the work of choosing a campaign idea, producing it and scheduling it before the holy month begins. This guide covers the expected dates, a week-by-week plan, what to shoot, the stories UAE audiences respond to, costs, measurement and what a late starter should cut.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>Ramadan 2027 is expected to begin on Monday 8 February 2027, subject to moon sighting, according to the Emirates Astronomical Society chairman quoted by <a href="https://gulfnews.com/uae/when-will-ramadan-2027-begin-uae-astronomers-share-latest-moon-sighting-forecasts-1.500705567" target="_blank" rel="noopener noreferrer">Gulf News</a> in October 2026.</li>
+<li>Dubai's official Ramadan and Eid in Dubai programme runs from 8 February to 14 March 2027, according to the 2027 retail calendar published by <a href="https://www.zawya.com/en/business/dubai-unveils-its-2027-retail-calendar-2800833" target="_blank" rel="noopener noreferrer">Zawya from the WAM news agency</a>.</li>
+<li>Planning-focused Ramadan content should launch four to six weeks before the month, according to the <a href="https://www.ipsos.com/sites/default/files/ct/news/documents/2026-02/2026-Ramadan-Consumption-Shifts-Report-by-ArabyAds-and-Ipsos_1.pdf" target="_blank" rel="noopener noreferrer">ArabyAds and Ipsos 2026 Ramadan report</a> on the UAE and Saudi Arabia.</li>
+<li>Union Coop will launch its Ramadan 2027 offers on 11 January 2027, as reported by <a href="https://www.khaleejtimes.com/ramadan/ramadan-2027-uae-supermarkets-plan-early-deals-as-shoppers-seek-value" target="_blank" rel="noopener noreferrer">Khaleej Times</a> on 14 December 2026.</li>
+<li>62% of 500 Muslim adults surveyed in the UAE believe there are too many ads during Ramadan, according to the <a href="https://www.ipsos.com/sites/default/files/ct/news/documents/2026-02/The%202026%20Ramadan%20Handbook%20-%20UAE%20Edition.pdf" target="_blank" rel="noopener noreferrer">Ipsos 2026 Ramadan Handbook</a>, published in February 2026.</li>
+</ul>
+
+<h2>When are Ramadan and Eid Al Fitr 2027 expected in the UAE?</h2>
+<p>Ramadan 2027 is expected to begin in the UAE on Monday 8 February 2027, with Eid Al Fitr on Tuesday 9 March or Wednesday 10 March 2027. Both dates are astronomical forecasts reported by Gulf News in October 2026. The official dates depend on the moon sighting, so every launch post needs a schedule that can move by a day.</p>
+<p>Two sources point to the same start. <a href="https://gulfnews.com/uae/when-will-ramadan-2027-begin-uae-astronomers-share-latest-moon-sighting-forecasts-1.500705567" target="_blank" rel="noopener noreferrer">Gulf News</a> quotes the Emirates Astronomical Society, and <a href="https://www.zawya.com/en/business/dubai-unveils-its-2027-retail-calendar-2800833" target="_blank" rel="noopener noreferrer">Dubai's 2027 retail calendar</a> opens its Ramadan and Eid programme on 8 February. The programme closes on 14 March, which gives brands a 35-day window rather than a 30-day one.</p>
+<p>An earlier date also matters. The same calendar places Hag Al Leila, a children's celebration held before Ramadan, in the last week of January 2027. Family brands can treat it as a soft opening.</p>
+
+<h2>What does a seven-week Ramadan 2027 content plan look like?</h2>
+<p>A seven-week Ramadan 2027 content plan runs from a brief agreed by 24 December 2026 to the Ramadan greeting on the expected start date of 8 February 2027. Scripts and bookings fill the last week of December, shooting runs from 4 to 15 January, and Arabic and English edits are approved by 29 January 2027.</p>
+<p>The table shows that the shoot, not the edit, is the deadline that decides the rest of the plan.</p>
+<table>
+<thead><tr><th>Dates</th><th>Task</th><th>Finished output</th></tr></thead>
+<tbody>
+<tr><td>21 to 24 December 2026</td><td>Agree one idea, the offer, the budget and who approves</td><td>One-page brief</td></tr>
+<tr><td>28 December to 3 January</td><td>Write scripts in both languages; book crew, talent and locations</td><td>Shot list and call sheet</td></tr>
+<tr><td>4 to 15 January 2027</td><td>Shoot Ramadan and Eid scenes; post the first planning content by 11 January</td><td>All footage and stills</td></tr>
+<tr><td>18 to 29 January</td><td>Edit, add Arabic and English text, approve</td><td>Finished files in both languages</td></tr>
+<tr><td>1 to 7 February</td><td>Schedule posts, set up ads, hold the greeting until the official announcement</td><td>Loaded calendar</td></tr>
+<tr><td>8 February to 8 March</td><td>Publish, reply, and replace weak posts weekly</td><td>Weekly results log</td></tr>
+<tr><td>9 to 14 March</td><td>Eid greeting, gifting and staycation posts</td><td>Eid content and final report</td></tr>
+</tbody>
+</table>
+<p>Seven weeks is workable but not generous. Eight to ten weeks is the more comfortable lead time, as set out in the guide to <a href="/blog/social-media-content-budget-2027-dubai">budgeting for social media and content in 2027</a>. A brand that begins on 21 December has to settle the idea in days, so one person should hold the final say.</p>
+
+<h2>When should the first Ramadan posts go live?</h2>
+<p>The first Ramadan 2027 posts should go live between 28 December 2026 and 11 January 2027. That window applies the ArabyAds and Ipsos recommendation to publish planning content, such as guides and planners, four to six weeks before Ramadan. Campaign films and greetings come later, close to the expected start on 8 February 2027.</p>
+<p>Retail behaviour supports the same timing. <a href="https://www.khaleejtimes.com/ramadan/ramadan-2027-uae-supermarkets-plan-early-deals-as-shoppers-seek-value" target="_blank" rel="noopener noreferrer">Khaleej Times</a> reports that Union Coop customers typically begin Ramadan shopping about a month ahead, with activity peaking in the final week. Union Coop's own offers open on 11 January, exactly four weeks before the expected start.</p>
+<p>Early posts should help rather than sell. Useful formats include a hosting checklist, a gift guide, a menu preview or a booking reminder. Most need only existing photos and good writing, so they can go out before the main shoot is edited.</p>
+
+<h2>What should a brand shoot for Ramadan and Eid?</h2>
+<p>A Ramadan and Eid shoot should capture both occasions in one production block. The shot list needs a short lead film, vertical videos of everyday rituals, product or venue stills, plain greeting backgrounds and a separate Eid set. Filming them together avoids a second set-up during Ramadan, when UAE working days are shorter and many crew members are fasting.</p>
+<ul>
+<li><strong>Lead film:</strong> one human story of 30 to 60 seconds, also cut to 15 seconds.</li>
+<li><strong>Ritual videos:</strong> preparing, hosting, sharing and giving, filmed vertically.</li>
+<li><strong>Stills:</strong> products, dishes or rooms in evening light, with space for text.</li>
+<li><strong>Greeting backgrounds:</strong> clean frames that work in Arabic and English.</li>
+<li><strong>Eid set:</strong> brighter styling, gifts and family visits, kept apart from the Ramadan scenes.</li>
+</ul>
+<p>Hannah Finch, Head of Content at CoArt Studio, keeps prices out of filmed footage and adds them as text in the edit. Ramadan makes that habit more useful, because the start date is confirmed only by the moon sighting. Dates, offers and opening hours all belong in the edit. Wider shoot logistics are covered in <a href="/blog/plan-brand-photoshoot-dubai">how a Dubai brand should plan a photoshoot</a>.</p>
+
+<h2>What kind of Ramadan storytelling works with UAE audiences?</h2>
+<p>Ramadan storytelling works with UAE audiences when it supports family life, generosity and reflection instead of interrupting them with sales messages. In the Ipsos 2026 Ramadan Handbook, 87% of 500 Muslim adults surveyed in the UAE said they spend more time with family than with friends during Ramadan, and 77% said the month is about acts of charity.</p>
+<p>The <a href="https://www.ipsos.com/sites/default/files/ct/news/documents/2026-02/The%202026%20Ramadan%20Handbook%20-%20UAE%20Edition.pdf" target="_blank" rel="noopener noreferrer">Ipsos handbook</a> also shows the risk and the reward. While 62% believe there are too many ads during Ramadan, 52% have bought a product because of an ad they saw during the month. People accept advertising, but they have seen plenty of it.</p>
+<p>Purchase motives follow the same pattern. The <a href="https://www.ipsos.com/sites/default/files/ct/news/documents/2026-02/2026-Ramadan-Consumption-Shifts-Report-by-ArabyAds-and-Ipsos_1.pdf" target="_blank" rel="noopener noreferrer">ArabyAds and Ipsos report</a>, based on January 2026 survey data, found that 65% of UAE shoppers name family needs and traditions as a top motivation, against 49% for deals and sales. The public report does not state its sample size. No 2027 edition of either study had appeared when this guide was checked in December 2026.</p>
+<p>Three checks help a script pass the test:</p>
+<ol>
+<li>Remove the logo. If the story no longer says anything about the brand, it is too generic.</li>
+<li>Remove the lanterns and crescents. If nothing about Ramadan remains, the idea is only decoration.</li>
+<li>Ask a Muslim colleague or adviser to review the script before the shoot, not after the edit.</li>
+</ol>
+
+<h2>How should Ramadan content work in Arabic and English?</h2>
+<p>Ramadan content in the UAE should be written separately in Arabic and English from the same idea, with both versions approved before the shoot. Arabic reads from right to left, so titles, greetings and offer text need their own layout. Leaving both languages until the edit puts the 29 January 2027 approval date at risk.</p>
+<p>Simple greetings are the safest. "Ramadan Kareem" is رمضان كريم in Arabic, and "Eid Mubarak" is عيد مبارك. A native speaker should check every line, including text that appears on packaging or screens in the background.</p>
+<p>Brands with no Arabic logo or typeface should settle that in December. The choices are explained in <a href="/blog/arabic-english-branding-dubai">whether a Dubai brand needs Arabic and English branding</a>.</p>
+
+<h2>How should Dubai hotels plan Ramadan and Eid content?</h2>
+<p>Dubai hotels should plan two content waves: iftar, suhoor and Ramadan tent content from 11 January 2027, then Eid staycation content from 22 February 2027. The Ipsos 2026 Ramadan Handbook found that 37% of 500 Muslim adults surveyed in the UAE planned domestic travel or a staycation for Eid, compared with 22% planning international travel.</p>
+<p>The tent deserves its own shoot list. In the same <a href="https://www.ipsos.com/sites/default/files/ct/news/documents/2026-02/The%202026%20Ramadan%20Handbook%20-%20UAE%20Edition.pdf" target="_blank" rel="noopener noreferrer">Ipsos survey</a>, 24% named visiting Ramadan tents as an entertainment activity during the month, slightly ahead of dining out at restaurants at 21%.</p>
+<p>A practical step is to dress one corner of the tent by 8 January, a month before opening, and film it as a finished set. One evening there can cover the table, the service and the group booking message. Rooms, pool and family suites are filmed the next morning for Eid. Sending the Eid wave out on 22 February leaves 15 days before the earliest expected Eid date of 9 March.</p>
+
+<h2>How much does Ramadan content production cost in Dubai?</h2>
+<p>Ramadan content production in Dubai costs AED 7,000 to AED 20,000 per full shoot day, or AED 1,500 to AED 6,000 per finished Reel when videos are bought singly. Those are CoArt Studio's published 2026 ranges, before 5% VAT. The number of finished videos, paid talent and location fees decide where a campaign lands.</p>
+<p>The full breakdown sits in the guide to <a href="/blog/social-media-content-production-cost-dubai">social media content production costs in Dubai</a>. An illustrative two-day Ramadan and Eid block adds up as follows:</p>
+<table>
+<thead><tr><th>Line item</th><th>Calculation</th><th>AED</th></tr></thead>
+<tbody>
+<tr><td>Shoot days</td><td>2 x AED 10,000</td><td>20,000</td></tr>
+<tr><td>Editing vertical videos</td><td>24 x AED 600</td><td>14,400</td></tr>
+<tr><td>Arabic versions</td><td>24 x AED 300</td><td>7,200</td></tr>
+<tr><td>Retouched stills</td><td>20 x AED 80</td><td>1,600</td></tr>
+<tr><td>VAT</td><td>5% x AED 43,200</td><td>2,160</td></tr>
+<tr><td><strong>Total</strong></td><td>Sum of all lines</td><td><strong>45,360</strong></td></tr>
+</tbody>
+</table>
+<p>The example takes its shoot-day rate from the range above and its editing rates from CoArt Studio's White Friday guide, and was compared with a public Dubai price list checked in December 2026. Ad spend, creator fees, talent and locations are extra. That list, from <a href="https://slmedia.ae/blog/ramadan-campaign-video-production-dubai/" target="_blank" rel="noopener noreferrer">SL Media</a>, a Dubai production company, shows AED 6,000 to AED 30,000 for a social-first Ramadan pack and AED 25,000 to more than AED 100,000 for a hero film with cutdowns.</p>
+<p>The quantity matters as much as the price. From 11 January to 14 March is nine weeks, so 24 videos supply between two and three new videos a week. A small business can halve the block to one day and fill the gaps with stills and Stories. Creator fees are a separate budget, covered in <a href="/blog/influencer-marketing-cost-dubai">what influencer marketing costs in Dubai</a>.</p>
+
+<h2>What if a brand only starts planning Ramadan content in January?</h2>
+<p>A brand that starts planning Ramadan 2027 content in January should drop the lead film and produce one shoot day of vertical videos and stills by 22 January 2027. The 17 days before 8 February then cover editing, Arabic text and approval. A smaller campaign finished on time is safer than a film that arrives in the second week of Ramadan.</p>
+<p>The order of cuts should protect quality:</p>
+<ul>
+<li><strong>Cut first:</strong> the lead film, extra locations and paid talent.</li>
+<li><strong>Reduce:</strong> the number of videos, from 24 to about 12.</li>
+<li><strong>Keep:</strong> native Arabic, a cultural review and the Eid set.</li>
+<li><strong>Move:</strong> any film idea to Eid, which gives it four more weeks.</li>
+</ul>
+<p>Generating Ramadan scenes with artificial intelligence (AI) to save time carries its own disclosure duty on Instagram. The rule is explained in <a href="/blog/instagram-ai-content-label-dubai-brands">whether Dubai brands need to label AI content</a>.</p>
+
+<h2>How should brands measure Ramadan content?</h2>
+<p>Ramadan content should be measured on searches, saves, shares and bookings as well as immediate sales, because many people act later. In the ArabyAds and Ipsos 2026 report, 22% of UAE shoppers said they usually search a retailer's app or website after an influencer recommends a Ramadan product, while 13% buy at once through the link or code.</p>
+<p>That <a href="https://www.ipsos.com/sites/default/files/ct/news/documents/2026-02/2026-Ramadan-Consumption-Shifts-Report-by-ArabyAds-and-Ipsos_1.pdf" target="_blank" rel="noopener noreferrer">survey question</a> covered influencer recommendations, so applying it to a brand's own posts is an inference. It still supports a wider scorecard:</p>
+<ul>
+<li><strong>Before Ramadan (from 11 January):</strong> saves, shares and branded searches.</li>
+<li><strong>During Ramadan:</strong> bookings, orders, messages and reply time.</li>
+<li><strong>Eid and after:</strong> repeat customers and cost per booking or sale.</li>
+</ul>
+<p>Results should be compared with the four weeks before the first Ramadan post, and then with last Ramadan. The dates move about 11 days earlier each year, so comparing the same calendar weeks gives a false reading. Shares deserve close attention, for reasons covered in <a href="/blog/instagram-algorithm-2026-dubai-brands">what the Instagram algorithm rewards</a>.</p>
+
+<h2>What should a brand ask a studio before booking a Ramadan shoot?</h2>
+<p>A brand booking a Ramadan shoot should ask a studio for a confirmed shoot date and a fixed count of finished files. Two more answers matter: who writes the Arabic, and what happens if the moon sighting moves the start. For Ramadan 2027, a studio that cannot shoot by 15 January leaves little room for edits before 8 February.</p>
+<ol>
+<li>Which January dates are held, and what happens if one is lost?</li>
+<li>Are Eid scenes included in the same block and the same price?</li>
+<li>Who writes the Arabic, and who reviews the script for cultural accuracy?</li>
+<li>Can dates, hours and offers be changed after the final edit, and how quickly?</li>
+<li>Who handles location permissions and talent releases?</li>
+</ol>
+<p>A freelancer can suit a small café or shop that needs stills and a few clips. A studio makes more sense when the campaign needs film, photography and two languages on one schedule.</p>
+
+<h2>How would CoArt Studio run a Ramadan 2027 campaign?</h2>
+<p>CoArt Studio would run a Ramadan 2027 campaign through its four published steps, from a brief in December 2026 to a results review in March 2027. CoArt Studio provides Ramadan content production in Dubai, including videography and photography, in English and Arabic. One shoot day is planned at 4 set-ups for 12 to 16 vertical videos plus stills.</p>
+<ul>
+<li><strong>Discover and Strategize (by 24 December):</strong> one idea, the offer, the audience and a brief.</li>
+<li><strong>Design and Create (28 December to 15 January):</strong> scripts in both languages, then the shoot.</li>
+<li><strong>Build and Launch (18 January to 8 February):</strong> edits, approvals and scheduling.</li>
+<li><strong>Grow and Optimise (8 February to 14 March):</strong> weekly reviews, replies and the Eid wave.</li>
+</ul>
+<p>Community storytelling is already part of the studio's published work. In 2026, CoArt Studio launched Back to Basics, a video series that gave UAE and Gulf founders a platform to tell their own stories. Participating businesses reported a recovery in foot traffic and stronger audience engagement, according to the studio. The series is listed among its <a href="https://www.coart.studio/#portfolio" target="_blank" rel="noopener noreferrer">published case studies</a>. Daily posting and replies during the month are scoped separately, as explained in <a href="/blog/social-media-management-cost-dubai">what social media management costs in Dubai</a>.</p>
+
+<h2>How can a Dubai brand start its Ramadan 2027 plan?</h2>
+<p>A Dubai brand can start its Ramadan 2027 plan with a free discovery call with <a href="https://www.coart.studio" target="_blank" rel="noopener noreferrer">CoArt Studio</a>, ideally before 24 December 2026 so that January shoot dates can be agreed. Strategists, directors and photographers shape the idea and the footage, with AI limited to supporting tasks. The call covers the offer, the audience, both languages and a realistic number of finished pieces.</p>
+<p><a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ01oD-PXnxFpUPT2V5HC9Zt_zVJVOrjrISIUFOJnTj12lIWoUAI7gRwzY7f8FEpnCcVdpXweDU8" target="_blank" rel="noopener noreferrer">Book a discovery call</a> and bring last Ramadan's three best posts, or three from a brand worth learning from.</p>
+
+<h2>Related Reading</h2>
+<ul>
+<li><a href="/blog/social-media-content-budget-2027-dubai">How Much Should a Dubai Business Budget for Social Media and Content in 2027?</a></li>
+<li><a href="/blog/white-friday-content-plan-dubai">What Should Dubai Brands Shoot and Post for White Friday 2027?</a></li>
+<li><a href="/blog/brand-video-production-cost-dubai">How Much Does a Corporate or Brand Video Cost in Dubai?</a></li>
+</ul>
+    `.trim(),
+  },
+  {
+    slug: "influencer-marketing-cost-dubai",
+    title: "How Much Does Influencer Marketing Cost in Dubai?",
+    excerpt: "Influencer marketing costs in Dubai: Micro creators sign for AED 800 to AED 2,500, per 350 UAE contracts from 2025-26. See fees by tier, usage and budgets.",
+    date: "December 21, 2026",
+    category: "Digital Marketing",
+    image: "https://images.unsplash.com/photo-1759393852314-59dc00faeed3?w=800&q=85",
+    readTime: "11 min read",
+    content: `
+<p>Influencer marketing in Dubai typically costs AED 800 to AED 2,500 per contract for a Micro creator and AED 1,000 to AED 4,500 for a Mid-tier creator. Those ranges come from 350 United Arab Emirates (UAE) contracts signed through the agency Yamammi between August 2025 and August 2026. Published asking rates often run several times higher.</p>
+<p>Influencer marketing is paying creators, in cash, products or experiences, to make and publish content about a brand for their own followers. This guide covers creator fees by tier, usage rights, production, a worked campaign budget, vetting and measurement.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>Micro creators with 10,000 to 50,000 followers signed for a median of AED 1,000 per contract, across 190 contracts dated August 2025 to August 2026, according to <a href="https://yamammi.com/receipts/dubai-influencer-rate-report" target="_blank" rel="noopener noreferrer">Yamammi's Dubai Influencer Rate Report</a>.</li>
+<li>Asking rates for an Instagram Reel from a UAE Micro creator run from AED 1,500 to AED 6,000 in 2026, according to <a href="https://hypein.me/blog/influencer-rates-uae-saudi-arabia-mena" target="_blank" rel="noopener noreferrer">creator platform Hypein's rate guide</a>.</li>
+<li>Rising creator fees were named as a top external challenge by 64% of respondents in a 2026 opt-in survey of 54 UAE and Saudi marketing leaders by Starfish Agency, <a href="https://gulfnews.com/business/corporate-news/rising-creator-fees-top-marketers-concerns-as-influencer-budgets-continue-to-grow-1.500775382" target="_blank" rel="noopener noreferrer">reported by Gulf News</a>.</li>
+<li>An Advertiser Permit is required for individuals who advertise on social media in the UAE, paid or unpaid, according to the <a href="https://nma.gov.ae/en/who-we-are/initiatives/advertiser-permit" target="_blank" rel="noopener noreferrer">National Media Authority (NMA)</a>, checked in December 2026.</li>
+</ul>
+
+<h2>How do influencer fees in Dubai change with follower count?</h2>
+<p>Micro creators in Dubai typically sign for AED 800 to AED 2,500 per contract, and Mid-tier creators for AED 1,000 to AED 4,500. Yamammi's 350 UAE contracts, signed between August 2025 and August 2026, show medians of AED 1,000 and AED 2,000 for those two tiers. Larger followings raise the fee, but far less steeply than public rate cards suggest.</p>
+<p>The table sets signed fees beside asking rates, and the gap widens sharply above 50,000 followers:</p>
+<table>
+<thead><tr><th>Tier and followers</th><th>Signed contract range (AED)</th><th>Signed median (AED)</th><th>Asking rate per Reel (AED)</th></tr></thead>
+<tbody>
+<tr><td>Nano (1,000 to 10,000)</td><td>100 to 800</td><td>500</td><td>350 to 1,500</td></tr>
+<tr><td>Micro (10,000 to 50,000)</td><td>800 to 2,500</td><td>1,000</td><td>1,500 to 6,000</td></tr>
+<tr><td>Mid-tier (50,000 to 250,000)</td><td>1,000 to 4,500</td><td>2,000</td><td>6,000 to 25,000</td></tr>
+<tr><td>Macro (250,000 to 1 million)</td><td>1,000 to 5,000</td><td>2,500</td><td>25,000 to 90,000</td></tr>
+<tr><td>Mega (over 1 million)</td><td>5,000 to 20,000</td><td>10,000</td><td>90,000 and above</td></tr>
+</tbody>
+</table>
+<p>Signed figures are from <a href="https://yamammi.com/receipts/dubai-influencer-rate-report" target="_blank" rel="noopener noreferrer">Yamammi's contract review</a>; asking rates are from <a href="https://hypein.me/blog/influencer-rates-uae-saudi-arabia-mena" target="_blank" rel="noopener noreferrer">Hypein's 2026 UAE guide</a>. Both were checked in December 2026, and neither is a CoArt Studio price. They cover creator fees only, before VAT, agency management, production and ad spend. Both publishers sell influencer services, and no independent UAE fee survey had been published as of December 2026.</p>
+
+<h2>Why are quoted influencer rates higher than signed fees?</h2>
+<p>Quoted influencer rates in the UAE are opening prices, while signed fees show what one group of brands agreed to pay. Hypein's lowest 2026 asking rate for a Macro creator is AED 25,000 per Reel. Yamammi's median signed Macro contract, from August 2025 to August 2026, is AED 2,500, which is ten times lower.</p>
+<p>Dividing the lowest asking rate by the signed median shows where negotiation matters most. The ratio is 1.5 for Micro (1,500 ÷ 1,000), 3 for Mid-tier (6,000 ÷ 2,000) and 10 for Macro (25,000 ÷ 2,500).</p>
+<p>The two sources do not measure the same thing, so the gap needs careful reading:</p>
+<ul>
+<li><strong>Extras:</strong> many signed deals added a free product, service or experience to the cash.</li>
+<li><strong>Sample:</strong> the contracts come from one agency, with only 30 Macro and 10 Mega agreements.</li>
+<li><strong>Profile:</strong> well-known names with managers may never accept fees at these medians.</li>
+</ul>
+<p>Language also moves the price. On one campaign in the contract review, an Arabic-speaking creator with 40,700 followers earned AED 1,500. An English-speaking creator with 284,000 followers earned AED 1,000.</p>
+
+<h2>What does an influencer fee in Dubai include?</h2>
+<p>An influencer fee in Dubai usually covers making the content and publishing it once on the creator's own account. In Yamammi's UAE contracts from August 2025 to August 2026, one Reel with two or three Stories and an organic post most commonly cost AED 1,000 to AED 2,500. A Reel without any organic post cost AED 800.</p>
+<p>The lower price buys a video, not an audience. That format is often called user-generated content (UGC), meaning creator-style footage the brand runs on its own channels. The choice between the two is explained in <a href="/blog/ugc-vs-professional-content-dubai">UGC versus professional content for Dubai brands</a>.</p>
+<p>A quote should state each of these items, because they are often left out:</p>
+<ul>
+<li>Number of Reels, TikTok videos and Stories, and how long they stay live.</li>
+<li>Number of revisions, and who approves the script.</li>
+<li>Language of the voice, caption and on-screen text.</li>
+<li>Product, travel or venue costs, and who pays them.</li>
+</ul>
+
+<h2>How much do usage rights and paid ads add to the fee?</h2>
+<p>Usage rights, meaning permission to reuse a creator's content, typically add 20% to 30% of the fee for reposting on brand channels, according to Hypein's 2026 guide for the Middle East and North Africa. Running the content as ads from the creator's account typically adds 50% to 100%, priced per 30, 60 or 90 days.</p>
+<p>Two independent sources agree on the principle. <a href="https://hypein.me/blog/influencer-rates-uae-saudi-arabia-mena" target="_blank" rel="noopener noreferrer">Hypein lists paid usage as a separate charge</a>, and <a href="https://yamammi.com/receipts/dubai-influencer-rate-report" target="_blank" rel="noopener noreferrer">Yamammi says extended paid usage is negotiated on top</a> of its contract fees. A brand planning ads should settle this before filming, since the price can rise once a video performs.</p>
+<p>The permission is also technical. <a href="https://developers.facebook.com/documentation/ads-commerce/marketing-api/ad-creative/partnership-ads/post-level-permissioning" target="_blank" rel="noopener noreferrer">Meta's developer documentation</a>, updated on 30 June 2026, says creators can give a brand permission to promote an organic branded content post as a partnership ad. A partnership ad is an ad built on a creator's post or account. Exclusivity, which stops a creator working with competitors, is a further line at 25% to 100% in Hypein's guide.</p>
+
+<h2>What does a small influencer campaign cost in total?</h2>
+<p>A small Dubai influencer campaign with eight Micro creators costs about AED 18,900 in the worked example below, including 5% VAT and excluding ad spend. Creator fees are only half of the pre-VAT total. Yamammi reports a similar split, with fees at 40% to 60% of all-in budgets across its UAE client agreements from August 2025 to August 2026.</p>
+<p>The example uses the signed Micro median, so a brand paying asking rates would spend more:</p>
+<table>
+<thead><tr><th>Budget line</th><th>Working</th><th>AED</th></tr></thead>
+<tbody>
+<tr><td>Creator fees</td><td>8 creators × 1,000</td><td>8,000</td></tr>
+<tr><td>Paid ad usage</td><td>2 creators × 50% of 1,000</td><td>1,000</td></tr>
+<tr><td>Half-day brand shoot</td><td>Within the AED 3,500 to AED 9,000 band</td><td>6,000</td></tr>
+<tr><td>Vetting, contracts and reporting</td><td>Assumed fixed fee</td><td>3,000</td></tr>
+<tr><td>VAT</td><td>5% of 18,000</td><td>900</td></tr>
+<tr><td><strong>Total</strong></td><td>18,000 + 900</td><td><strong>18,900</strong></td></tr>
+</tbody>
+</table>
+<p>This budget is illustrative, built in December 2026 from the contract medians above and a published shoot band. The management line is an assumption, and some small creators may not charge VAT. At the lowest asking rate of AED 1,500, fees become AED 12,000 and paid usage AED 1,500. The total rises to AED 23,625 (22,500 × 1.05).</p>
+
+<h2>Should a brand budget for its own shoot alongside creators?</h2>
+<p>A brand shoot is worth budgeting when creator videos will drive people to a website, profile or menu that still needs accurate visuals. A half-day content shoot in Dubai costs AED 3,500 to AED 9,000, and a full shoot day AED 7,000 to AED 20,000. Both bands are CoArt Studio's published ranges for 2026, before VAT and talent.</p>
+<p>Those figures come from the guide to <a href="/blog/social-media-content-production-cost-dubai">social media content production costs in Dubai</a>. Creator clips bring variety and a personal voice. They rarely show every product, room or dish in a consistent way.</p>
+<p>The monthly mix used by Hannah Finch, Head of Content at CoArt Studio, is a practical starting ratio. Roughly two in three short videos are creator-style, and one in three is polished. Paid hero ads and grid images stay professional. A brand with a tight budget and strong existing photography can skip the shoot and put the money into two or three extra creators.</p>
+
+<h2>How much should a Dubai restaurant pay food influencers?</h2>
+<p>Food and beverage (F&amp;B) creators in the UAE signed for no more than AED 800 in cash, usually with a meal or experience added. That ceiling covers 26 Yamammi contracts from August 2025 to August 2026. The audience is worth reaching: 70% of UAE diners consult social media before choosing a restaurant, according to the Dubai Department of Economy and Tourism (DET).</p>
+<p>The department published that figure in <a href="https://www.dubaidet.gov.ae/en/newsroom/press-releases/dubai-gastronomy-industry-report-2024" target="_blank" rel="noopener noreferrer">its 2024 gastronomy industry report</a> in April 2025, alongside almost 1,200 new restaurant licences. Competition for attention is therefore high. The lowest signed F&amp;B fee was AED 100, for a single Reel with no post on the creator's account.</p>
+<p>A practical set-up is ten creators over two weeks, with no more than two per sitting, so the kitchen and the footage stay under control. At AED 800 each, cash fees reach AED 8,000 (10 × 800), plus the cost of the meals. Each creator gets a separate booking code, and the restaurant counts covers per code for 30 days.</p>
+
+<h2>How can a brand check an influencer before paying?</h2>
+<p>Influencer vetting in the UAE should cover four things before payment: audience location, recent account insights, past brand work and a valid Advertiser Permit. Fraud and fake followers worried 51% of respondents in Starfish Agency's 2026 opt-in survey of 54 marketing leaders in the UAE and Saudi Arabia, so a follower count alone is weak evidence.</p>
+<ol>
+<li>Ask for a 30-day screenshot of Instagram Insights, including audience by country and city.</li>
+<li>Compare engagement with the tier. Yamammi's 2026 averages run from 4.32% for Nano to about 0.4% for Mega creators.</li>
+<li>Read the comments on the last ten posts, in both Arabic and English.</li>
+<li>Ask for the permit number. The <a href="/blog/social-media-management-cost-dubai">guide to social media management costs</a> explains the permit rules.</li>
+<li>Agree who discloses AI edits, under <a href="/blog/instagram-ai-content-label-dubai-brands">Instagram's AI labelling rules</a>.</li>
+</ol>
+<p>The same survey found Micro creators were the most preferred tier, chosen by 59% of respondents. Starfish counts Micro as 10,000 to 100,000 followers, a wider band than the one in this guide.</p>
+
+<h2>How do you measure whether influencer spend paid off?</h2>
+<p>Influencer spend is easiest to judge by cost per sale or booking, using a separate tracked link and promo code for each creator. Sales and conversions were the leading success measure in Starfish Agency's 2026 opt-in survey of UAE and Saudi marketing leaders, cited by 72%. Engagement rate followed at 67%, <a href="https://gulfnews.com/business/corporate-news/rising-creator-fees-top-marketers-concerns-as-influencer-budgets-continue-to-grow-1.500775382" target="_blank" rel="noopener noreferrer">Gulf News reported in December 2026</a>.</p>
+<p>The arithmetic is simple. If the AED 18,900 campaign above brings 90 tracked bookings, each booking costs AED 210 (18,900 ÷ 90). That is a good result for a hotel stay and a poor one for a lunch table.</p>
+<p>Views work as a second check. Five UAE campaigns in Yamammi's review cost between AED 19 and AED 145 per 1,000 views. Codes miss people who see a video and search later, so branded searches and profile visits should sit beside them. Search behaviour is covered in <a href="/blog/tiktok-instagram-search-dubai-brands">how Dubai brands get found on TikTok and Instagram search</a>.</p>
+
+<h2>What should an influencer agreement in Dubai cover?</h2>
+<p>An influencer agreement in Dubai should fix the deliverables, posting dates, usage period, disclosure, payment terms and what happens if a post is late or removed. Written terms matter because Hypein's 2026 guide says most budget blowouts in the region come from renegotiating rights after content performs. A one-page schedule is often enough for a single Micro creator.</p>
+<ul>
+<li><strong>Usage:</strong> the channels, countries and end date for reposts and ads.</li>
+<li><strong>Payment:</strong> a split, such as half on signing and half after posting.</li>
+<li><strong>Timing:</strong> exact posting dates, especially near Ramadan, as set out in the <a href="/blog/ramadan-2027-content-planning-dubai">Ramadan 2027 content plan</a>.</li>
+<li><strong>Proof:</strong> a final Insights screenshot within 14 days of posting.</li>
+</ul>
+<p>Larger deals, long exclusivity and regulated sectors such as health or finance deserve review by a UAE lawyer. This guide is general information, not legal advice.</p>
+
+<h2>Which parts of a creator campaign can CoArt Studio deliver?</h2>
+<p>CoArt Studio provides social media content production in Dubai that supports creator campaigns: the brief, the brand shoot, bilingual edits, channel management and Meta ads. A planned shoot day covers 4 set-ups and gives 12 to 16 vertical videos plus stills. First edits follow within 5 working days, and two revision rounds are included before anything is scheduled.</p>
+<p>The table matches this guide's buying criteria to services the studio lists publicly:</p>
+<table>
+<thead><tr><th>Campaign need</th><th>What CoArt Studio lists</th></tr></thead>
+<tbody>
+<tr><td>Brand footage beside creator clips</td><td>Videography, photography and short-form video for Reels and TikTok</td></tr>
+<tr><td>Arabic and English versions</td><td>Content delivered in both languages</td></tr>
+<tr><td>Publishing and replies</td><td>Social media management</td></tr>
+<tr><td>Ads built on approved content</td><td>Paid advertising on Google and Meta, with performance analytics</td></tr>
+<tr><td>Creator sourcing and fee negotiation</td><td>Not a listed service; scope is confirmed on the call</td></tr>
+</tbody>
+</table>
+<p>A brand that only needs a long list of creators booked quickly may be better served by a specialist influencer agency or platform. Recent shoots are on <a href="https://www.instagram.com/coartstudio" target="_blank" rel="noopener noreferrer">CoArt Studio's Instagram</a>.</p>
+
+<h2>How can a Dubai brand get a creator campaign budget reviewed?</h2>
+<p>A Dubai brand can have its creator campaign budget reviewed on a free discovery call with <a href="https://www.coart.studio" target="_blank" rel="noopener noreferrer">CoArt Studio</a>. Human strategists, videographers and community managers look at the goal, the quotes received and the content already in hand, while AI only helps with routine tasks. The call ends with a clear view of what to film, what to leave to creators and what to track.</p>
+<p><a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ01oD-PXnxFpUPT2V5HC9Zt_zVJVOrjrISIUFOJnTj12lIWoUAI7gRwzY7f8FEpnCcVdpXweDU8" target="_blank" rel="noopener noreferrer">Book a discovery call</a> and bring any creator quotes, with usage terms if they are stated.</p>
+
+<h2>Related Reading</h2>
+<ul>
+<li><a href="/blog/instagram-algorithm-2026-dubai-brands">What Does the Instagram Algorithm Reward for Dubai Brands?</a></li>
+<li><a href="/blog/social-media-content-budget-2027-dubai">How Much Should a Dubai Business Budget for Social Media and Content in 2027?</a></li>
+<li><a href="/blog/how-to-choose-social-media-agency-dubai">How Do You Choose a Social Media Agency in Dubai?</a></li>
 </ul>
     `.trim(),
   },
