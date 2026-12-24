@@ -17,7 +17,7 @@ export const posts: Post[] = [
   {
     slug: "how-to-choose-a-digital-agency-for-your-startup",
     title: "How to Choose the Right Digital Agency for Your Startup in 2026",
-    excerpt: "Choosing the wrong agency can cost you months of runway and momentum. Here's a practical framework for evaluating digital agencies — what to look for, what to avoid, and the questions that separate great partners from expensive mistakes.",
+    excerpt: "Choosing a digital agency for a startup in Dubai comes down to five checks: skills, process, results, pricing and communication. See the red flags to avoid.",
     date: "September 16, 2026",
     category: "Business Growth",
     image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&q=85",
@@ -32,6 +32,7 @@ export const posts: Post[] = [
 <p>Look for agencies that have actually worked with startups before. Ask for case studies with companies at a similar stage, not just their biggest logo. A portfolio full of Fortune 500 work says very little about whether a team can execute under the constraints a startup operates with.</p>
 
 <h2>What Are the Five Criteria That Actually Matter When Choosing an Agency?</h2>
+<p>The five criteria that matter when choosing a digital agency are cross-functional capabilities, a documented process, measurable results, transparent pricing and scope, and clear communication. A startup should ask for evidence of each one before signing, because a weak answer on any of them usually shows up later as delays, extra invoices or work that has to be redone.</p>
 
 <h3>1. Cross-functional capabilities</h3>
 <p>Startups rarely need just one thing. A founder might need a brand identity, a website, a content strategy, and marketing execution, all working together coherently. Agencies that specialise in only one discipline force founders to coordinate between multiple vendors, creating gaps, inconsistencies, and overhead that a lean team doesn't have time for.</p>
@@ -52,6 +53,7 @@ export const posts: Post[] = [
 <p>A startup team will work closely with this agency for weeks or months. The quality of communication during the sales process is a reliable preview of what the engagement will be like. Do they respond quickly? Do they ask thoughtful questions about the business? Do they push back on ideas that won't work, or agree with everything? The best agencies act as partners who challenge a client's thinking constructively, not order-takers who build exactly what's described even when a better approach exists.</p>
 
 <h2>What Red Flags Should Startups Watch For?</h2>
+<p>Startups should watch for four red flags when hiring an agency: no case studies at a similar stage, guaranteed rankings or results, long lock-in contracts, and outsourcing without disclosure. Each one shifts risk from the agency to the founder, so any of them deserves a direct question before a contract is signed.</p>
 <ul>
   <li><strong>No case studies at a similar stage.</strong> If every example is an enterprise client, the agency may not know how to operate at startup speed.</li>
   <li><strong>Guaranteed rankings or results.</strong> No ethical agency guarantees specific SEO rankings or lead numbers. Track records and realistic targets are reasonable; guarantees are a sign of either dishonesty or naivety.</li>
@@ -83,13 +85,14 @@ export const posts: Post[] = [
   <li><a href="/blog/ai-automation-for-small-business">How can AI automation help my small business save time and money?</a></li>
   <li><a href="/blog/brand-identity-why-it-matters">Why does brand identity matter and when should you invest in it?</a></li>
   <li><a href="/blog/branding-cost-dubai">How much does branding cost in Dubai?</a></li>
+<li><a href="/blog/mobile-app-development-trends-uae-2027">What Are the Mobile App Development Trends in the UAE for 2027?</a></li>
 </ul>
     `.trim(),
   },
   {
     slug: "ai-automation-for-small-business",
     title: "How Can AI Automation Help My Small Business Save Time and Money?",
-    excerpt: "AI automation isn't just for enterprise companies anymore. Here's a practical breakdown of where AI creates the most impact for small businesses — from lead generation to workflow automation — with real numbers on time and cost savings.",
+    excerpt: "AI automation for small business hands repetitive admin, sales and reporting to software. See where it has the most impact and how UAE firms can get started.",
     date: "September 14, 2026",
     updated: "October 1, 2026",
     category: "AI & Technology",
@@ -160,7 +163,7 @@ export const posts: Post[] = [
   {
     slug: "brand-identity-why-it-matters",
     title: "Why Does Brand Identity Matter and When Should You Invest in It?",
-    excerpt: "Your brand identity is far more than a logo. It's the system of visual and strategic elements that determines whether people trust you, remember you, and choose you over alternatives. Here's when and why to invest in it properly.",
+    excerpt: "Brand identity shapes whether customers trust and remember a business. In Dubai, a full package typically costs AED 15,000 to AED 75,000. See when to invest.",
     date: "September 12, 2026",
     updated: "October 1, 2026",
     category: "Branding",
@@ -184,6 +187,7 @@ export const posts: Post[] = [
 <p>When these elements are designed as an integrated system rather than assembled piecemeal, the result is a brand that feels professional, trustworthy, and intentional from every angle.</p>
 
 <h2>Why Does Brand Identity Matter More Than Most Founders Think?</h2>
+<p>Brand identity matters more than most founders think because people judge a business before they read a word about it. A 2006 study found that users form an aesthetic view of a website within 50 milliseconds. A consistent identity then builds trust at every later touchpoint, while a mismatched one creates doubt.</p>
 
 <h3>First impressions are formed in milliseconds</h3>
 <p>A 2006 study by Lindgaard and colleagues, published in the <a href="https://www.tandfonline.com/doi/abs/10.1080/01449290500330448" target="_blank" rel="noopener noreferrer">Behaviour &amp; Information Technology journal</a>, found that users form aesthetic judgements about websites within 50 milliseconds, before they have read a single word. Brand identity is much of what they are judging. A polished, cohesive identity signals competence and credibility. A mismatched or amateur one signals the opposite, regardless of how good the actual product or service is.</p>
@@ -198,6 +202,7 @@ export const posts: Post[] = [
 <p>This is the point most founders underestimate. Every marketing activity, including ads, content, email campaigns, and social media, is amplified by a strong brand identity and diluted by a weak one. The same ad tends to perform better for a brand that looks established than for one that looks thrown together, which is why investing in brand identity before scaling marketing spend is one of the highest-leverage decisions a business can make.</p>
 
 <h2>When Should a Business Invest in Brand Identity?</h2>
+<p>A business should invest in brand identity before launching, or before increasing its marketing spend. An early investment does not need months of work: the logo, colours, typography and voice are enough to start. Spending on campaigns first is riskier, because a weak brand wastes many of the impressions the budget pays for.</p>
 
 <h3>1. Before launch</h3>
 <p>For a new business, product, or service, investing in brand identity before going to market gives the strongest possible foundation. Launching with a professional, cohesive presence builds credibility from day one. This does not mean spending six months on branding before shipping anything; it means getting the foundational elements right (logo, colours, typography, voice) so that everything built on top is consistent.</p>
@@ -242,7 +247,7 @@ export const posts: Post[] = [
   {
     slug: "mobile-app-development-cost-dubai",
     title: "How Much Does It Cost to Build a Mobile App in Dubai?",
-    excerpt: "Mobile app development in Dubai costs between AED 18,000 and AED 1,470,000. This guide breaks down pricing by app type, platform, and feature complexity with real 2026 market data.",
+    excerpt: "Mobile app development in Dubai costs AED 18,000 to AED 1,470,000. Compare 2026 prices by app type, platform and features, and see what moves the budget.",
     date: "September 16, 2026",
     updated: "October 1, 2026",
     category: "Web & Mobile Apps",
@@ -301,7 +306,7 @@ export const posts: Post[] = [
   {
     slug: "branding-cost-dubai",
     title: "How Much Does Branding Cost in Dubai? (2026 Guide)",
-    excerpt: "Branding in Dubai costs between AED 5,000 and AED 500,000 depending on scope. This guide breaks down pricing for logo design, full brand identity, and rebranding projects in the UAE market.",
+    excerpt: "Branding in Dubai costs AED 5,000 to AED 500,000, and most startups and SMEs spend AED 15,000 to AED 75,000. Compare logo, identity and rebrand prices.",
     date: "September 16, 2026",
     updated: "October 1, 2026",
     category: "Branding",
@@ -414,13 +419,14 @@ export const posts: Post[] = [
 <li><a href="/blog/seo-vs-google-ads-dubai">SEO vs Google Ads in Dubai: Where Should You Spend Your Budget?</a></li>
 <li><a href="/blog/ecommerce-development-guide-dubai">How Does E-commerce Development Work in Dubai?</a></li>
 <li><a href="/blog/mobile-app-development-trends-uae-2027">What Are the Mobile App Development Trends in the UAE for 2027?</a></li>
+<li><a href="/blog/best-ecommerce-platform-uae">What Is the Best E-commerce Platform for UAE Businesses?</a></li>
 </ul>
     `.trim(),
   },
   {
     slug: "ai-consulting-cost-dubai",
     title: "How Much Does AI Consulting Cost in Dubai?",
-    excerpt: "AI consulting in Dubai costs between AED 25,000 and AED 1,470,000 per project. This guide covers pricing for AI strategy, workflow automation, and custom AI development in the UAE.",
+    excerpt: "AI consulting in Dubai costs AED 25,000 to AED 75,000 for strategy and AED 55,000 to AED 370,000 for workflow automation. Compare project and retainer prices.",
     date: "September 16, 2026",
     updated: "October 1, 2026",
     category: "AI & Technology",
@@ -476,7 +482,7 @@ export const posts: Post[] = [
   {
     slug: "geo-generative-engine-optimization-dubai",
     title: "What Is GEO (Generative Engine Optimization) and Why Your Dubai Business Needs It",
-    excerpt: "GEO is the practice of optimizing your business to appear in AI search results from ChatGPT, Gemini, and Perplexity. Here's why it matters for Dubai businesses and how to start.",
+    excerpt: "Generative Engine Optimization (GEO) helps Dubai businesses get cited by ChatGPT, Gemini and Perplexity. See how it works, what it costs and how to start.",
     date: "September 16, 2026",
     updated: "October 1, 2026",
     category: "AI & Technology",
@@ -534,7 +540,7 @@ export const posts: Post[] = [
   {
     slug: "ai-agents-dubai-businesses-2026",
     title: "What Are AI Agents and How Are Dubai Businesses Using Them in 2026?",
-    excerpt: "AI agents plan and execute multi-step tasks on their own, unlike chatbots that only answer questions. Here's how Dubai businesses and government are using them in 2026, and where the limits still are.",
+    excerpt: "AI agents plan and complete multi-step tasks, while chatbots only answer questions. See how Dubai businesses use them in 2026 and where the limits still are.",
     date: "September 16, 2026",
     category: "AI & Technology",
     image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=85",
@@ -718,7 +724,7 @@ export const posts: Post[] = [
 <h2>Do Dubai Content Shoots Need Filming or Advertiser Permits?</h2>
 <p>Commercial shoots in public locations in Dubai generally need a filming permit through a licensed UAE production house, with a non-refundable application fee of AED 520. Separately, since 1 February 2026 individuals publishing promotional content from the UAE, including influencers and on-camera creators, need a UAE Media Council Advertiser Permit.</p>
 <p>On filming, <a href="https://www.khaleejtimes.com/life-and-living/dubai-how-to-apply-for-filming-permit-rules-fines-process-explained" target="_blank" rel="noopener noreferrer">Khaleej Times' guide to Dubai filming permits</a> explains that productions must work through a licensed UAE-based production house. It lists the AED 520 application fee, location fees of up to AED 25,000 per day for private sites, and fines of AED 25,000 for filming without permission. Script approvals can take up to 25 business days, so permit timelines belong in the production plan, not the week of the shoot.</p>
-<p>On advertising, the requirement sits under Federal Decree-Law No. 55 of 2023 on media regulation. Two independent sources confirm the fee structure. The <a href="https://www.nma.gov.ae/en/services/permit-for-an-individual-to-provide-advertising-or-media-content-on-social-media-and-other-digital-platforms" target="_blank" rel="noopener noreferrer">National Media Authority's service page</a> lists the individual advertising permit as free for the first three years, then AED 1,000. <a href="https://www.middleeastbriefing.com/news/uae-influencers-must-obtain-advertiser-permit-under-new-media-law/" target="_blank" rel="noopener noreferrer">Middle East Briefing</a> reports the same three-year free period and the 1 February 2026 start date. Brands booking creators or presenters should confirm permits before sponsored content goes live. This is general information, not legal advice.</p>
+<p>On advertising, the requirement sits under Federal Decree-Law No. 55 of 2023 on media regulation. The <a href="https://nma.gov.ae/en/who-we-are/initiatives/advertiser-permit" target="_blank" rel="noopener noreferrer">National Media Authority's Advertiser Permit page</a> says the permit lasts one year for citizens and residents and is renewable. Two independent sources confirm the free period: <a href="https://gulfnews.com/living-in-uae/telephone-internet/advertiser-permit-uae-who-needs-it-and-how-to-apply-online-1.500278441" target="_blank" rel="noopener noreferrer">Gulf News</a> lists the permit as free for the first three years, then AED 1,000 a year. <a href="https://www.middleeastbriefing.com/news/uae-influencers-must-obtain-advertiser-permit-under-new-media-law/" target="_blank" rel="noopener noreferrer">Middle East Briefing</a> reports the same three-year free period and the 1 February 2026 start date. Brands booking creators or presenters should confirm permits before sponsored content goes live. This is general information, not legal advice.</p>
 
 <h2>Is Polished Brand Production or Creator-Style Content Better Value?</h2>
 <p>Polished brand production is better value for launches, brand films, hero campaigns, and content that must last months, while creator-style content is better value for fast-moving trends and paid social testing. Most Dubai brands get the best results from a mix, with a directed shoot day producing both polished assets and looser, phone-native clips.</p>
@@ -844,7 +850,7 @@ export const posts: Post[] = [
 <h2>What UAE Rules Affect Social Media Management?</h2>
 <p>Social media management in the UAE is shaped by Federal Decree-Law No. 55 of 2023 on media, whose content standards apply to advertising and carry fines of AED 10,000 to AED 1 million. Separately, individuals who publish promotional content from the UAE, including influencers and on-camera creators, need a UAE Media Council Advertiser Permit.</p>
 <p>According to <a href="https://gulfnews.com/uae/uae-media-law-media-must-follow-20-key-standards-to-avoid-fines-of-up-to-dh1m-1.500157204" target="_blank" rel="noopener noreferrer">Gulf News' summary of the UAE media law</a>, the law came into effect on 29 May 2025 and sets 20 content standards, including respect for UAE culture and values in advertisements. Agencies managing brand accounts in Dubai should build these standards into their approval process, especially for campaign copy, humour, and imagery.</p>
-<p>The Advertiser Permit affects any brand that works with creators. Two independent sources confirm the fee structure. The <a href="https://www.nma.gov.ae/en/services/permit-for-an-individual-to-provide-advertising-or-media-content-on-social-media-and-other-digital-platforms" target="_blank" rel="noopener noreferrer">National Media Authority's service page</a> lists the individual advertising permit as free for the first three years, then AED 1,000, with a processing time of three working days. <a href="https://www.fragomen.com/insights/united-arab-emirates-new-advertiser-permit-required-for-some-social-media-promotional-content.html" target="_blank" rel="noopener noreferrer">Fragomen's August 2025 alert</a> also reports the free first three years for UAE nationals and residents, and notes that non-residents receive shorter permits with no free period. Brands should confirm that paid creators hold a valid permit before content goes live. This is general information, not legal advice.</p>
+<p>The Advertiser Permit affects any brand that works with creators. The <a href="https://nma.gov.ae/en/who-we-are/initiatives/advertiser-permit" target="_blank" rel="noopener noreferrer">National Media Authority's Advertiser Permit page</a> says holders must display the permit number on their social media accounts. Two independent sources confirm the free period: <a href="https://gulfnews.com/living-in-uae/telephone-internet/advertiser-permit-uae-who-needs-it-and-how-to-apply-online-1.500278441" target="_blank" rel="noopener noreferrer">Gulf News</a> lists the permit as free for the first three years, then AED 1,000 a year, with applications reviewed within three working days. <a href="https://www.fragomen.com/insights/united-arab-emirates-new-advertiser-permit-required-for-some-social-media-promotional-content.html" target="_blank" rel="noopener noreferrer">Fragomen's August 2025 alert</a> also reports the free first three years for UAE nationals and residents, and notes that non-residents receive shorter permits with no free period. Brands should confirm that paid creators hold a valid permit before content goes live. This is general information, not legal advice.</p>
 
 <h2>What Results Should a Dubai Business Expect in the First 90 Days?</h2>
 <p>A Dubai business should expect the first month of social media management to focus on setup, the second on testing formats, and the third on scaling what works. Reach and engagement usually improve within 90 days of consistent posting, while enquiries and sales depend on offer, budget, and how quickly the business answers messages.</p>
@@ -964,8 +970,8 @@ export const posts: Post[] = [
 <p>Platform choice also shapes the shoot. Every key scene should be framed for 9:16 vertical video first, with safe space for Arabic and English text. Brands that need help running daily posting and replies across the season can compare options in <a href="/blog/social-media-management-cost-dubai">how much social media management costs in Dubai</a>.</p>
 
 <h2>What UAE Rules Apply to Festive Influencer and Creator Content?</h2>
-<p>Festive influencer and creator content in the UAE is regulated by the UAE Media Council, and individuals who publish paid promotional content need an Advertiser Permit. The National Media Authority lists the permit as free for the first three years, then AED 1,000, with processing in three working days, so brands should check permits before festive content is filmed.</p>
-<p>The <a href="https://www.nma.gov.ae/en/services/permit-for-an-individual-to-provide-advertising-or-media-content-on-social-media-and-other-digital-platforms" target="_blank" rel="noopener noreferrer">National Media Authority's permit service page</a> states that applicants also need a commercial licence and must complete a training programme on media standards. Campaign content must also follow Federal Decree-Law No. 55 of 2023 on media, which sets content standards including respect for UAE culture and values. National Day content deserves particular care: the UAE flag, national symbols and leaders' images should be used respectfully and accurately. This is general information, not legal advice.</p>
+<p>Festive influencer and creator content in the UAE is regulated by the UAE Media Council, and individuals who publish paid promotional content need an Advertiser Permit. The permit is free for the first three years, then AED 1,000 a year, with applications reviewed within three working days, so brands should check permits before festive content is filmed.</p>
+<p>The <a href="https://nma.gov.ae/en/who-we-are/initiatives/advertiser-permit" target="_blank" rel="noopener noreferrer">National Media Authority's Advertiser Permit page</a> states that citizens and residents also need a trade licence for electronic media, and <a href="https://gulfnews.com/living-in-uae/telephone-internet/advertiser-permit-uae-who-needs-it-and-how-to-apply-online-1.500278441" target="_blank" rel="noopener noreferrer">Gulf News</a> sets out the fees and review time. Campaign content must also follow Federal Decree-Law No. 55 of 2023 on media, which sets content standards including respect for UAE culture and values. National Day content deserves particular care: the UAE flag, national symbols and leaders' images should be used respectfully and accurately. This is general information, not legal advice.</p>
 <p>Commercial shoots in public places also need a filming permit from the Dubai Film and TV Commission. Production partners normally handle this, but it adds lead time, which is another reason to shoot in November rather than December.</p>
 
 <h2>What Should Be on a Dubai Festive Content Checklist?</h2>
@@ -1145,8 +1151,8 @@ export const posts: Post[] = [
 <p>In CoArt Studio's content work with Dubai brands, the most common bilingual mistake is treating Arabic as an afterthought: the English video is finished, then Arabic subtitles are added at the end, often squeezed into the frame. Planning both languages at the script stage, with safe space for right-to-left text, produces content that feels intended for each audience rather than adapted for it.</p>
 
 <h2>How Are Influencers and Creators Regulated in the UAE in 2026?</h2>
-<p>Influencers and creators in the UAE are regulated by the UAE Media Council, and individuals who publish paid or promotional content need an Advertiser Permit. The National Media Authority lists the permit as free for the first three years and AED 1,000 afterwards, so Dubai brands now check creator permits before signing any collaboration.</p>
-<p>The <a href="https://www.nma.gov.ae/en/services/permit-for-an-individual-to-provide-advertising-or-media-content-on-social-media-and-other-digital-platforms" target="_blank" rel="noopener noreferrer">National Media Authority's permit service page</a> states that applications are processed in three working days and that applicants must complete a training programme on media standards. Content must also follow Federal Decree-Law No. 55 of 2023 on media, which sets standards including respect for UAE culture and values. This is general information, not legal advice.</p>
+<p>Influencers and creators in the UAE are regulated by the UAE Media Council, and individuals who publish paid or promotional content need an Advertiser Permit. The permit is free for the first three years and AED 1,000 a year afterwards, so Dubai brands now check creator permits before signing any collaboration.</p>
+<p><a href="https://gulfnews.com/living-in-uae/telephone-internet/advertiser-permit-uae-who-needs-it-and-how-to-apply-online-1.500278441" target="_blank" rel="noopener noreferrer">Gulf News</a> lists those fees and says applications are reviewed within three working days. The <a href="https://nma.gov.ae/en/who-we-are/initiatives/advertiser-permit" target="_blank" rel="noopener noreferrer">National Media Authority's Advertiser Permit page</a> adds that holders must show their permit number on their social media accounts. Content must also follow Federal Decree-Law No. 55 of 2023 on media, which sets standards including respect for UAE culture and values. This is general information, not legal advice.</p>
 <p>Regulation has pushed brands toward fewer, longer creator relationships and more user-generated content. User-generated content (UGC) means photos and videos that look made by real customers rather than by the brand. Brands also increasingly use their own staff and founders on camera, which builds trust and avoids permit complications for one-off posts.</p>
 
 <h2>How Are AI Tools Changing Social Media Marketing in Dubai?</h2>
@@ -1564,7 +1570,7 @@ export const posts: Post[] = [
 <ul>
   <li><strong>Trade licence:</strong> mainland Dubai licences can be verified on the Department of Economy and Tourism (DET) website by company name or licence number, which shows status, expiry date and licensed activities, according to <a href="https://www.khaleejtimes.com/life-and-living/dubai-trade-licence" target="_blank" rel="noopener noreferrer">Khaleej Times' guide to Dubai trade licences</a>. Free zone companies, for example in DMCC or Dubai Media City, are verified through their own free zone registers.</li>
   <li><strong>Personal data:</strong> agencies read DMs, collect leads and run ad audiences, so they process personal data. The <a href="https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws" target="_blank" rel="noopener noreferrer">UAE government portal's summary of the data protection law</a> states that processing personal data without consent is generally prohibited and that holders must keep it secure and confidential.</li>
-  <li><strong>Creator permits:</strong> any influencer or on-camera creator the agency books should hold a valid Advertiser Permit from the <a href="https://www.nma.gov.ae/en/services/permit-for-an-individual-to-provide-advertising-or-media-content-on-social-media-and-other-digital-platforms" target="_blank" rel="noopener noreferrer">National Media Authority</a>; permit fees are covered in <a href="/blog/social-media-management-cost-dubai">the social media management cost guide</a>.</li>
+  <li><strong>Creator permits:</strong> any influencer or on-camera creator the agency books should hold a valid Advertiser Permit from the <a href="https://nma.gov.ae/en/who-we-are/initiatives/advertiser-permit" target="_blank" rel="noopener noreferrer">National Media Authority</a>; permit fees are covered in <a href="/blog/social-media-management-cost-dubai">the social media management cost guide</a>.</li>
 </ul>
 <p>Two independent sources agree that the data protection law took effect on 2 January 2022: the UAE government portal and <a href="https://www.clydeco.com/en/insights/2021/11/uae-issues-landmark-personal-data-protection-law" target="_blank" rel="noopener noreferrer">Clyde &amp; Co's analysis of the law</a>. Clyde &amp; Co also notes that third-party processors must follow the controller's instructions under a contract, so the agency agreement should say how lead and customer data is stored and deleted. Companies in the DIFC and ADGM follow those centres' own data protection rules. This is general information, not legal advice.</p>
 <p>Account access is the other practical safeguard. <a href="https://www.facebook.com/business/help/1717412048538897" target="_blank" rel="noopener noreferrer">Meta's Business Help Center</a> explains how a business gives a partner access to assets in its business portfolio, which lets an agency work on Instagram and Facebook without ever owning them. Ask for the same arrangement on TikTok Business Center and LinkedIn pages.</p>
@@ -2077,7 +2083,7 @@ export const posts: Post[] = [
 
 <h2>Which Rules Apply to White Friday Creator Posts in the UAE?</h2>
 <p>White Friday creator posts in the UAE need the creator to hold a UAE Media Council Advertiser Permit, which the National Media Authority (NMA) describes as covering advertising content on social media and digital platforms, whether paid or free. The permit sits under Federal Decree-Law No. 55 of 2023 on media regulation, and brands should check it before booking a creator.</p>
-<p>The <a href="https://www.nma.gov.ae/en/services/permit-for-an-individual-to-provide-advertising-or-media-content-on-social-media-and-other-digital-platforms" target="_blank" rel="noopener noreferrer">NMA service page</a> lists the permit as free for the first three years, then AED 1,000. A practical step is to ask every creator for their permit number in writing and keep it with the contract.</p>
+<p>The <a href="https://nma.gov.ae/en/who-we-are/initiatives/advertiser-permit" target="_blank" rel="noopener noreferrer">NMA Advertiser Permit page</a> requires holders to display their permit number on their accounts, and <a href="https://gulfnews.com/living-in-uae/telephone-internet/advertiser-permit-uae-who-needs-it-and-how-to-apply-online-1.500278441" target="_blank" rel="noopener noreferrer">Gulf News</a> lists the permit as free for the first three years, then AED 1,000 a year. A practical step is to ask every creator for their permit number in writing and keep it with the contract.</p>
 <p>Retailers running reduced prices in Dubai should also confirm with the Dubai Department of Economy and Tourism (DET) whether the sale needs a promotion permit before it goes live. Footage of real people needs signed releases, and any AI-generated visuals should be checked against the same media standards, a topic covered in <a href="/blog/ai-generated-ads-vs-real-shoots-dubai">whether Dubai brands should use AI-generated ads or real shoots</a>.</p>
 
 <h2>How Should Brands Measure White Friday Content Results?</h2>
@@ -2321,7 +2327,7 @@ export const posts: Post[] = [
 <p>That rule shapes the mix. A creator-style tour of a listed unit is an advertisement, so it needs the permit number in the post, while a general video about living in Dubai Marina is not tied to one listing. Polished photography and drone footage still lead on portals, where buyers compare dozens of units side by side. A 2026 search found no newer RERA circular aimed at creators, so brokers should confirm current rules with the Dubai Land Department before briefing one.</p>
 
 <h2>What UAE Rules Apply to UGC and Creator Content?</h2>
-<p>UGC and creator content in the UAE fall under two sets of rules: the UAE Media Council's Advertiser Permit for anyone publishing promotional content, and consent rules for reposting people's photos and videos. The <a href="https://www.nma.gov.ae/en/services/permit-for-an-individual-to-provide-advertising-or-media-content-on-social-media-and-other-digital-platforms" target="_blank" rel="noopener noreferrer">National Media Authority's permit page</a> says the permit covers advertising content published for compensation or free of charge.</p>
+<p>UGC and creator content in the UAE fall under two sets of rules: the UAE Media Council's Advertiser Permit for anyone publishing promotional content, and consent rules for reposting people's photos and videos. The <a href="https://nma.gov.ae/en/who-we-are/initiatives/advertiser-permit" target="_blank" rel="noopener noreferrer">National Media Authority's permit page</a> says the permit applies to advertising on social media whether or not the creator is paid.</p>
 <p>In practice, a brand working with creators should:</p>
 <ol>
   <li>Ask each creator for their Advertiser Permit number before the brief is signed.</li>
@@ -2896,6 +2902,7 @@ export const posts: Post[] = [
 <li><a href="/blog/local-seo-dubai">Local SEO in Dubai: How Do Businesses Rank in Their Area?</a></li>
 <li><a href="/blog/website-cost-dubai">How Much Does a Website Cost in Dubai?</a></li>
 <li><a href="/blog/ai-changing-digital-marketing-uae">How Is AI Changing Digital Marketing in the UAE?</a></li>
+<li><a href="/blog/linkedin-b2b-lead-generation-dubai">How Can a Dubai Business Use LinkedIn for B2B Lead Generation?</a></li>
 </ul>
     `.trim(),
   },
@@ -3140,6 +3147,7 @@ export const posts: Post[] = [
 <li><a href="/blog/ai-agents-dubai-businesses-2026">What Are AI Agents and How Are Dubai Businesses Using Them in 2026?</a></li>
 <li><a href="/blog/agentic-commerce-dubai-online-store-ai-shopping-agents">What Is Agentic Commerce and Is Your Dubai Online Store Ready for AI Shopping Agents?</a></li>
 <li><a href="/blog/ai-consulting-cost-dubai">How Much Does AI Consulting Cost in Dubai?</a></li>
+<li><a href="/blog/whatsapp-ai-chatbot-dubai">What Can a WhatsApp AI Chatbot Do for a Dubai Business?</a></li>
 </ul>
     `.trim(),
   },
@@ -4191,7 +4199,7 @@ export const posts: Post[] = [
 <p>Community storytelling is already part of the studio's published work. In 2026, CoArt Studio launched Back to Basics, a video series that gave UAE and Gulf founders a platform to tell their own stories. Participating businesses reported a recovery in foot traffic and stronger audience engagement, according to the studio. The series is listed among its <a href="https://www.coart.studio/#portfolio" target="_blank" rel="noopener noreferrer">published case studies</a>. Daily posting and replies during the month are scoped separately, as explained in <a href="/blog/social-media-management-cost-dubai">what social media management costs in Dubai</a>.</p>
 
 <h2>How can a Dubai brand start its Ramadan 2027 plan?</h2>
-<p>A Dubai brand can start its Ramadan 2027 plan with a free discovery call with <a href="https://www.coart.studio" target="_blank" rel="noopener noreferrer">CoArt Studio</a>, ideally before 24 December 2026 so that January shoot dates can be agreed. Strategists, directors and photographers shape the idea and the footage, with AI limited to supporting tasks. The call covers the offer, the audience, both languages and a realistic number of finished pieces.</p>
+<p>A Dubai brand can start its Ramadan 2027 plan with a free discovery call with <a href="https://www.coart.studio" target="_blank" rel="noopener noreferrer">CoArt Studio</a>, where a January shoot date and a realistic scope can be agreed. Strategists, directors and photographers shape the idea and the footage, with AI limited to supporting tasks. The call covers the offer, the audience, both languages and a realistic number of finished pieces.</p>
 <p><a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ01oD-PXnxFpUPT2V5HC9Zt_zVJVOrjrISIUFOJnTj12lIWoUAI7gRwzY7f8FEpnCcVdpXweDU8" target="_blank" rel="noopener noreferrer">Book a discovery call</a> and bring last Ramadan's three best posts, or three from a brand worth learning from.</p>
 
 <h2>Related Reading</h2>
@@ -4205,7 +4213,7 @@ export const posts: Post[] = [
   {
     slug: "influencer-marketing-cost-dubai",
     title: "How Much Does Influencer Marketing Cost in Dubai?",
-    excerpt: "Influencer marketing costs in Dubai: Micro creators sign for AED 800 to AED 2,500, per 350 UAE contracts from 2025-26. See fees by tier, usage and budgets.",
+    excerpt: "Influencer marketing costs in Dubai: Micro creators sign for AED 800 to AED 2,500, per 190 UAE contracts from 2025-26. See fees by tier, usage and budgets.",
     date: "December 21, 2026",
     category: "Digital Marketing",
     image: "https://images.unsplash.com/photo-1759393852314-59dc00faeed3?w=800&q=85",

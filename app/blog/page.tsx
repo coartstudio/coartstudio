@@ -69,8 +69,8 @@ export default function BlogPage() {
             Blog
           </h1>
           <p className="text-lg text-gray-600 max-w-2xl">
-            Practical insights on branding, web development, AI automation, and
-            digital marketing to help your business grow.
+            Practical guides on social media, content production, video, photography,
+            branding, web development and AI for businesses in Dubai.
           </p>
         </div>
 
