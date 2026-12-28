@@ -770,7 +770,11 @@
   "sales_focus": "Most current work is creative/marketing: social media, branding, videography, photography, content production. Only conversion is the discovery-call link, so prioritise topics where the reader's next step is hiring CoArt for that work.",
   "services_not_offered": [
     "Scriptwriting",
-    "Actor casting"
+    "Actor casting",
+    "Motion identity design",
+    "Logo animation",
+    "Motion graphics",
+    "Sound logos and original music"
   ],
-  "services_not_offered_note": "CoArt does NOT offer scriptwriting or actor casting (Gerald, December 27, 2026). Never list them as CoArt services or deliverables; articles may describe them as general production steps that the brand arranges separately."
+  "services_not_offered_note": "RULE (Gerald, December 28, 2026): if a service is not on the visible pages of www.coart.studio (service cards, footer, FAQ), CoArt does not offer it; a mention in llms.txt alone is not enough. CoArt does NOT offer scriptwriting or actor casting (Gerald, December 27, 2026). Never list them as CoArt services or deliverables; articles may describe them as general production steps that the brand arranges separately."
 }

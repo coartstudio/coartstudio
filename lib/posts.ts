@@ -4647,7 +4647,7 @@ export const posts: Post[] = [
 
 <ul>
   <li><strong>Series experience:</strong> Back to Basics appears among its <a href="https://www.coart.studio/#portfolio" target="_blank" rel="noopener noreferrer">published case studies</a>.</li>
-  <li><strong>Filming and editing together:</strong> shoot planning, creative direction, videography, editing and motion graphics are all listed services.</li>
+  <li><strong>Filming and editing together:</strong> videography and content production are both listed services, so one team can plan the shoot and the edit.</li>
   <li><strong>Clips as well as episodes:</strong> short-form video for Instagram Reels, TikTok and YouTube Shorts can be planned with the main shoot.</li>
   <li><strong>Two languages:</strong> content can be delivered in English and Arabic.</li>
 </ul>
@@ -4813,12 +4813,19 @@ export const posts: Post[] = [
 
 <p>Testing can be simple. Publish ten videos with the new kit and compare them with the previous ten on average watch time and editing hours per video. Then show five customers a clip with the logo hidden and ask whose it is. If nobody can say after two months, the movement is not distinctive enough or has not been repeated enough.</p>
 
-<h2>How Would CoArt Studio Approach Motion for a Dubai Retailer?</h2>
-<p><a href="https://www.coart.studio" target="_blank" rel="noopener noreferrer">CoArt Studio</a> offers brand identity design in Dubai alongside video editing and motion graphics, so a retailer's logo, templates and footage can be planned as one job. For a homegrown shop, a sensible first scope is one logo animation, five story templates and two test Reels, prepared in English and Arabic. Exact quantities are set in a tailored proposal.</p>
+<h2>What Can CoArt Studio Prepare Before Motion Work Begins?</h2>
+<p><a href="https://www.coart.studio" target="_blank" rel="noopener noreferrer">CoArt Studio</a> does not offer motion identity design, logo animation or sound logos. It provides brand identity design in Dubai, including logos, visual systems and brand guidelines, along with videography and social media management. A retailer can settle those foundations first, then appoint a motion designer separately to animate a finished logo and work from clear written rules.</p>
 
-<p>The work would begin with the existing guidelines and the last 20 videos, to see which movements already repeat. Products would then be filmed with space left for captions and the end card. Original music and sound logos are not a listed CoArt Studio service, so a retailer that wants one should raise it on the call and expect to involve a sound specialist. Shops still settling their overall look should start with <a href="/blog/branding-trends-dubai-2027">which 2027 branding trends Dubai businesses should act on</a>.</p>
+<p>For a homegrown shop, three pieces of groundwork make a motion designer's job easier:</p>
+<ul>
+  <li><strong>Logo and visual identity:</strong> a settled mark, colours and type, so nothing has to be animated twice.</li>
+  <li><strong>Brand guidelines:</strong> one document that a motion designer, an editor and a printer can all follow.</li>
+  <li><strong>Product and shop footage:</strong> filmed with space left for captions and an end card, in English and Arabic where needed.</li>
+</ul>
 
-<p>Unsure whether the answer is a full motion identity, a small kit or nothing yet? Bring the scorecard result and three recent videos, and a human designer will talk through the options. <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ01oD-PXnxFpUPT2V5HC9Zt_zVJVOrjrISIUFOJnTj12lIWoUAI7gRwzY7f8FEpnCcVdpXweDU8" target="_blank" rel="noopener noreferrer">Book a discovery call</a> to begin.</p>
+<p>Shops still settling their overall look should start with <a href="/blog/branding-trends-dubai-2027">which 2027 branding trends Dubai businesses should act on</a>.</p>
+
+<p>Not sure the logo, guidelines or footage are ready for that step? Bring them to a free call and a human designer will point out what to fix first. <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ01oD-PXnxFpUPT2V5HC9Zt_zVJVOrjrISIUFOJnTj12lIWoUAI7gRwzY7f8FEpnCcVdpXweDU8" target="_blank" rel="noopener noreferrer">Book a discovery call</a> to begin.</p>
 
 <h2>Related Reading</h2>
 <ul>
