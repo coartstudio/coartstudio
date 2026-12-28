@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-27",
   "target_geo": "Dubai/UAE primary, MENA secondary, global tertiary",
   "domain": "www.coart.studio",
   "services": [
@@ -493,7 +493,7 @@
       "category": "Digital Marketing",
       "intent": "commercial",
       "priority": "medium",
-      "status": "queued",
+      "status": "published",
       "keywords": [
         "brand video series Dubai",
         "documentary brand storytelling UAE",
@@ -508,13 +508,28 @@
       "category": "Branding",
       "intent": "commercial",
       "priority": "medium",
-      "status": "queued",
+      "status": "published",
       "keywords": [
         "motion branding Dubai",
         "animated logo UAE",
         "motion identity design"
       ],
       "notes": "UAE agencies describe 2026 identities as digital-first and motion-ready because most brand touchpoints are now Reels, Stories and screens. Cover what a motion identity is (animated logo, transitions, type in motion, sound), when a static identity is enough, how it plugs into social video templates, and typical scope/AED ranges framed as market rates. Distinct from #15 (when to rebrand) and #16 (bilingual branding): this is about extending an existing identity into motion. CTA to CoArt branding + video."
+    },
+    {
+      "rank": 33.5,
+      "title": "Should Your Dubai Brand Make a Micro-Drama Series?",
+      "slug": "brand-micro-drama-series-dubai",
+      "category": "Digital Marketing",
+      "intent": "commercial",
+      "priority": "high",
+      "status": "queued",
+      "keywords": [
+        "micro-drama series Dubai",
+        "brand micro-drama UAE",
+        "vertical drama series brands"
+      ],
+      "notes": "APPROVED BY GERALD on December 27, 2026 for the January 4, 2027 line-up: use as slot 2 and do not skip it for closeness to #32. Rank 33.5 places it ahead of #34 without renumbering. The full draft already exists at .claude/drafts/brand-micro-drama-series-dubai.json (written December 6, revised December 27): reuse it, do not redraft or delete it. Before publishing, set the date, re-check sources and links, make clear it covers scripted fiction as opposed to the documentary series in #32 episodic-brand-video-series-dubai, and link to that article once it is live. The draft was corrected on December 27, 2026. CoArt does NOT offer scriptwriting or actor casting (Gerald, December 27, 2026). Never list them as CoArt services or deliverables; articles may describe them as general production steps that the brand arranges separately."
     },
     {
       "rank": 34,
@@ -710,6 +725,36 @@
         "brand ambassador program Dubai"
       ],
       "notes": "Starfish Agency's Creator Pulse 2026 (54 UAE and Saudi marketing leaders, Aug-Oct 2026, via Gulf News; small opt-in sample, say so and verify at source): 67% expect influencer budgets to grow, yet 47% fund only short campaign bursts. Cover when a burst is right (launches, DSF, Ramadan), when a retained creator group is better, how to structure a quarter, content usage rights, producing creator and brand footage in the same shoot, and measuring over time. Distinct from #31 influencer-marketing-cost-dubai (pricing; link to it), #36 instagram-collab-posts-creators-dubai (post format) and ugc-vs-professional-content-dubai (content type): this is the campaign-structure decision. CTA to creator campaign production + social media management."
+    },
+    {
+      "rank": 47,
+      "title": "How Much Does Event Photography and Videography Cost in Dubai?",
+      "slug": "event-photography-videography-cost-dubai",
+      "category": "Digital Marketing",
+      "intent": "transactional",
+      "priority": "high",
+      "status": "queued",
+      "keywords": [
+        "event videography cost Dubai",
+        "event photography Dubai price",
+        "corporate event video Dubai"
+      ],
+      "notes": "The 1 Billion Followers Summit (January 8-10, 2027) opens a busy Dubai events season, and public event-coverage prices are scattered: one agency lists AED 2,500 half day and AED 3,200 full day, while marketplace day rates run from about AED 3,000 to AED 11,000 (search summaries of vendor pages; re-verify). Cover half-day vs full-day bands, crew size, same-day edits, permits (verify at the official source), what to brief, and turning one event into weeks of Reels, LinkedIn posts and photos. Keep bands consistent with brand-video-production-cost-dubai, which has one table row on event coverage; link to it. Distinct from that brand film guide, #34 live-stream-launch-dubai-brands (broadcasting live) and #43 corporate-headshots-cost-dubai (portraits). CTA to videography + photography."
+    },
+    {
+      "rank": 48,
+      "title": "How Much Does Real Estate Photography and Video Cost in Dubai?",
+      "slug": "real-estate-photography-video-cost-dubai",
+      "category": "Digital Marketing",
+      "intent": "transactional",
+      "priority": "high",
+      "status": "queued",
+      "keywords": [
+        "real estate photography cost Dubai",
+        "property video Dubai price",
+        "real estate videography Dubai"
+      ],
+      "notes": "Property is one of Dubai's largest buyers of video, and current price guides conflict: listing photos from about AED 350 to AED 3,000 per property, walkthroughs AED 1,500-3,000, cinematic films AED 5,000-15,000 (vendor directories seen in search summaries; re-verify). Cover listing sets vs developer campaign films, agent-led Reels, what drives cost, twilight and drone add-ons, bilingual versions, and when cheap listing photos are enough. Write for developers and brokerages building a brand, since single-listing shoots are commodity work. Distinct from product-photography-cost-dubai (products), brand-video-production-cost-dubai (general brand film) and #39 drone-videography-cost-dubai (aerial only; link, do not repeat drone permit detail). CTA to videography + social content retainer."
     }
   ],
   "seo_rules": {
@@ -722,5 +767,10 @@
     "ai_optimization": "Structure content with clear question-answer pairs that AI search engines can extract. Use FAQ-style H2s.",
     "word_count": "1500-2500 words per article."
   },
-  "sales_focus": "Most current work is creative/marketing: social media, branding, videography, photography, content production. Only conversion is the discovery-call link, so prioritise topics where the reader's next step is hiring CoArt for that work."
+  "sales_focus": "Most current work is creative/marketing: social media, branding, videography, photography, content production. Only conversion is the discovery-call link, so prioritise topics where the reader's next step is hiring CoArt for that work.",
+  "services_not_offered": [
+    "Scriptwriting",
+    "Actor casting"
+  ],
+  "services_not_offered_note": "CoArt does NOT offer scriptwriting or actor casting (Gerald, December 27, 2026). Never list them as CoArt services or deliverables; articles may describe them as general production steps that the brand arranges separately."
 }
