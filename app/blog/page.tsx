@@ -31,6 +31,17 @@ const sorted = posts
   .sort((a, b) => Date.parse(b.post.date) - Date.parse(a.post.date) || b.i - a.i)
   .map(({ post }) => post)
 
+// The list only needs card fields; leaving out article bodies keeps the page payload small
+const listPosts = sorted.map(({ slug, title, excerpt, date, category, image, readTime }) => ({
+  slug,
+  title,
+  excerpt,
+  date,
+  category,
+  image,
+  readTime,
+}))
+
 const blogJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Blog',
@@ -74,7 +85,7 @@ export default function BlogPage() {
           </p>
         </div>
 
-        <BlogList posts={sorted} />
+        <BlogList posts={listPosts} />
       </div>
     </main>
   )

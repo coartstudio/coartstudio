@@ -6,7 +6,9 @@ import Image from 'next/image'
 import { ArrowRight, Search } from 'lucide-react'
 import type { Post } from '@/lib/posts'
 
-export default function BlogList({ posts }: { posts: Post[] }) {
+type ListPost = Pick<Post, 'slug' | 'title' | 'excerpt' | 'date' | 'category' | 'image' | 'readTime'>
+
+export default function BlogList({ posts }: { posts: ListPost[] }) {
   const [query, setQuery] = useState('')
   const [category, setCategory] = useState('All')
 
